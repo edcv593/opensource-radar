@@ -958,5 +958,14 @@
   "pqrs-org/Karabiner-Elements@d7f08bf4281395d9": "Karabiner-Elements 是 macOS 键盘自定义工具，适合需深度改键的用户。亮点为功能强大、支持 macOS，用 C++ 开发。",
   "grpc/grpc-go@1de36c74d79bbdf8": "gRPC 的 Go 语言实现，基于 HTTP/2 的 RPC 框架，适合用 Go 构建微服务的开发者。",
   "websockets/ws@eacd96bc63f1f54f": "ws 是 Node.js 的 WebSocket 客户端与服务器库，简单易用、速度快且测试充分，支持 RFC-6455 与压缩。适合 Node.js 开发者构建实时通信应用。",
-  "forem/forem@e27eed4bd9441f42": "Forem是Ruby on Rails开源社区平台，用于搭建讨论与反馈社区。适合开发者、社区运营及开源项目维护者。亮点：开源、支持讨论互动、参与Hacktoberfest。"
+  "forem/forem@e27eed4bd9441f42": "Forem是Ruby on Rails开源社区平台，用于搭建讨论与反馈社区。适合开发者、社区运营及开源项目维护者。亮点：开源、支持讨论互动、参与Hacktoberfest。",
+  "zhouxiaoka/autoclip@0606ee605fdb0205": "开源本地AI视频剪辑桌面工具，可将播客、访谈、课程等长视频一键剪成短视频，自动生成字幕、封面和发布文案，适配抖音、小红书、TikTok等平台。适合内容创作者和需批量再创作长视频的用户。",
+  "backnotprop/plannotator@8b936ebc6c31924f": "Plannotator 是 TypeScript 工作区，用于跟踪智能体：规划、标注、审查代码、团队共享，并一键把反馈发给智能体。适合使用 Claude Code、Codex 等智能体协作的开发者与团队。",
+  "trustno1-coder/VIctory-NVIDIA@23ba5fda181bc3e0": "该项目为Xbox Series兼容层，针对NVIDIA RTX显卡优化，支持DLSS与帧生成，含F1设置菜单和F3统计面板。适合想在PC上运行Xbox游戏的RTX用户。",
+  "mjmirza/app-store-compliance@91ee45ce74ffc14b": "开源应用商店合规手册，汇总128种被拒模式及修复、隐私清单与数据安全检查、117项法规截止日期，并含AI编码代理技能。适合移动开发者及上架审核人员。",
+  "mromidev/claude-animated-shorts@32dffb2d6990524f": "免费Claude技能，用three.js与Remotion制作病毒式动画故事短片，实现2D角色置于3D世界。适合短视频创作者与动画开发者，亮点是免费、易产出传播性内容。",
+  "serhii-londar/open-source-mac-os-apps@16228e3abe65ef6b": "这是一个 macOS 开源应用精选列表，汇集各类开源软件，适合寻找 Mac 开源工具的用户和开发者参考。",
+  "iii-hq/iii@dbfd52c9626476b6": "iii 是 Rust 编写的服务编排引擎，支持实时组合、扩展、观测、发现并响应各类服务，面向 AI 代理与后端开发者，提供多语言支持。",
+  "eclipse-theia/theia@58441db11dbb94a6": "Eclipse Theia 是开源平台，用于构建浏览器和桌面端自定义 IDE 与工具，适合开发者及工具构建者。亮点包括 Theia AI 中立 AI 平台和 AI 原生 IDE。",
+  "kubernetes-sigs/kind@de0a4f50961f44bc": "kind 用 Docker 容器运行本地 Kubernetes 集群，主要用于测试 Kubernetes。适合需要本地测试环境的 Kubernetes 开发者和测试人员。"
 }
