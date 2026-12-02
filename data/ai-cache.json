@@ -985,5 +985,20 @@
   "avelino/awesome-go@5ffd26b0d04eb365": "精选Go框架、库与软件的Awesome清单，适合Go开发者查找生态资源。亮点是分类整理、社区维护，并参与Hacktoberfest。",
   "pola-rs/polars@0c8607dc317972da": "Polars是用Rust编写的极速DataFrame查询引擎，支持Arrow、核外处理，适合数据分析和需要高性能数据处理的Rust/Python开发者。",
   "hashicorp/vagrant@46d8d3d8466f9c34": "Vagrant 是用于构建和分发开发环境的工具，基于 Ruby，涉及自动化与虚拟化。适合需要统一、可复现开发环境的开发者。",
-  "verl-project/verl@3fc270609c8de802": "verl/HybridFlow是灵活高效的强化学习后训练框架，用Python编写。适合研究人员和工程师进行RL模型后训练，亮点是灵活与高效。"
+  "verl-project/verl@3fc270609c8de802": "verl/HybridFlow是灵活高效的强化学习后训练框架，用Python编写。适合研究人员和工程师进行RL模型后训练，亮点是灵活与高效。",
+  "HarnessMD/munder-difflin@874ac8a349ad75c6": "Munder-Difflin 是本地优先、多模型的开源 AI 智能体应用，可作为 Grok Bot 替代，支持为 Claude Code、Codex 等智能体构建自定义环境，适合需要自托管多智能体协作的开发者。",
+  "cheaper-inference/OmniRoute@4aa5b74ead36e955": "OmniRoute是免费开源的AI网关，提供兼容OpenAI的统一接口，接入375家供应商、1400+模型，支持智能路由、配额感知回退、缓存与token压缩，兼容Claude Code、Cursor等工具，适合开发者与AI编程用户。",
+  "n8n-io/nod@f9b441037b96d8e6": "n8n开源的个人AI代理，自带电脑操作能力，可在真实网站追发票、备通话、取消试用，行动前先询问。本地运行、自选模型，适合注重隐私的自动化用户。",
+  "garrytan/gstack@9caea6bfb09e83af": "gstack是TypeScript项目，为Claude Code等编程代理提供代码审查、QA、破坏性命令防护及自带证据的PR，适合用AI代理写代码并需可信交付的开发者。",
+  "vAPI-Network/vapi-network@5475634bca7e1ddc": "面向AI代理的x402 API支付客户端，由买方控制，在Base链上用USDC付款。适合开发AI代理支付、MCP集成或稳定币结算工具的TypeScript开发者。",
+  "elie222/rakazo@c3987c445a40913f": "开源 Grok Bot 替代方案，支持自选模型与沙箱，基于 TypeScript，适合需要自托管 AI 助手或自主代理的开发者。",
+  "LibreChat-AI/LibreChat@a21e2fcd205d3f03": "LibreChat是开源可自托管AI平台，统一接入OpenAI、Claude、Gemini、DeepSeek及本地模型，支持智能体、MCP、多模态、语音图像生成与多用户安全访问，适合需私有部署多模型AI的团队和个人。",
+  "deeplethe/utopia@33165156cdc4225e": "开源企业级世界模型，基于Rust，集成知识图谱、GraphRAG、双时态与向量检索，支持自托管。适合构建智能体记忆与知识库的开发者及企业团队。",
+  "a2ui-project/a2ui@d85465a3e3de1ff0": "开源生成式UI框架：智能体流式输出布局数据，应用用React、Angular、Lit、Flutter、SwiftUI和Jetpack Compose原生组件渲染。适合跨端前端与AI智能体开发者。",
+  "verdaccio/verdaccio@951409f07abba6be": "Verdaccio是轻量级Node.js私有代理注册表，支持npm、pnpm、yarn及Docker、Kubernetes部署，适合需要搭建私有包仓库的开发者与团队。",
+  "plastic-labs/honcho@4773c2a570a643a7": "Honcho是Python记忆库，用于构建有状态AI智能体，支持智能体记忆、RAG与上下文工程。适合开发AI智能体、需持续学习与记忆管理的开发者。",
+  "apereo/cas@e931dd71c957618c": "Apereo CAS 是基于 Java 的开源身份与单点登录平台，支持 OAuth2、SAML2、OpenID Connect、MFA、LDAP 等，适合需统一认证的企业和开发者。",
+  "cypress-io/cypress@b756a7585504287a": "Cypress 是面向浏览器应用的快速、易用且可靠的自动化测试工具，支持端到端、组件与集成测试。适合前端开发者、测试与 QA 人员。",
+  "coreyhaines31/marketingskills@905eed8abd25bafd": "为Claude Code和AI代理提供营销技能，涵盖转化率优化、文案、SEO、分析与增长工程。适合营销人员及用AI代理做SaaS营销的开发者。",
+  "ayghri/i-have-adhd@3e29ab44129c4420": "该项目用于约束编码智能体，避免答案被冗长内容淹没，提供适合ADHD用户的简洁输出。适合使用Claude编码工具、关注效率的开发者。"
 }
