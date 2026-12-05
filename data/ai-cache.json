@@ -1020,5 +1020,16 @@
   "vercel-labs/agent-browser@50e0b7f22804b178": "面向AI代理的浏览器自动化命令行工具，用Rust编写。适合开发AI代理的工程师，亮点是提供CLI方式控制浏览器。",
   "files-community/Files@d26f0aa674daad2a": "Files 是一款基于 C# 的现代文件管理器，帮助用户整理文件和文件夹。适合 Windows 10/11 用户及追求高效、可定制的进阶用户。亮点包括 Fluent 设计、高度定制和提升生产力。",
   "sqlmapproject/sqlmap@f35c1e247358bfdb": "sqlmap是Python编写的自动化SQL注入检测与数据库接管工具，适合渗透测试人员和安全工程师用于Web应用安全测试。",
-  "onlook-dev/onlook@0cfee4e8a2dae6be": "Onlook是面向设计师的开源AI优先设计工具，可用真实代码可视化构建、调整样式与编辑，适合设计师和视觉工程师借助AI进行设计到代码开发。"
+  "onlook-dev/onlook@0cfee4e8a2dae6be": "Onlook是面向设计师的开源AI优先设计工具，可用真实代码可视化构建、调整样式与编辑，适合设计师和视觉工程师借助AI进行设计到代码开发。",
+  "Niko1221/Strata@45944ef73edb9f6b": "Strata是C++推理引擎，支持在Windows/Linux/Mac消费级硬件上运行大AI模型，兼容Intel、AMD、Nvidia及Apple硬件，一键安装。适合想在普通设备本地部署大模型的用户。",
+  "storytold/photocraft@6ecdf8657eb98199": "PhotoCraft 是纯 Rust 从零编写的开源照片编辑器，面向图像编辑用户及 Rust 开发者，主打照片编辑与图像处理。",
+  "tt-a1i/archify@3972e3017e1ff553": "将想法、计划或代码库转为交互图表或单页答案，支持10种图表、架构诊断、故事视频与PR讲解，是面向Claude Code、Codex、Cursor等编码代理的技能，适合开发者做架构可视化与代码分析。",
+  "morluto/rea@4dc55aae142acc9c": "rea 是 TypeScript 编写的逆向工程工具，可从应用行为分析到原生二进制，适合安全研究人员和开发者。",
+  "mvanhorn/last30days-skill@32971c1b57a0d0a4": "AI代理技能，可跨Reddit、X、YouTube、TikTok、HN、Polymarket等15+来源研究任意话题。适合需多平台社交搜索与自动化调研的开发者及研究者。",
+  "koala73/worldmonitor@5832ecdd9e7cfa6c": "开源实时全球情报仪表盘，提供REST API与MCP服务器，覆盖地缘政治、冲突、航运要道、市场和国家风险。适合关注OSINT、风险监测及AI代理集成的开发者与分析师。",
+  "openai/tart@578949ba802acccc": "Tart 用 Swift 在 Apple Silicon 上创建 macOS 和 Linux 虚拟机，供 CI 及自动化使用。适合在苹果芯片上搭建持续集成或自动化环境的开发者。",
+  "pithings/unkernel@0aa72def89929b33": "将真实Linux内核编译为WebAssembly，不到一秒启动到shell。适合对WebAssembly、内核实验和浏览器内Linux感兴趣的技术人员。",
+  "unslothai/unsloth@7379d53ba5f48714": "Unsloth 是本地运行和训练大语言模型及扩散模型的界面工具，支持 GGUF、MLX 及 Qwen、DeepSeek、Gemma、FLUX 等模型。适合需本地部署、微调或生成文本图像的开发者与 AI 爱好者。",
+  "Significant-Gravitas/AutoGPT@5718ed4c0ed77ea0": "AutoGPT提供研究、内容、销售和运营等AI专家代理，支持托管平台或自托管并接入自有模型。适合需要自动化工作流、构建AI代理的开发者与团队。",
+  "datalab-to/marker@aaa4f8953b6a5353": "Marker 是 Python 工具，可快速高精度将 PDF 转为 Markdown 和 JSON，支持表格提取与 OCR。适合需文档解析、转换的开发者及处理 PDF、DOCX、EPUB 等格式的用户。"
 }
