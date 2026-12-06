@@ -1031,5 +1031,19 @@
   "pithings/unkernel@0aa72def89929b33": "将真实Linux内核编译为WebAssembly，不到一秒启动到shell。适合对WebAssembly、内核实验和浏览器内Linux感兴趣的技术人员。",
   "unslothai/unsloth@7379d53ba5f48714": "Unsloth 是本地运行和训练大语言模型及扩散模型的界面工具，支持 GGUF、MLX 及 Qwen、DeepSeek、Gemma、FLUX 等模型。适合需本地部署、微调或生成文本图像的开发者与 AI 爱好者。",
   "Significant-Gravitas/AutoGPT@5718ed4c0ed77ea0": "AutoGPT提供研究、内容、销售和运营等AI专家代理，支持托管平台或自托管并接入自有模型。适合需要自动化工作流、构建AI代理的开发者与团队。",
-  "datalab-to/marker@aaa4f8953b6a5353": "Marker 是 Python 工具，可快速高精度将 PDF 转为 Markdown 和 JSON，支持表格提取与 OCR。适合需文档解析、转换的开发者及处理 PDF、DOCX、EPUB 等格式的用户。"
+  "datalab-to/marker@aaa4f8953b6a5353": "Marker 是 Python 工具，可快速高精度将 PDF 转为 Markdown 和 JSON，支持表格提取与 OCR。适合需文档解析、转换的开发者及处理 PDF、DOCX、EPUB 等格式的用户。",
+  "wrong-nebula/forma@7b1af8b9134fe5ff": "纯Rust重写的无头Blender，仅1.2MB，含3D B-rep建模引擎、CLI和MCP服务器，面向AI代理。适合需轻量3D建模与AI集成的开发者。",
+  "storytold/wordcraft@01cc7f2262133303": "WordCraft是纯Rust编写的开源洁净室文字处理器，适合需要轻量文字处理工具的用户及Rust开发者参考。",
+  "openai/codex-security@bcd5691a5278468a": "OpenAI Codex Security 提供 CLI 与 TypeScript SDK，用于发现、验证并修复安全漏洞。适合开发与安全团队做代码扫描和 DevSecOps 集成。",
+  "morluto/rea@ac2982e062f91e0e": "REA 是 TypeScript 编写的逆向工程工具，可从应用行为分析到原生二进制，适合安全研究与开发者。",
+  "nvdriver/nvdriver@5feb6a3531244c00": "该项目暂无简介，仅知使用Rust编写，具体用途、适合人群与亮点均无信息，无法概括。",
+  "EL4CTEO/fast-anything@a33369ac02d25cc0": "该项目用Rust重写应用中5%的慢热函数，先做性能分析，再借助编码代理移植并验证行为一致。适合需优化Python、JS/TS、Ruby、Java、Go等多语言性能的开发者。",
+  "yusufkaraaslan/Skill_Seekers@d77fff3f2396c833": "将文档网站、GitHub仓库和PDF转为Claude AI技能，并自动检测冲突。适合需为Claude整理多源知识、构建技能的开发者。",
+  "bee-san/Ciphey@5f92997ad4b8836b": "Ciphey 可自动解密未知密钥或算法的加密、解码编码并破解哈希，适合 CTF 选手、渗透测试与安全研究人员使用。",
+  "khuedoan/homelab@f14e57c892f8097f": "该项目提供全自动自托管平台，一条命令即可从空磁盘部署到服务运行。适合自托管爱好者、家庭实验室用户及熟悉Kubernetes、GitOps的DevOps人员。",
+  "fontsource/fontsource@fa99c430681be887": "Fontsource 将开源字体打包为 NPM 包，便于自托管使用。适合前端开发者、网页设计师及需本地加载字体的项目。支持 CSS、Sass 等，简化字体引入。",
+  "elementor/elementor@4554091d21c69bc3": "Elementor是PHP开发的前端拖拽式页面构建器，可快速创建高精度网站，支持任意主题、页面与设计，适合需要高效搭建网站的设计师和开发者。",
+  "deeplearning4j/deeplearning4j@942a8e94fafe8759": "DeepLearning4j 是 JVM 上的深度学习工具套件，支持训练与部署模型，可导入 Keras、TensorFlow、ONNX/PyTorch 模型，含 C++ 数学库与 Java 数学库及 SameDiff。适合 Java、Scala、Clojure 开发者。",
+  "googleworkspace/cli@5f80091e3da26e4f": "用 Rust 编写的 Google Workspace API 社区命令行工具，支持 Drive、日历、文档、表格等，适合开发者与自动化用户。",
+  "responsively-org/responsively-app@1608bf83a5530f61": "Responsively App 是改造过的浏览器，用于响应式网页开发，是开发者必备工具。适合前端与网页开发者，基于 TypeScript、Electron 构建。"
 }
