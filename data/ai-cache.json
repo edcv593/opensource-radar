@@ -1045,5 +1045,15 @@
   "elementor/elementor@4554091d21c69bc3": "Elementor是PHP开发的前端拖拽式页面构建器，可快速创建高精度网站，支持任意主题、页面与设计，适合需要高效搭建网站的设计师和开发者。",
   "deeplearning4j/deeplearning4j@942a8e94fafe8759": "DeepLearning4j 是 JVM 上的深度学习工具套件，支持训练与部署模型，可导入 Keras、TensorFlow、ONNX/PyTorch 模型，含 C++ 数学库与 Java 数学库及 SameDiff。适合 Java、Scala、Clojure 开发者。",
   "googleworkspace/cli@5f80091e3da26e4f": "用 Rust 编写的 Google Workspace API 社区命令行工具，支持 Drive、日历、文档、表格等，适合开发者与自动化用户。",
-  "responsively-org/responsively-app@1608bf83a5530f61": "Responsively App 是改造过的浏览器，用于响应式网页开发，是开发者必备工具。适合前端与网页开发者，基于 TypeScript、Electron 构建。"
+  "responsively-org/responsively-app@1608bf83a5530f61": "Responsively App 是改造过的浏览器，用于响应式网页开发，是开发者必备工具。适合前端与网页开发者，基于 TypeScript、Electron 构建。",
+  "cheaper-inference/OmniRoute@8081d099696138dd": "OmniRoute是开源AI网关，聚合423家提供商、284个免费模型，提供OpenAI兼容端点，支持智能路由、配额回退、缓存与密钥加密，适合用Claude Code、Cursor等工具的开发者免费调用大模型。",
+  "alesha-pro/llm.asm@ae131c625a65fb5c": "纯x86-64汇编实现的裸机UEFI Ring-0自进化AI系统，在单张RTX 3090上运行Qwen4-35B，适合底层系统与AI推理研究者。",
+  "DataTalksClub/machine-learning-zoomcamp@77df4cebbbee700c": "免费4个月机器学习工程课程，涵盖Docker、FastAPI、Kubernetes、PyTorch、TensorFlow及模型部署。适合想系统学习ML工程实践的学习者。",
+  "MetrolistGroup/Metrolist@868859769ad69ad7": "Metrolist是采用Material Design的YouTube Music客户端，支持Android、iOS和桌面端，用Kotlin多平台开发。适合需要跨平台音乐播放器、偏好Material风格的用户。",
+  "spree/spree@c604997280e6f4c4": "Spree是开源电商平台，支持DTC、B2B、多商户市场与全渠道，提供REST API、TypeScript SDK及Next.js店面，可自托管、掌控数据、无平台费。适合开发者与电商团队。",
+  "superplanehq/superplane@f7922477ffa8fa49": "Superplane是开源自动化引擎，用于构建软件工厂，支持智能体编排、AI工作流与自托管。适合开发者及AI软件工程团队。",
+  "webdriverio/webdriverio@99df42e3d8b5f40d": "WebdriverIO是面向Node.js的下一代浏览器与移动端自动化测试框架，支持Cucumber、Jasmine、Mocha及性能测试，适合需要跨端自动化测试的开发者。",
+  "nodejs/docker-node@2dc72315b148b148": "Node.js官方Docker镜像项目，提供标准化容器镜像。适合使用Docker部署Node.js应用的开发者及运维人员。亮点是官方维护、开箱即用。",
+  "Mintplex-Labs/anything-llm@7611b8048b1f8ae2": "AnythingLLM 是本地优先的 AI 智能体工具，支持自托管、RAG、多模态与智能体编排，适合注重数据自主、想本地部署 AI 的开发者和团队。",
+  "e2b-dev/awesome-ai-agents@442422bf61211069": "汇总AI自主智能体资源的清单，涵盖AutoGPT、BabyAGI、Copilot等工具，适合开发者、研究者及AI爱好者了解相关项目。"
 }
