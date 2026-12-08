@@ -1055,5 +1055,21 @@
   "webdriverio/webdriverio@99df42e3d8b5f40d": "WebdriverIO是面向Node.js的下一代浏览器与移动端自动化测试框架，支持Cucumber、Jasmine、Mocha及性能测试，适合需要跨端自动化测试的开发者。",
   "nodejs/docker-node@2dc72315b148b148": "Node.js官方Docker镜像项目，提供标准化容器镜像。适合使用Docker部署Node.js应用的开发者及运维人员。亮点是官方维护、开箱即用。",
   "Mintplex-Labs/anything-llm@7611b8048b1f8ae2": "AnythingLLM 是本地优先的 AI 智能体工具，支持自托管、RAG、多模态与智能体编排，适合注重数据自主、想本地部署 AI 的开发者和团队。",
-  "e2b-dev/awesome-ai-agents@442422bf61211069": "汇总AI自主智能体资源的清单，涵盖AutoGPT、BabyAGI、Copilot等工具，适合开发者、研究者及AI爱好者了解相关项目。"
+  "e2b-dev/awesome-ai-agents@442422bf61211069": "汇总AI自主智能体资源的清单，涵盖AutoGPT、BabyAGI、Copilot等工具，适合开发者、研究者及AI爱好者了解相关项目。",
+  "larpcity/larp@46075bdb20401ff9": "该项目是Xbox Series到Windows的D3D12兼容层源码，采用GPL-3.0许可，不含游戏文件、代码或资源。适合研究图形兼容层与D3D12移植的开发者参考。",
+  "Tianyu199509/DeskBox@ab25a32c66f65887": "DeskBox 是免费开源的 Windows 桌面整理工具，用 C# 开发，提供接近原生的 WinUI 3 小组件，适合需要清理桌面、管理文件的 Windows 11 用户。",
+  "Fei-Craft/DS-Bot@18f4a38981d131e3": "Fei-Craft/DS-Bot 是 DeepSeek Harness 的长驻机器人团队工具，支持主机器人、机器人间消息与群聊，适合需要多智能体协作的开发者。",
+  "mvschwarz/openrig@c4952200595b6036": "openrig 用 TypeScript 构建多智能体网络，支持 Claude Code、Codex 与 Pi，提供持久团队、角色分工、共享上下文和任务归属。适合需要多智能体协作的 AI 编程开发者。",
+  "huggingface/peft@a38c92b6ef6d25ab": "PEFT是参数高效微调工具库，支持LoRA、Adapter等方法，适用于大模型和扩散模型微调，面向Python/PyTorch开发者及需低成本调优LLM的研究人员。",
+  "cachix/devenv@8b88d25e8ae35cb6": "devenv 是基于 Nix 的开发者环境工具，支持快速、声明式、可复现和可组合的环境配置。适合使用 Nix 的开发者及需要统一开发环境的团队。",
+  "pshenok/server-survival@3e299d3f028cb36f": "一款用塔防玩法教授云架构的JavaScript游戏：搭建基础设施、抵御流量、学习扩展。适合想入门AWS、云与DevOps的学习者。",
+  "podman-container-tools/buildah@c4eb8413cbcc1b33": "Buildah 是 Go 编写的 OCI 镜像构建工具，支持容器镜像与 Docker 生态。适合容器开发者、运维及需构建 OCI 镜像的用户。",
+  "Significant-Gravitas/AutoGPT@58059975f9b62275": "AutoGPT 提供面向研究、内容、销售和运营的 AI 专家代理团队，支持托管平台或自托管，适合需要自动化工作流与自主代理的开发者及团队。",
+  "quickwit-oss/quickwit@becda92b43336131": "Quickwit是Rust编写的云原生开源搜索引擎，面向可观测性，支持日志管理、分布式追踪和大数据检索，适合需要云存储与分布式搜索的开发者。",
+  "lollipopkit/flutter_server_box@871566f0926c8f67": "ServerBox 是基于 Flutter 与 Rust 的高性能服务器工具箱，支持桌面和移动端，涵盖 SSH、SFTP、Docker、Podman、PVE 及状态监控。适合需跨平台管理 VPS 与虚拟化的运维人员。",
+  "GetStream/Agents@5cf1551a405697fd": "基于Go的Agent后端，可快速构建文本、语音和视频智能体，提供搜索、知识、记忆等默认配置，适合需要自主可控AI的开发者。",
+  "mermaid-js/mermaid@2e6922bc4014470b": "Mermaid 用类似 Markdown 的文本生成流程图、时序图、UML、思维导图等图表，适合开发者、文档编写者及需要图表即代码的团队。",
+  "DataTalksClub/data-engineering-zoomcamp@97bd2172a3a4017a": "免费9周数据工程课程，教你构建生产级数据管道，涉及Docker、Kafka、Spark、dbt等。适合想入门数据工程的学习者。",
+  "tailscale/tailscale@448974f77cd5e88c": "Tailscale 是基于 WireGuard 的易用安全组网工具，支持 2FA、SSO 和 OAuth。适合需要安全远程访问与 VPN 组网的开发者及团队。",
+  "openssl/openssl@a53a107d7d41c5b9": "OpenSSL是通用TLS与密码学库，用C编写，支持加密解密、SSL/TLS。适合需实现安全通信或密码功能的开发者。"
 }
