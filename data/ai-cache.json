@@ -1071,5 +1071,18 @@
   "mermaid-js/mermaid@2e6922bc4014470b": "Mermaid 用类似 Markdown 的文本生成流程图、时序图、UML、思维导图等图表，适合开发者、文档编写者及需要图表即代码的团队。",
   "DataTalksClub/data-engineering-zoomcamp@97bd2172a3a4017a": "免费9周数据工程课程，教你构建生产级数据管道，涉及Docker、Kafka、Spark、dbt等。适合想入门数据工程的学习者。",
   "tailscale/tailscale@448974f77cd5e88c": "Tailscale 是基于 WireGuard 的易用安全组网工具，支持 2FA、SSO 和 OAuth。适合需要安全远程访问与 VPN 组网的开发者及团队。",
-  "openssl/openssl@a53a107d7d41c5b9": "OpenSSL是通用TLS与密码学库，用C编写，支持加密解密、SSL/TLS。适合需实现安全通信或密码功能的开发者。"
+  "openssl/openssl@a53a107d7d41c5b9": "OpenSSL是通用TLS与密码学库，用C编写，支持加密解密、SSL/TLS。适合需实现安全通信或密码功能的开发者。",
+  "microsoft/FreeHand@49a5924409a66897": "FreeHand是微软开源AI代理框架，仅一个bash工具和约200字提示，由模型自主管理上下文，并计量上下文、成本与时间。适合前沿模型开发者，比主流框架更优、更便宜、更快。",
+  "wrong-nebula/sculta@37458cf1d45d4ce7": "纯Rust轻量3D建模引擎，支持B-rep建模、CLI和MCP服务，可替代无头Blender。适合AI智能体开发者及需CAD/3D建模的Rust用户。",
+  "JetBrains/intellij-community@bf447a3e4d556f82": "IntelliJ IDEA及IntelliJ平台的开源社区版，用Java开发，提供代码编辑器和IDE核心功能，适合Java开发者及IDE插件开发者使用。",
+  "Arindam200/awesome-ai-apps@ff640c9699157f52": "汇集RAG、智能体、工作流等AI应用示例的Python项目，适合AI开发者与学习者参考实践，亮点是覆盖多种LLM用例并参与开源协作。",
+  "pocket-id/pocket-id@c8267fe83748d02c": "Pocket-ID 是 Go 编写的自托管 OpenID Connect 认证与 OAuth 2.0 提供方，支持用户用通行密钥登录应用。适合需要自建身份认证、重视安全与易用性的开发者。",
+  "recommenders-team/recommenders@132c4b55301e922a": "微软开源推荐系统最佳实践库，用Python提供算法、教程与Jupyter示例，覆盖排序、评分及Kubernetes运维化，适合数据科学和机器学习开发者学习构建推荐引擎。",
+  "arc53/DocsGPT@732277087cd00c3d": "DocsGPT是Python开源私有AI平台，用于智能体、助手和企业搜索，内置智能体构建、深度研究、文档分析、多模型支持及API连接，适合开发者与企业构建RAG检索应用。",
+  "semantica-agi/semantica@852bcd7aca5ef8e1": "面向企业AI的可信语义层，基于图结构提供知识图谱、本体与溯源能力。适合企业AI开发者及数据工程人员构建可解释的生成式AI应用。",
+  "superplanehq/superplane@ed822eb5c192973d": "Superplane是Go编写的开源工作流引擎，用于构建和运行软件工厂，支持智能体编排与AI编码工作流自动化，适合开发者及自托管团队。",
+  "wasp-lang/wasp@fc6e57757e86e101": "Wasp是面向AI时代的全栈框架，用声明式代码开发JS/TS应用，集成React、Node.js和Prisma，简化认证、后台任务、RPC、邮件、类型安全与一键部署。适合想快速构建全栈Web应用的开发者。",
+  "Budibase/budibase@d5f628556281b9fd": "Budibase是开源低代码平台，支持AI代理、自动化和应用开发，模型无关。适合企业构建内部工具、工作流及数据应用，面向开发者和IT团队。",
+  "AdguardTeam/AdGuardHome@bb937a764bff224d": "AdGuardHome是全网广告与追踪器拦截DNS服务器，支持DoH、DoT等协议，适合注重隐私、想统一过滤家庭或办公网络广告的用户。",
+  "heroui-inc/heroui@aa572c0157e868b8": "Heroui 是美观、快速、现代的 React UI 组件库（原 NextUI），用 TypeScript 编写，适合需要现成 React 组件的开发者。"
 }
