@@ -1084,5 +1084,16 @@
   "wasp-lang/wasp@fc6e57757e86e101": "Wasp是面向AI时代的全栈框架，用声明式代码开发JS/TS应用，集成React、Node.js和Prisma，简化认证、后台任务、RPC、邮件、类型安全与一键部署。适合想快速构建全栈Web应用的开发者。",
   "Budibase/budibase@d5f628556281b9fd": "Budibase是开源低代码平台，支持AI代理、自动化和应用开发，模型无关。适合企业构建内部工具、工作流及数据应用，面向开发者和IT团队。",
   "AdguardTeam/AdGuardHome@bb937a764bff224d": "AdGuardHome是全网广告与追踪器拦截DNS服务器，支持DoH、DoT等协议，适合注重隐私、想统一过滤家庭或办公网络广告的用户。",
-  "heroui-inc/heroui@aa572c0157e868b8": "Heroui 是美观、快速、现代的 React UI 组件库（原 NextUI），用 TypeScript 编写，适合需要现成 React 组件的开发者。"
+  "heroui-inc/heroui@aa572c0157e868b8": "Heroui 是美观、快速、现代的 React UI 组件库（原 NextUI），用 TypeScript 编写，适合需要现成 React 组件的开发者。",
+  "asgeirtj/system_prompts_leaks@689521931c333ebd": "汇集ChatGPT、Claude、Gemini等主流聊天机器人及各AI编程工具泄露的系统提示词，每日更新。适合提示词工程研究者与AI开发者参考。",
+  "kajisho5/ffmpeg-skill@44ce1b933ed4c247": "面向编码代理的本地视频编辑工具，提供41个FFmpeg工具和MCP服务器，支持剪辑、字幕、重构图、响度与平台导出，无需云端和API密钥。适合Claude Code、Cursor、Codex用户。",
+  "microsoft/FreeHand@7c18effa50f26978": "FreeHand是微软开源智能体框架，仅保留一个bash工具、约200字提示词和模型自管上下文，并监测上下文、成本与时间，适合探索前沿模型能力的开发者。",
+  "wealthfolio/wealthfolio@0657663643454104": "Wealthfolio是一款美观、隐私优先的本地个人财务追踪工具，支持投资、净资产、支出与模拟。适合注重数据隐私、喜欢自托管的个人理财用户。",
+  "nexu-io/opengame@f1c099977b3152c4": "面向AI编程代理的游戏开发工具，支持Unity、Unreal及100+可改编游戏，可发布3D/小游戏至TapTap、微信、抖音等平台及试玩广告。适合独立开发者与AI辅助编程用户。",
+  "EL4CTEO/fast-anything@cd5512c04ed88f0b": "该项目用编码代理定位并移植应用中最慢的5%热函数到Rust，验证行为一致，避免全量重写。适合需性能优化的开发者及AI代理用户。",
+  "topoteretes/cognee@dfd84e15ad50831d": "Cognee是开源AI智能体记忆SDK，为智能体提供免费持久长期记忆，结合图数据库与向量数据库。适合开发AI智能体、需上下文工程或知识图谱的Python开发者。",
+  "gatling/gatling@a09c913a7bec858f": "Gatling是Scala编写的现代负载测试工具，以代码定义测试，支持CI/CD自动化，适合开发与性能测试人员。",
+  "ansible/awx@eadac575d2c2fbaf": "AWX 基于 Ansible 提供 Web 界面、REST API 和任务引擎，是红帽 Ansible 自动化平台的上游项目。适合运维与自动化工程师，亮点是可视化管理和 API 驱动。",
+  "nestjs/awesome-nestjs@34e84b14b6cea80b": "NestJS相关资源精选列表，汇总框架生态的优质项目与工具。适合NestJS开发者查找学习资料和扩展组件。",
+  "better-auth/better-auth@8cb2fcc45130c889": "Better Auth是TypeScript认证框架，支持OAuth2、OIDC、SSO等，适合需要集成身份认证的开发者。亮点是功能全面、类型安全，覆盖多种认证协议。"
 }
