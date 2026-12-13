@@ -1124,5 +1124,14 @@
   "Atarity/deploy-your-own-saas@c05cab19ec523b65": "该项目汇总可自托管的日常云服务清单，适合想摆脱第三方平台、重视数据隐私的用户和自建服务爱好者参考。",
   "SeleniumHQ/docker-selenium@9b82dc9d2ca3024e": "用容器运行Selenium Grid，支持Chrome、Firefox和Edge，便于大规模浏览器自动化。适合测试开发、DevOps及需分布式Web自动化的团队。",
   "cheeriojs/cheerio@61e8c9f499fb593c": "Cheerio是快速灵活的HTML/XML解析与操作库，适合需抓取网页或处理DOM的开发者，语法类似jQuery，支持选择器。",
-  "henrygd/beszel@d10341caa64d37b6": "轻量服务器监控工具，支持历史数据、Docker统计与告警，适合自托管及家庭实验室用户。"
+  "henrygd/beszel@d10341caa64d37b6": "轻量服务器监控工具，支持历史数据、Docker统计与告警，适合自托管及家庭实验室用户。",
+  "AgriciDaniel/claude-seo@dea5e3c0181a8838": "面向 Claude Code 的通用 SEO 技能包，含 29 项子技能与 20 个子代理，覆盖技术 SEO、E-E-A-T、结构化数据、GEO/AEO、外链、本地与电商 SEO 及报告生成。适合开发者与营销人员。",
+  "mvanhorn/last30days-skill@34da00582d6d2aef": "AI代理技能，可跨Reddit、X、YouTube、TikTok等15+来源研究任意话题，适合开发者、研究者及需社交舆情分析者。",
+  "larpcity/larp@fbbbf3f2ed970999": "LarpCity主仓库，使用HLSL编写，具体用途未说明。适合参与该项目的开发者，亮点暂无。",
+  "xberg-io/xberg@6f9f871cb2161c80": "xberg 是 Rust 编写的快速文档智能引擎，支持 100+ 格式的文本、表格与元数据提取，含 OCR、转录和代码智能，适合多语言开发者及 RAG 场景。",
+  "nightly-labs/openbot@fcce143b9a6b8dfa": "OpenBot是本地优先的桌面工作区，可让Codex、Claude Code、Gemini和Grok等AI代理协同运行。适合希望在个人电脑上统一管理多AI代理的开发者。",
+  "EL4CTEO/fast-anything@2811fe3f6a99bb4c": "面向开发者的性能优化工具：针对慢命令做性能分析，在私有副本中尝试改动并验证耗时收益，给出差异与内存开销；提供CLI、MCP服务器及编码代理插件。",
+  "AlexxIT/go2rtc@1c872be5a0e6d03a": "go2rtc 是 Go 编写的摄像头流媒体与低延迟媒体网关，支持 RTSP、WebRTC、HLS 等协议，适合智能家居、自建监控及流媒体开发者。",
+  "rustdesk/rustdesk@d70bfe8b752fd0e8": "RustDesk 是开源远程桌面应用，支持自托管，作为 TeamViewer 替代。适合需要远程控制、注重数据自主的用户，覆盖 Windows、macOS、Linux、Android、iOS。",
+  "wshobson/agents@cf396f5710957769": "用Markdown编写一次插件、智能体、技能与命令，经生成器适配Claude Code、Codex CLI、Cursor等工具并带校验评估。适合多AI编码工具用户与智能体开发者。"
 }
