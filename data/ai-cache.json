@@ -1133,5 +1133,16 @@
   "EL4CTEO/fast-anything@2811fe3f6a99bb4c": "面向开发者的性能优化工具：针对慢命令做性能分析，在私有副本中尝试改动并验证耗时收益，给出差异与内存开销；提供CLI、MCP服务器及编码代理插件。",
   "AlexxIT/go2rtc@1c872be5a0e6d03a": "go2rtc 是 Go 编写的摄像头流媒体与低延迟媒体网关，支持 RTSP、WebRTC、HLS 等协议，适合智能家居、自建监控及流媒体开发者。",
   "rustdesk/rustdesk@d70bfe8b752fd0e8": "RustDesk 是开源远程桌面应用，支持自托管，作为 TeamViewer 替代。适合需要远程控制、注重数据自主的用户，覆盖 Windows、macOS、Linux、Android、iOS。",
-  "wshobson/agents@cf396f5710957769": "用Markdown编写一次插件、智能体、技能与命令，经生成器适配Claude Code、Codex CLI、Cursor等工具并带校验评估。适合多AI编码工具用户与智能体开发者。"
+  "wshobson/agents@cf396f5710957769": "用Markdown编写一次插件、智能体、技能与命令，经生成器适配Claude Code、Codex CLI、Cursor等工具并带校验评估。适合多AI编码工具用户与智能体开发者。",
+  "skuza-oss/vodka@d7046c167392c54f": "VODKA是Windows D3D12的Xbox Series兼容层与桌面启动器，面向想在PC运行Xbox Series游戏的玩家。亮点为高性能，用HLSL实现。",
+  "PurpleDoubleD/locally-uncensored@066d3ec9601489f1": "本地一体化AI桌面应用，集成聊天、图像与视频生成及编码代理，免费开源，支持Windows和Linux，无需Docker、终端或云。适合注重隐私、想本地自托管AI的普通用户和开发者。",
+  "HKUDS/Game-Anything@566c822aa2c8529d": "Game-Anything是JavaScript开源项目，用AI智能体玩浏览器游戏，结合LLM与强化学习，支持游戏化学习与游戏生成，适合AI研究者、教育技术开发者及游戏爱好者。",
+  "DeadInternetStudios/100x-engineer-skill@7a8b0135a4860948": "该项目是前Cursor工程师开发的AI编码技能，可将提示词转为经形式化验证、可投产的代码。适合使用Claude Code、Codex、Cursor等工具的开发者，亮点是形式化验证与属性测试。",
+  "Dokploy/dokploy@8c545b25e56cc46a": "Dokploy 是 Vercel、Netlify 和 Heroku 的开源替代品，用 TypeScript 编写，支持 Docker、数据库和自托管部署，适合开发者和运维人员搭建部署平台。",
+  "nvdriver/nvdriver@248ad971ab54ed7c": "用Rust编写的NVIDIA GPU净室Linux内核驱动，支持Maxwell至Blackwell架构，兼容官方580/620 CUDA、NVML、Vulkan及DRM/KMS。适合关注开源GPU驱动、Rust内核开发及NVIDIA显卡Linux兼容性的开发者。",
+  "open-policy-agent/opa@7a30cf52a48b3b13": "OPA是开源通用策略引擎，用声明式语言统一授权与合规策略。适合云原生开发者、安全与合规团队。亮点是策略即代码、语言无关、支持JSON，便于集中管理。",
+  "mullvad/mullvadvpn-app@145d34799384f1ab": "Mullvad VPN 的桌面与移动客户端，用 Rust 开发，支持 Android、iOS 及 WireGuard。适合注重隐私、需要跨平台 VPN 客户端的用户。",
+  "ClickHouse/ClickStack@0e503579797bfee5": "ClickStack是开源可观测性平台，基于ClickHouse和OpenTelemetry，统一会话回放、日志、指标、追踪与错误，助快速排查生产问题。适合运维、开发及SRE团队自建监控。",
+  "solidtime-io/solidtime@8b310de6cfa4b26d": "solidtime是现代化开源时间追踪应用，基于PHP/Laravel与Vue，支持自托管。适合需要自主管理工时记录的团队或个人。",
+  "camel-ai/camel@1489f327dc5eb574": "CAMEL是首个多智能体框架，探索智能体扩展规律。适合研究多智能体系统、大语言模型与协作AI的开发者。亮点为支持智能体社会、通信与协作，基于Python。"
 }
