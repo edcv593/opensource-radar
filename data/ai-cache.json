@@ -1144,5 +1144,21 @@
   "mullvad/mullvadvpn-app@145d34799384f1ab": "Mullvad VPN 的桌面与移动客户端，用 Rust 开发，支持 Android、iOS 及 WireGuard。适合注重隐私、需要跨平台 VPN 客户端的用户。",
   "ClickHouse/ClickStack@0e503579797bfee5": "ClickStack是开源可观测性平台，基于ClickHouse和OpenTelemetry，统一会话回放、日志、指标、追踪与错误，助快速排查生产问题。适合运维、开发及SRE团队自建监控。",
   "solidtime-io/solidtime@8b310de6cfa4b26d": "solidtime是现代化开源时间追踪应用，基于PHP/Laravel与Vue，支持自托管。适合需要自主管理工时记录的团队或个人。",
-  "camel-ai/camel@1489f327dc5eb574": "CAMEL是首个多智能体框架，探索智能体扩展规律。适合研究多智能体系统、大语言模型与协作AI的开发者。亮点为支持智能体社会、通信与协作，基于Python。"
+  "camel-ai/camel@1489f327dc5eb574": "CAMEL是首个多智能体框架，探索智能体扩展规律。适合研究多智能体系统、大语言模型与协作AI的开发者。亮点为支持智能体社会、通信与协作，基于Python。",
+  "cursor/plugins@a5fdcbb039307cec": "Cursor插件规范与官方插件，TypeScript编写，供开发者参考开发Cursor插件。",
+  "rokartur/rscode@34823b158008e214": "用 Rust 重建的 Visual Studio Code，面向关注 Rust 与编辑器实现的开发者，亮点是重写 VS Code。",
+  "gary23w/f-ck_data_brokers@110d482c11b98b22": "开源Python脚本，代你向数据经纪商发送退出和删除请求，保护个人隐私。适合关注隐私、需按CCPA/GDPR等法规维权的用户。",
+  "cheaper-inference/OmniRoute@6bdaccd01c2fabb4": "OmniRoute是开源AI网关，聚合516家提供商、304个免费模型，提供OpenAI兼容端点，支持智能路由、配额回退、缓存与密钥加密，适合用Claude Code、Cursor等工具的开发者免费调用大模型。",
+  "mozilla-firefox/firefox@afc2bcec9ec5e76c": "Mozilla Firefox 网页浏览器官方仓库，主要用 JavaScript 开发。适合想了解或参与 Firefox 开发的用户与贡献者。",
+  "CodebuffAI/freebuff@7b6db61582b5d538": "免费不限量的AI编程助手，支持桌面、终端、浏览器及全栈应用部署，并含个人AI助理Buffy。适合开发者、编程学习者及需要AI辅助编码与建站的人群。",
+  "unslothai/unsloth@64e31b0b40cf0dfc": "Unsloth 是本地运行和训练大语言模型及扩散模型的 UI，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。适合需要自托管、微调与图像生成的开发者。",
+  "Openpanel-dev/openpanel@12d22bf9738340c4": "OpenPanel是开源网页与产品分析平台，可作Mixpanel替代，支持可选自托管。适合注重隐私、需产品分析或自建方案的团队，亮点为开源、隐私友好。",
+  "mxhm11cr/WSM@a5510e0ec301ff38": "WSM用C++开发，可在Windows独立窗口中运行Mac应用，并集成Xcode、iOS模拟器和桌面功能，macOS 27支持为实验性。适合需在Windows使用Mac应用及开发工具的开发者。",
+  "superplanehq/superplane@1cf17ab772ee80dd": "Superplane是Go编写的开源工作流引擎，用于构建自有软件工厂，支持智能体编排与AI编码工作流自动化，适合开发者及自托管用户。",
+  "mnfst/llm-gateway@973d8d0dc8a070e8": "开源LLM网关，支持OpenAI兼容API、多模型路由与BYOK，适合自托管AI服务的开发者，亮点是成本与Token追踪及可观测性。",
+  "MervinPraison/PraisonAI@de3987db62a2de10": "PraisonAI是开源Python框架，用于构建AI智能体团队，支持在Telegram、Discord、Slack或WhatsApp运行，可按计划执行并设消费上限，或完全离线本地运行。适合开发者及需私有部署的受监管行业。",
+  "simstudioai/sim@c367e1dad3fc6b07": "将企业工作流转化为后台智能体，支持280+集成、持久执行与可观测性。适合需自动化流程、构建AI智能体的开发者与企业团队。",
+  "hindsightai/hindsight@c4372aa0ff93e9bb": "Hindsight是Python开源项目，为AI智能体提供可学习的记忆能力，适合开发智能体与AI记忆系统的开发者。",
+  "ahujasid/mcp-for-blender@d66596faca8e78c1": "社区插件，通过MCP协议让任意LLM控制Blender进行3D建模，适合想用AI辅助Blender创作的开发者和3D爱好者。",
+  "laravel/framework@21ec496644d47c8c": "Laravel是PHP Web应用框架，语法表达力强、优雅。适合PHP开发者构建Web应用。"
 }
