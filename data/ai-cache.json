@@ -1160,5 +1160,18 @@
   "simstudioai/sim@c367e1dad3fc6b07": "将企业工作流转化为后台智能体，支持280+集成、持久执行与可观测性。适合需自动化流程、构建AI智能体的开发者与企业团队。",
   "hindsightai/hindsight@c4372aa0ff93e9bb": "Hindsight是Python开源项目，为AI智能体提供可学习的记忆能力，适合开发智能体与AI记忆系统的开发者。",
   "ahujasid/mcp-for-blender@d66596faca8e78c1": "社区插件，通过MCP协议让任意LLM控制Blender进行3D建模，适合想用AI辅助Blender创作的开发者和3D爱好者。",
-  "laravel/framework@21ec496644d47c8c": "Laravel是PHP Web应用框架，语法表达力强、优雅。适合PHP开发者构建Web应用。"
+  "laravel/framework@21ec496644d47c8c": "Laravel是PHP Web应用框架，语法表达力强、优雅。适合PHP开发者构建Web应用。",
+  "LewisOrton/tailremote@8f37b0c3366fd40e": "极速远程桌面，原生主机仅0.5MB，支持macOS、Windows、Omarchy，经Tailscale和局域网实现超低延迟流畅串流。适合追求轻量、自托管远程桌面与屏幕共享的用户。",
+  "phone-harness/phone-harness@152ac7b9e9f269e4": "让智能体控制手机的开源Python工具，面向AI自动化与移动开发人员，可用于手机操作自动化。",
+  "anchore/syft@2c1332741bcb205d": "Syft是Go编写的CLI工具和库，可从容器镜像和文件系统生成软件物料清单（SBOM），支持CycloneDX、SPDX等格式，适合需要容器安全与依赖分析的开源及DevSecOps用户。",
+  "awesome-selfhosted/awesome-selfhosted@538d16b84b626d7e": "汇总可自建服务器运行的自由软件网络服务与Web应用清单，涵盖云、托管、隐私等主题。适合想自主部署、重视隐私的开发者和自托管爱好者参考。",
+  "openbot-hub/openbot@fcce143b9a6b8dfa": "OpenBot 是本地优先的桌面工作区，可在电脑上运行 AI 智能体团队，整合 Codex、Claude Code、Gemini 和 Grok。适合需要多模型协作的开发者。",
+  "career-ops-hq/career-ops@afa1edb1fab8b3c5": "开源AI求职助手，聚合海量职位，按简历评分，定制ATS简历与求职信，备面并跟踪申请，需手动提交。适合用Claude Code等AI命令行工具的求职者。",
+  "51bodila/all-uncensored-ai@06ff79ce77b111d2": "该项目用一条命令检测设备、挑选最佳模型并在Ollama中安装调优，实现免费、离线、私密的本地无审查AI。适合注重隐私、想在电脑或手机上自托管大模型的用户。",
+  "AstrBotDevs/AstrBot@d1800d272b3838c5": "AstrBot是Python开发的AI智能体助手与开发框架，集成多种即时通讯平台、大语言模型、插件及AI功能，适合开发者构建聊天机器人。",
+  "superradcompany/microsandbox@5f18575a0a74426a": "Microsandbox 是 Rust 编写的本地优先 microVM 运行时，面向需在本地安全隔离运行代码的开发者，支持多语言与跨平台，适合自托管沙箱场景。",
+  "browserless/browserless@57ea740f73dcb37f": "Browserless 提供 Docker 自托管无头浏览器，支持 Puppeteer、Playwright 和 AI 代理，也可用其云服务。适合需浏览器自动化的开发者。",
+  "release-it/release-it@55b11b8316bdc59f": "release-it 是 JavaScript 命令行工具，自动完成版本号更新、变更日志生成与包发布，支持 Git/GitHub/GitLab 和 CI 模式，适合需要简化发布流程的开发者与团队。",
+  "xtekky/gpt4free@a4ad21f9490aac3c": "gpt4free是Python开源项目，汇集多种强大语言模型，供开发者免费调用聊天机器人及API。适合想低成本体验GPT、DeepSeek等模型的开发者与爱好者。",
+  "elementalsouls/Claude-BugHunter@358c1dc0b4431d36": "面向漏洞赏金与外部红队工作的Claude Code技能包，含86项技能、16个斜杠命令及681条公开报告模式，覆盖24类漏洞与企业身份和基础设施攻击矩阵。适合安全测试与红队人员。"
 }
