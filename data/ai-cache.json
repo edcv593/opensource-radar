@@ -1173,5 +1173,17 @@
   "browserless/browserless@57ea740f73dcb37f": "Browserless 提供 Docker 自托管无头浏览器，支持 Puppeteer、Playwright 和 AI 代理，也可用其云服务。适合需浏览器自动化的开发者。",
   "release-it/release-it@55b11b8316bdc59f": "release-it 是 JavaScript 命令行工具，自动完成版本号更新、变更日志生成与包发布，支持 Git/GitHub/GitLab 和 CI 模式，适合需要简化发布流程的开发者与团队。",
   "xtekky/gpt4free@a4ad21f9490aac3c": "gpt4free是Python开源项目，汇集多种强大语言模型，供开发者免费调用聊天机器人及API。适合想低成本体验GPT、DeepSeek等模型的开发者与爱好者。",
-  "elementalsouls/Claude-BugHunter@358c1dc0b4431d36": "面向漏洞赏金与外部红队工作的Claude Code技能包，含86项技能、16个斜杠命令及681条公开报告模式，覆盖24类漏洞与企业身份和基础设施攻击矩阵。适合安全测试与红队人员。"
+  "elementalsouls/Claude-BugHunter@358c1dc0b4431d36": "面向漏洞赏金与外部红队工作的Claude Code技能包，含86项技能、16个斜杠命令及681条公开报告模式，覆盖24类漏洞与企业身份和基础设施攻击矩阵。适合安全测试与红队人员。",
+  "walidboulanouar/freefall@0148c965f693911d": "Freefall 是 OpenAI Skydive 的开源替代，面向 macOS 的语音与屏幕 AI 代理，兼容任意模型，适合需要语音控制桌面自动化的开发者。",
+  "openai/codex@348b97ebaf989fc2": "终端中运行的Rust编写编程智能体，适合开发者在命令行中辅助编写和处理代码。",
+  "HKUDS/DeepTutor@9e782d8ee0448e75": "DeepTutor是开源终身个性化辅导工具，基于多智能体与RAG，提供交互式学习。适合学生、自学者及教育开发者。",
+  "unslothai/unsloth@f9749721e223ff1b": "Unsloth 支持本地运行和训练大语言模型与扩散模型，兼容 GGUF、MLX 及 Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。适合需本地微调、自托管 LLM 或图像生成的开发者与研究者。",
+  "sickn33/agentic-awesome-skills@ce95344c38951891": "面向Claude Code、Codex、Cursor和Gemini CLI的可复用AI代理技能库，含3800+技能，AAS Core支持本地目录发现、代理自主选择与计划预览，提供CLI、MCP和插件。适合AI编程与工作流开发者。",
+  "massCodeIO/massCode@75afe6f5940a14cc": "本地优先的Markdown开发者工作台，集成代码片段、关联笔记、HTTP/GraphQL/WS客户端、绘图、数学笔记、开发工具及本地AI与MCP服务。适合开发者管理知识与调试API。",
+  "SigNoz/signoz@1036eb11df1d3e35": "SigNoz是开源、OpenTelemetry原生的可观测性平台，统一日志、指标和追踪，支持APM、分布式追踪、日志管理与基础设施监控，适合开发与运维团队构建更稳健应用。",
+  "agno-agi/agno@11875fd820c95310": "Agno是Python编写的主动式智能体平台，面向AI智能体开发者，提供构建与运行智能体的开发工具。",
+  "lollipopkit/ServerBox@f7669baa96a8904e": "ServerBox 是跨平台服务器监控管理应用，支持 SSH/Mosh、SFTP、Docker/Podman、Proxmox VE、BMC 与 AI Agent，并提供自托管 Web 监控。适合运维、家庭实验室及 VPS 用户。",
+  "yangshun/front-end-interview-handbook@919c39fc87965ba3": "面向忙碌工程师的前端面试准备资料，涵盖HTML、CSS、JavaScript及前端系统设计等题目，适合求职前端开发岗位、需高效复习的工程师。",
+  "jackwener/OpenCLI@cb4df4b935cdba56": "OpenCLI 可将任意网站变为命令行，并自动化已登录的 Chrome，供 Claude Code、Cursor 等 AI 代理使用；内置 170+ 网站适配器及通用浏览器操作。适合 AI 代理开发者与自动化用户。",
+  "assafelovic/gpt-researcher@0ed4fee566778047": "基于Python的自主研究代理，可调用任意LLM提供商对任意数据开展深度研究，适合AI开发者、研究人员及自动化信息检索用户。"
 }
