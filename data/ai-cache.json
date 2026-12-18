@@ -1185,5 +1185,15 @@
   "lollipopkit/ServerBox@f7669baa96a8904e": "ServerBox 是跨平台服务器监控管理应用，支持 SSH/Mosh、SFTP、Docker/Podman、Proxmox VE、BMC 与 AI Agent，并提供自托管 Web 监控。适合运维、家庭实验室及 VPS 用户。",
   "yangshun/front-end-interview-handbook@919c39fc87965ba3": "面向忙碌工程师的前端面试准备资料，涵盖HTML、CSS、JavaScript及前端系统设计等题目，适合求职前端开发岗位、需高效复习的工程师。",
   "jackwener/OpenCLI@cb4df4b935cdba56": "OpenCLI 可将任意网站变为命令行，并自动化已登录的 Chrome，供 Claude Code、Cursor 等 AI 代理使用；内置 170+ 网站适配器及通用浏览器操作。适合 AI 代理开发者与自动化用户。",
-  "assafelovic/gpt-researcher@0ed4fee566778047": "基于Python的自主研究代理，可调用任意LLM提供商对任意数据开展深度研究，适合AI开发者、研究人员及自动化信息检索用户。"
+  "assafelovic/gpt-researcher@0ed4fee566778047": "基于Python的自主研究代理，可调用任意LLM提供商对任意数据开展深度研究，适合AI开发者、研究人员及自动化信息检索用户。",
+  "yihui-dev/awesome-opus5-5-videos@dda9d4091544b1d5": "收集用Claude Opus 5.5制作的爆款视频及其提示词，可对照原片与Skillry重制版，定期更新。适合AI视频创作者、提示词爱好者及创意编程学习者参考。",
+  "multica-ai/multica@ea3fccb29bebb120": "面向编码智能体的团队工作空间，可将Antigravity、Claude Code、Codex等接入同一共享看板，支持自托管。适合使用多种编码智能体协作的研发团队。",
+  "tiann/iDroid@f86fdf2ad518eabc": "iDroid 用 C++ 开发，目标是让 Android 设备打开应用即进入 iOS 体验，适合对跨系统模拟感兴趣的技术用户。",
+  "simular-ai/Agent-S@83b2c9f3db6fa8c8": "Agent-S是开源计算机使用智能体，支持GUI操作、规划、记忆与检索增强，适合研究AI代理和计算机自动化的开发者。",
+  "zealdocs/zeal@c869c9299cc131d1": "Zeal 是离线文档浏览器，可作个人参考库并即时搜索，适合开发者查阅 API 文档。",
+  "HerbertHe/iptv-sources@2ea245a18a3bc4f2": "自动更新IPTV源，支持Docker、Kodi、TVBox等。适合需要稳定直播源的用户。",
+  "zeroclaw-labs/zeroclaw@f6e6f563c8c95d8b": "Rust编写的快速轻量全自主AI个人助理基础设施，支持任意操作系统与平台，可随处部署、自由替换组件，适合自托管AI助理的开发者。",
+  "fleetdm/fleet@a2a501f1d5cf087d": "Fleet 是面向各操作系统的 AI 原生设备管理开源工具，支持 macOS、Linux、iOS 等，适合运维与安全团队进行端点管理、补丁和漏洞管理。",
+  "webpack/webpack@4c1573bf58f8b380": "webpack是JavaScript模块打包器，可将多模块打包为少量资源，支持代码分割按需加载，并通过loader处理CommonJS、ES6、CSS、图片等及自定义类型。适合前端开发者构建优化Web应用。",
+  "davila7/claude-code-templates@71d1bcdd4adca3eb": "面向 Claude Code 的开源组件注册表与 CLI，汇集 agents、commands、skills、hooks、MCP、设置和 mods，适合使用 Claude Code 并需查找、管理扩展组件的开发者。"
 }
