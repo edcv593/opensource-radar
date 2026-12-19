@@ -1195,5 +1195,9 @@
   "zeroclaw-labs/zeroclaw@f6e6f563c8c95d8b": "Rust编写的快速轻量全自主AI个人助理基础设施，支持任意操作系统与平台，可随处部署、自由替换组件，适合自托管AI助理的开发者。",
   "fleetdm/fleet@a2a501f1d5cf087d": "Fleet 是面向各操作系统的 AI 原生设备管理开源工具，支持 macOS、Linux、iOS 等，适合运维与安全团队进行端点管理、补丁和漏洞管理。",
   "webpack/webpack@4c1573bf58f8b380": "webpack是JavaScript模块打包器，可将多模块打包为少量资源，支持代码分割按需加载，并通过loader处理CommonJS、ES6、CSS、图片等及自定义类型。适合前端开发者构建优化Web应用。",
-  "davila7/claude-code-templates@71d1bcdd4adca3eb": "面向 Claude Code 的开源组件注册表与 CLI，汇集 agents、commands、skills、hooks、MCP、设置和 mods，适合使用 Claude Code 并需查找、管理扩展组件的开发者。"
+  "davila7/claude-code-templates@71d1bcdd4adca3eb": "面向 Claude Code 的开源组件注册表与 CLI，汇集 agents、commands、skills、hooks、MCP、设置和 mods，适合使用 Claude Code 并需查找、管理扩展组件的开发者。",
+  "stablyai/orca@a3c8f2589358fcc8": "Orca 可用自有订阅运行多机器人集群（如 Claude Code、Grok、Codex），支持桌面、移动端和远程运行时，适合需要多 AI 代理编排与自动化的开发者。",
+  "EL4CTEO/fast-anything@25d32130f2a0199f": "Rust 编写的性能优化工具，通过 CLI、MCP 服务器和编码代理插件，定位慢点、在私有副本中测试修复，并用 diff 和内存开销证明节省的时间。适合开发者与 AI 编码代理用户。",
+  "QwenLM/qwen-code@fb840fd91e777c66": "QwenLM/qwen-code 是开源 AI 编程智能体，支持终端、IDE、桌面、浏览器和聊天，具备 MCP、子智能体、技能、多模型与 SDK。适合开发者及需要 AI 辅助编码的团队。",
+  "lapce/lapce@92808d0c9b3a1917": "Lapce是用Rust编写的快速强大代码编辑器，支持Vim，适合开发者与文本编辑用户。"
 }
