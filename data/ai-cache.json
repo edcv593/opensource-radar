@@ -1199,5 +1199,15 @@
   "stablyai/orca@a3c8f2589358fcc8": "Orca 可用自有订阅运行多机器人集群（如 Claude Code、Grok、Codex），支持桌面、移动端和远程运行时，适合需要多 AI 代理编排与自动化的开发者。",
   "EL4CTEO/fast-anything@25d32130f2a0199f": "Rust 编写的性能优化工具，通过 CLI、MCP 服务器和编码代理插件，定位慢点、在私有副本中测试修复，并用 diff 和内存开销证明节省的时间。适合开发者与 AI 编码代理用户。",
   "QwenLM/qwen-code@fb840fd91e777c66": "QwenLM/qwen-code 是开源 AI 编程智能体，支持终端、IDE、桌面、浏览器和聊天，具备 MCP、子智能体、技能、多模型与 SDK。适合开发者及需要 AI 辅助编码的团队。",
-  "lapce/lapce@92808d0c9b3a1917": "Lapce是用Rust编写的快速强大代码编辑器，支持Vim，适合开发者与文本编辑用户。"
+  "lapce/lapce@92808d0c9b3a1917": "Lapce是用Rust编写的快速强大代码编辑器，支持Vim，适合开发者与文本编辑用户。",
+  "anthropics/rattle@5feb6a3531244c00": "该项目暂无简介，仅知用Rust编写，用途、适合人群与亮点均无法确认。",
+  "jub0t/Concat@9360f084db2be661": "Concat 是开源 CapCut 替代品，基于 Rust，支持 MCP、FFmpeg、非线性编辑、离线优先与自托管，适合视频创作者及自动化剪辑用户。",
+  "magnitudedev/magnitude@6591cedbcad5cccf": "开源推理引擎，将模型分布到GPU、内存和SSD，让普通Mac和PC也能运行。支持Apple Silicon、NVIDIA、AMD、Intel或纯CPU。适合想在日常设备本地跑模型的用户。",
+  "assistant-ui/assistant-ui@37218db681d49817": "面向 AI 聊天的 TypeScript/React 组件库，提供聊天界面 UI 组件，适合用 React 构建 AI 聊天机器人、Copilot 等对话应用的开发者。",
+  "cheaper-inference/OmniRoute@6815c487944dcedb": "OmniRoute是开源AI网关，聚合540家供应商、311个免费模型，提供OpenAI兼容端点，支持智能路由、配额回退、缓存与密钥加密，适合用Claude Code、Cursor等工具的开发者。",
+  "mvanhorn/last30days-skill@c8283b41d744a67c": "AI代理技能，可在Reddit、X、YouTube、TikTok等15+来源跨平台调研任意话题。适合AI代理开发者、Claude Code用户及需自动化社媒情报的研究者。",
+  "ultraworkers/claw-code@5839d90b41ad7ca8": "Rust 编写的智能体管理博物馆展品，由 Gajae-Code/LazyCodex 全程无人工干预开发维护，适合关注自主编程与 Rust 项目者。",
+  "agalwood/Motrix@a648bd13c9960745": "Motrix 是一款全功能下载管理器，支持 HTTP、BT、磁力链接等，基于 TypeScript 与 Electron，跨 Windows、macOS、Linux。适合需要多协议下载的普通用户。",
+  "voideditor/void@23b4c65334750525": "Void 是开源代码编辑器，集成 ChatGPT、Claude、Copilot 等 LLM 能力，面向开发者，可作为 Cursor 或 VS Code 的替代选择。",
+  "pulumi/pulumi@70131d0c8725983f": "Pulumi 是 Go 编写的开源基础设施即代码工具，支持用 Python、TypeScript、Go、C# 等语言管理 AWS、Azure、GCP、Kubernetes 等云资源，适合熟悉通用编程语言的开发者。"
 }
