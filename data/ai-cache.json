@@ -1209,5 +1209,11 @@
   "ultraworkers/claw-code@5839d90b41ad7ca8": "Rust 编写的智能体管理博物馆展品，由 Gajae-Code/LazyCodex 全程无人工干预开发维护，适合关注自主编程与 Rust 项目者。",
   "agalwood/Motrix@a648bd13c9960745": "Motrix 是一款全功能下载管理器，支持 HTTP、BT、磁力链接等，基于 TypeScript 与 Electron，跨 Windows、macOS、Linux。适合需要多协议下载的普通用户。",
   "voideditor/void@23b4c65334750525": "Void 是开源代码编辑器，集成 ChatGPT、Claude、Copilot 等 LLM 能力，面向开发者，可作为 Cursor 或 VS Code 的替代选择。",
-  "pulumi/pulumi@70131d0c8725983f": "Pulumi 是 Go 编写的开源基础设施即代码工具，支持用 Python、TypeScript、Go、C# 等语言管理 AWS、Azure、GCP、Kubernetes 等云资源，适合熟悉通用编程语言的开发者。"
+  "pulumi/pulumi@70131d0c8725983f": "Pulumi 是 Go 编写的开源基础设施即代码工具，支持用 Python、TypeScript、Go、C# 等语言管理 AWS、Azure、GCP、Kubernetes 等云资源，适合熟悉通用编程语言的开发者。",
+  "BitterSecurity/Decepticon@0da4c9d856106678": "面向红队的自主黑客智能体，基于Python与LLM/LangChain/LangGraph，用于AI渗透测试和自主漏洞利用测试，适合安全研究人员与红队人员。",
+  "gary23w/f-ck_data_brokers@d6425f5633635c7f": "开源Python脚本，代你向数据经纪商发送退出和删除请求，保护个人隐私。适合关注隐私、需按CCPA/GDPR等法规清理个人数据的用户。",
+  "Koimsurai/Arke@b05c15a6a4831820": "Arke 是面向 Windows 的快速美观文件资源管理器，用 Rust 和 GPUI 构建，主打不让人等待，适合追求流畅体验的 Windows 11 用户。",
+  "mxhm11cr/WSM@956af91aae2f3063": "WSM 用 C++ 开发，可在 Windows 上以独立窗口运行 Mac 应用，或切换 Mac 模式使用完整桌面。对 macOS Tahoe 较稳定，macOS 27 仍属实验性。适合想在 Windows 上体验 Mac 应用的用户。",
+  "bmad-code-org/BMAD-METHOD@8573fe5565323a37": "BMAD-METHOD是面向敏捷AI驱动开发的突破性方法，基于Python，涉及敏捷、上下文工程、SDLC与规范驱动开发，适合关注AI辅助软件开发的团队与开发者。",
+  "khoj-ai/khoj@d996c6ddd494aa10": "Khoj是私有AI第二大脑，可从网络和文档中获取答案，支持自定义智能体、定时自动化和深度研究，并能将任意在线或本地LLM接入为个人AI。适合注重隐私、需自托管AI助手的研究者和效率工具用户。"
 }
