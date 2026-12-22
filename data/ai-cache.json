@@ -1215,5 +1215,15 @@
   "Koimsurai/Arke@b05c15a6a4831820": "Arke 是面向 Windows 的快速美观文件资源管理器，用 Rust 和 GPUI 构建，主打不让人等待，适合追求流畅体验的 Windows 11 用户。",
   "mxhm11cr/WSM@956af91aae2f3063": "WSM 用 C++ 开发，可在 Windows 上以独立窗口运行 Mac 应用，或切换 Mac 模式使用完整桌面。对 macOS Tahoe 较稳定，macOS 27 仍属实验性。适合想在 Windows 上体验 Mac 应用的用户。",
   "bmad-code-org/BMAD-METHOD@8573fe5565323a37": "BMAD-METHOD是面向敏捷AI驱动开发的突破性方法，基于Python，涉及敏捷、上下文工程、SDLC与规范驱动开发，适合关注AI辅助软件开发的团队与开发者。",
-  "khoj-ai/khoj@d996c6ddd494aa10": "Khoj是私有AI第二大脑，可从网络和文档中获取答案，支持自定义智能体、定时自动化和深度研究，并能将任意在线或本地LLM接入为个人AI。适合注重隐私、需自托管AI助手的研究者和效率工具用户。"
+  "khoj-ai/khoj@d996c6ddd494aa10": "Khoj是私有AI第二大脑，可从网络和文档中获取答案，支持自定义智能体、定时自动化和深度研究，并能将任意在线或本地LLM接入为个人AI。适合注重隐私、需自托管AI助手的研究者和效率工具用户。",
+  "ersinkoc/phonebox@137a405dc713a86e": "将旧安卓手机变为Windows、Linux和macOS的桌面触控面板，提供160多个小部件和35个模板，支持PC状态、AI编程配额、媒体、智能家居与自动化，25种语言，USB或Wi-Fi连接，无需root、账户或云。适合想复用旧手机做控制台的用户。",
+  "the-shop/mitnc@8a8ad24d616f7c78": "MITNC-1.0许可证：采用MIT式宽松条款，但明确排除Anthropic公司适用。适合需在开源项目中限制特定商业实体使用的开发者参考。",
+  "jonathanmuller/NoModem@d812d4feba8824c5": "基于ESP32-S3的软件定义LTE方案，无需调制解调器芯片和SIM卡，用Wi-Fi射频实现SoftSIM、真实IP及UDP/TCP套接字，并含只接收蜂窝扫描器。适合嵌入式与通信爱好者。",
+  "sickn33/agentic-awesome-skills@87b392971feb09cb": "面向Claude Code、Codex、Cursor和Gemini CLI的可复用AI智能体技能库，含3900+技能，AAS Core支持本地目录发现、智能体自主选择与计划预览，提供CLI、MCP和插件。适合AI编程与工作流开发者。",
+  "LewisOrton/tailremote@ddd55d32258a8d37": "Tailremote是超低延迟远程桌面工具，原生主机仅0.5MB，支持macOS、Windows、Linux，通过Tailscale和局域网连接，画面流畅。适合追求轻量、自托管远程桌面方案的用户。",
+  "heygen-com/hyperframes@2a9b7be8c3109ec6": "开源AI视频编辑器，可用Claude Code、Codex或HyperFrames Studio编辑与生成视频，写HTML渲染MP4。适合AI视频创作与动效开发者。",
+  "microsoft/PowerToys@326c050bc9dc9968": "微软PowerToys是Windows效率工具集，适合想提升操作效率与自定义体验的用户，含窗口布局、取色器、键盘管理、批量重命名等实用功能。",
+  "marimo-team/marimo@c2c8a7aebb834d48": "marimo 是响应式 Python 笔记本，支持与智能体结对编程、按脚本执行、作为应用分享并用 Git 版本管理。适合数据科学、机器学习与开发人员。",
+  "Leaflet/Leaflet@887abbda96b07b9b": "Leaflet是领先的JavaScript交互式地图库，适合前端开发者构建网页地图。亮点是轻量易用、开源，专注地图展示与交互。",
+  "koreader/koreader@d2a19086eb45b52b": "KOReader 是开源电子书阅读器，支持 PDF、EPUB、DjVu、FB2 等格式，可运行于 Kindle、Kobo、PocketBook 及 Android 设备。适合电子墨水屏用户与多格式阅读需求者，亮点为格式丰富、跨设备、支持重排。"
 }
