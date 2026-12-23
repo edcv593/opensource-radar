@@ -1225,5 +1225,17 @@
   "microsoft/PowerToys@326c050bc9dc9968": "微软PowerToys是Windows效率工具集，适合想提升操作效率与自定义体验的用户，含窗口布局、取色器、键盘管理、批量重命名等实用功能。",
   "marimo-team/marimo@c2c8a7aebb834d48": "marimo 是响应式 Python 笔记本，支持与智能体结对编程、按脚本执行、作为应用分享并用 Git 版本管理。适合数据科学、机器学习与开发人员。",
   "Leaflet/Leaflet@887abbda96b07b9b": "Leaflet是领先的JavaScript交互式地图库，适合前端开发者构建网页地图。亮点是轻量易用、开源，专注地图展示与交互。",
-  "koreader/koreader@d2a19086eb45b52b": "KOReader 是开源电子书阅读器，支持 PDF、EPUB、DjVu、FB2 等格式，可运行于 Kindle、Kobo、PocketBook 及 Android 设备。适合电子墨水屏用户与多格式阅读需求者，亮点为格式丰富、跨设备、支持重排。"
+  "koreader/koreader@d2a19086eb45b52b": "KOReader 是开源电子书阅读器，支持 PDF、EPUB、DjVu、FB2 等格式，可运行于 Kindle、Kobo、PocketBook 及 Android 设备。适合电子墨水屏用户与多格式阅读需求者，亮点为格式丰富、跨设备、支持重排。",
+  "e2e-inc/e2e@d80114213dca3d2d": "e2e是开源端到端测试框架，支持Web、移动和桌面，可用精确定位器或自然语言步骤编写测试。适合QA与自动化测试开发者。",
+  "zed-industries/gpui@3517123be966389c": "面向Rust开发者的GPU加速开源UI框架，融合即时与保留模式，支持桌面、移动和Web跨平台。适合需要高性能跨端界面的Rust应用开发者。",
+  "tiann/iDroid@4e773385ca553ab6": "iDroid 是一个 C++ 项目，目标是在普通 Android 应用中原生运行未修改的 iOS，也支持 iPadOS、macOS、watchOS 和 tvOS，无需 root、无需模拟。适合对跨系统运行和底层技术感兴趣的开发者。",
+  "cheaper-inference/OmniRoute@4da111cbb57c5135": "OmniRoute是开源AI网关，提供OpenAI兼容端点，聚合541家供应商与311个免费模型，支持智能路由、配额回退、缓存与密钥加密，适合用Claude Code、Cursor等工具的开发者。",
+  "sickn33/agentic-awesome-skills@3e617f1ba8d68dfa": "面向Claude Code、Codex、Cursor等AI编程工具的可复用技能库，含3900+技能，支持本地目录发现、智能体自主选择与计划预览，提供CLI、MCP和插件。适合AI开发者与编程用户。",
+  "ACE-Music/ACE-Music-V1-Flash@e90364dcdac878fd": "ACE Music V1 Flash 可在本地电脑上将文本生成完整歌曲，生成速度快于播放。适合想在本地运行 AI 音乐生成的研究者与开发者，支持 MLX、PyTorch/vLLM 和 C++。",
+  "EverMind-AI/EverOS@a038b90fe7d632f3": "EverOS 是面向 AI 智能体的本地优先共享 Markdown 记忆库，支持 Claude Code、Codex、OpenClaw、Hermes 和 DeepSeek Harness。适合需要长期记忆与上下文管理的智能体开发者。",
+  "modelscope/ms-swift@b7177f0b7de68b82": "ModelScope开源大模型训练框架，支持1000+语言、多模态及MoE模型的微调与后训练，涵盖SFT、LoRA、RLHF、GRPO等方法，可在单卡到多节点集群运行。适合大模型训练与研究人员。",
+  "CoplayDev/unity-mcp@f10810c5f549275d": "Unity MCP 是连接 AI 助手与 Unity 编辑器的桥梁，让大模型能管理资源、控制场景、编辑脚本并自动化任务。适合使用 Claude、Copilot 等工具的 Unity 游戏开发者。",
+  "fission/fission@728055b2edcede44": "Fission是Kubernetes上的快速简单无服务器函数框架，用Go开发。适合云原生开发者、DevOps及需在K8s部署函数即服务（FaaS）的团队。",
+  "twbs/bootstrap@39c709f79d463dd9": "Bootstrap是流行的HTML、CSS和JavaScript框架，用于开发响应式、移动优先的网页项目。适合前端开发者及需要快速搭建界面的建站人员，亮点是响应式与移动优先。",
+  "dkhamsing/open-source-ios-apps@91c7541c4feeea99": "开源iOS应用协作清单，收录iPhone、iPad、Apple TV、Vision Pro及watchOS等示例项目。适合iOS开发者、学习者及寻找开源应用参考的人。"
 }
