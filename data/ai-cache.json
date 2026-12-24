@@ -1237,5 +1237,14 @@
   "CoplayDev/unity-mcp@f10810c5f549275d": "Unity MCP 是连接 AI 助手与 Unity 编辑器的桥梁，让大模型能管理资源、控制场景、编辑脚本并自动化任务。适合使用 Claude、Copilot 等工具的 Unity 游戏开发者。",
   "fission/fission@728055b2edcede44": "Fission是Kubernetes上的快速简单无服务器函数框架，用Go开发。适合云原生开发者、DevOps及需在K8s部署函数即服务（FaaS）的团队。",
   "twbs/bootstrap@39c709f79d463dd9": "Bootstrap是流行的HTML、CSS和JavaScript框架，用于开发响应式、移动优先的网页项目。适合前端开发者及需要快速搭建界面的建站人员，亮点是响应式与移动优先。",
-  "dkhamsing/open-source-ios-apps@91c7541c4feeea99": "开源iOS应用协作清单，收录iPhone、iPad、Apple TV、Vision Pro及watchOS等示例项目。适合iOS开发者、学习者及寻找开源应用参考的人。"
+  "dkhamsing/open-source-ios-apps@91c7541c4feeea99": "开源iOS应用协作清单，收录iPhone、iPad、Apple TV、Vision Pro及watchOS等示例项目。适合iOS开发者、学习者及寻找开源应用参考的人。",
+  "saadkamal/opensky@257252de8eb68da3": "OpenSky是macOS、Windows和Linux上的开源桌面语音/文本控制工具，可用ChatGPT、Gemini Live，或经Ollama与Whisper离线运行。适合想用AI语音助手自动化操作桌面、并重视本地离线选项的用户。",
+  "MemTensor/MemOS@bbd27eac594eebab": "MemOS是一个面向LLM与AI代理的自进化记忆操作系统，提供超持久记忆、混合检索和跨任务技能复用，可节省35.24% token，支持DeepSeek Harness。适合开发AI代理与需长期记忆的开发者。",
+  "OpenCTI-Platform/opencti@e57fa2df1d563afb": "OpenCTI是开源网络威胁情报平台，用TypeScript开发，面向网络安全与威胁情报人员，支持CTI、OSINT等情报整合。",
+  "pranshuparmar/witr@c3a4f5b49acdaeee": "witr 是 Go 编写的 CLI/TUI 工具，用于追溯进程、端口、容器或文件的启动来源，适合运维、DevOps 和故障排查人员。",
+  "paperless-ngx/paperless-ngx@77dc14d67eeb55ba": "paperless-ngx是社区支持的增强型文档管理系统，可扫描、索引并归档所有文档，支持OCR与机器学习。适合需数字化管理纸质文件的个人或团队。",
+  "repowise-dev/repowise@f37781fde87fd5ef": "面向编码智能体的开源代码索引，可减少99%文件打开量，并关联函数调用者、测试、历史、性能与生产错误。适合使用Claude Code、Cursor等智能体的开发者。",
+  "codewhale-hq/Codewhale@fa833e137d35c551": "Codewhale 是 Rust 编写的开源 AI 编程代理，支持终端、网页和桌面，兼容本地及 OpenAI 接口模型，适合开发者与多代理编排场景。",
+  "kortix-ai/CompanyOS@7bc65e852f8a8e9b": "Kortix CompanyOS是面向AI原生公司的开源操作系统，可连接数据源、编排智能体，统一管理技能、记忆与连接器，支持任意模型及自托管。适合构建企业级AI工作空间与多智能体平台的开发者及团队。",
+  "Shubhamsaboo/awesome-llm-apps@50ff4779f7811dab": "该项目汇集100多个免费开源的AI智能体、智能体技能与RAG应用，使用Python。适合想学习或实践大模型应用开发的开发者。"
 }
