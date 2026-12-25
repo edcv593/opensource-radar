@@ -1246,5 +1246,18 @@
   "repowise-dev/repowise@f37781fde87fd5ef": "面向编码智能体的开源代码索引，可减少99%文件打开量，并关联函数调用者、测试、历史、性能与生产错误。适合使用Claude Code、Cursor等智能体的开发者。",
   "codewhale-hq/Codewhale@fa833e137d35c551": "Codewhale 是 Rust 编写的开源 AI 编程代理，支持终端、网页和桌面，兼容本地及 OpenAI 接口模型，适合开发者与多代理编排场景。",
   "kortix-ai/CompanyOS@7bc65e852f8a8e9b": "Kortix CompanyOS是面向AI原生公司的开源操作系统，可连接数据源、编排智能体，统一管理技能、记忆与连接器，支持任意模型及自托管。适合构建企业级AI工作空间与多智能体平台的开发者及团队。",
-  "Shubhamsaboo/awesome-llm-apps@50ff4779f7811dab": "该项目汇集100多个免费开源的AI智能体、智能体技能与RAG应用，使用Python。适合想学习或实践大模型应用开发的开发者。"
+  "Shubhamsaboo/awesome-llm-apps@50ff4779f7811dab": "该项目汇集100多个免费开源的AI智能体、智能体技能与RAG应用，使用Python。适合想学习或实践大模型应用开发的开发者。",
+  "anomalyco/blood@54da096ed5338d4a": "Blood 是用 C 编写的快速编程语言，面向系统编程，提供 CLI 与编译器，支持精化类型，适合追求性能、构建各类程序的开发者。",
+  "sickn33/agentic-awesome-skills@b02f1fb051964844": "面向Claude Code、Codex、Cursor等AI编程工具的可复用技能库，含近4000项技能，支持本地目录发现、代理自主选择与计划预览，提供CLI、MCP和插件，适合AI开发者与编程用户。",
+  "mvanhorn/last30days-skill@9d2fc670d3832307": "这是一个AI代理技能，可跨Reddit、X、YouTube、TikTok等15+来源研究任意话题，适合用Claude Code、Cursor等工具的AI开发者与研究者做社交搜索和自动化调研。",
+  "libracoder/kiri@419ae5b0b0f00738": "Kiri 是 Rust 编写的轻量快速容器工具，支持 macOS、Windows 和 Linux，可创建容器并生成免费公开链接分享。适合需要跨平台容器运行与分享的开发者。",
+  "TencentCloud/Octop@51559aef2c249304": "腾讯云开源的自托管AI助手，支持多用户、多智能体，具备长期记忆与知识库，适合需要本地部署、注重数据隐私的开发者与团队使用。",
+  "langgenius/dify@003678aa6fbda7f3": "开源AI工作流平台，支持构建Agentic工作流与RAG管线，集成多种模型与工具，可云端或私有化部署，适合团队从原型到生产。",
+  "ComposioHQ/composio@6ae5b24a9e616a4a": "Composio是AI代理集成层，提供2500+工具包、托管认证、工具搜索与沙箱执行，适合开发AI代理、LLM应用及工具调用的开发者，基于TypeScript。",
+  "chromedp/chromedp@57fbb77da32ba1f1": "chromedp让Go通过Chrome DevTools协议驱动Chrome，实现浏览器自动化、网页抓取、测试、截图和PDF生成，无需Node、Selenium或WebDriver，适合Go开发者。",
+  "lollipopkit/ServerBox@3c20e3b929a4ad8a": "ServerBox是跨平台服务器监控管理应用，支持SSH/Mosh、SFTP、Docker/Podman、Proxmox VE、BMC等，含自托管Web监控与AI Agent，基于Flutter和Rust。适合需要统一管理VPS、家庭实验室及多平台服务器的运维人员。",
+  "Unstructured-IO/unstructured@923f785e39a41cbf": "Unstructured是开源ETL工具，将PDF、DOCX等复杂文档转换为结构化数据，供语言模型使用。适合NLP、LLM及数据管道开发者。",
+  "BuilderIO/agent-native@24a90e0fba0deac0": "BuilderIO/agent-native 是一个基于 TypeScript 的智能体框架，用于构建能适应每位用户的生成式 UI 应用。适合开发 AI 代理和 React 应用的开发者，支持 MCP 与开源扩展。",
+  "blader/humanizer@d9bfb40368f1d8bf": "一个Python智能体技能，用于去除文本中的AI生成痕迹，让文字更自然。适合使用ChatGPT、Claude等工具写作、需润色文本的用户。",
+  "moeru-ai/airi@22f8550c13cc9f50": "自托管AI伴侣项目，支持实时语音聊天及玩Minecraft、Factorio，兼容Web/macOS/Windows。适合AI虚拟主播、数字生命爱好者及开发者。"
 }
