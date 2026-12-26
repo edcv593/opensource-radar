@@ -3,7 +3,7 @@
     "full_name": "morluto/rea",
     "url": "https://github.com/morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-    "stars": 510826,
+    "stars": 511044,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -27,13 +27,13 @@
       "touhou",
       "typescript"
     ],
-    "updated_at": "2026-12-26T00:22:26Z",
+    "updated_at": "2026-12-26T07:15:21Z",
     "created_at": "2026-04-14T00:51:32Z",
-    "day_growth": 603,
-    "week_growth": 6682,
-    "month_growth": 33109,
+    "day_growth": 821,
+    "week_growth": 6900,
+    "month_growth": 33327,
     "category": "AI / 大模型",
-    "trend_score": 6719.95
+    "trend_score": 6937.95
   },
   {
     "full_name": "freeCodeCamp/freeCodeCamp",
@@ -70,7 +70,7 @@
     "full_name": "openclaw/openclaw",
     "url": "https://github.com/openclaw/openclaw",
     "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-    "stars": 396767,
+    "stars": 396821,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -81,13 +81,13 @@
       "own-your-data",
       "personal"
     ],
-    "updated_at": "2026-12-25T07:35:19Z",
+    "updated_at": "2026-12-26T07:13:56Z",
     "created_at": "2025-11-24T10:16:47Z",
-    "day_growth": 0,
-    "week_growth": 340,
-    "month_growth": 1594,
+    "day_growth": 54,
+    "week_growth": 394,
+    "month_growth": 1648,
     "category": "AI / 大模型",
-    "trend_score": 377.95
+    "trend_score": 431.95
   },
   {
     "full_name": "nilbuild/developer-roadmap",
@@ -175,7 +175,7 @@
     "full_name": "deepseek-ai/deepseek-harness",
     "url": "https://github.com/deepseek-ai/deepseek-harness",
     "description": "DeepSeek Harness: Everything is a Plugin.",
-    "stars": 280085,
+    "stars": 300453,
     "language": "TypeScript",
     "topics": [
       "ai-agents",
@@ -183,19 +183,19 @@
       "dsh",
       "dsh-plugin"
     ],
-    "updated_at": "2026-11-13T07:56:50Z",
+    "updated_at": "2026-12-26T07:14:08Z",
     "created_at": "2026-08-13T11:56:32Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 0,
+    "day_growth": 20368,
+    "week_growth": 20368,
+    "month_growth": 20368,
     "category": "AI Agent",
-    "trend_score": 37.95
+    "trend_score": 20405.95
   },
   {
     "full_name": "NousResearch/hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
     "description": "The agent that grows with you",
-    "stars": 276229,
+    "stars": 276294,
     "language": "Python",
     "topics": [
       "ai",
@@ -212,13 +212,13 @@
       "nous-research",
       "openai"
     ],
-    "updated_at": "2026-12-26T00:14:50Z",
+    "updated_at": "2026-12-26T07:03:09Z",
     "created_at": "2025-07-22T22:22:28Z",
-    "day_growth": 170,
-    "week_growth": 1888,
-    "month_growth": 10021,
+    "day_growth": 235,
+    "week_growth": 1953,
+    "month_growth": 10086,
     "category": "AI / 大模型",
-    "trend_score": 1925.95
+    "trend_score": 1990.95
   },
   {
     "full_name": "anomalyco/opencode",
@@ -274,7 +274,7 @@
     "full_name": "n8n-io/n8n",
     "url": "https://github.com/n8n-io/n8n",
     "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-    "stars": 215550,
+    "stars": 215571,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -298,19 +298,19 @@
       "workflow",
       "workflow-automation"
     ],
-    "updated_at": "2026-12-25T23:58:55Z",
+    "updated_at": "2026-12-26T07:06:58Z",
     "created_at": "2019-06-22T09:24:21Z",
-    "day_growth": 91,
-    "week_growth": 929,
-    "month_growth": 3363,
+    "day_growth": 112,
+    "week_growth": 950,
+    "month_growth": 3384,
     "category": "AI / 大模型",
-    "trend_score": 966.95
+    "trend_score": 987.95
   },
   {
     "full_name": "stablyai/orca",
     "url": "https://github.com/stablyai/orca",
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "stars": 213351,
+    "stars": 213960,
     "language": "TypeScript",
     "topics": [
       "ade",
@@ -334,13 +334,13 @@
       "worktrees",
       "yc-backed"
     ],
-    "updated_at": "2026-12-26T00:24:29Z",
+    "updated_at": "2026-12-26T07:15:54Z",
     "created_at": "2026-03-17T03:28:57Z",
-    "day_growth": 1440,
-    "week_growth": 18383,
-    "month_growth": 74159,
+    "day_growth": 2049,
+    "week_growth": 18992,
+    "month_growth": 74768,
     "category": "AI Agent",
-    "trend_score": 18420.95
+    "trend_score": 19029.95
   },
   {
     "full_name": "DietrichGebert/ponytail",
@@ -454,7 +454,7 @@
     "full_name": "ollama/ollama",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-    "stars": 191404,
+    "stars": 191437,
     "language": "Go",
     "topics": [
       "deepseek",
@@ -472,19 +472,19 @@
       "ollama",
       "qwen"
     ],
-    "updated_at": "2026-12-26T00:21:17Z",
+    "updated_at": "2026-12-26T07:11:56Z",
     "created_at": "2023-06-26T19:39:32Z",
-    "day_growth": 75,
-    "week_growth": 971,
-    "month_growth": 7010,
+    "day_growth": 108,
+    "week_growth": 1004,
+    "month_growth": 7043,
     "category": "AI / 大模型",
-    "trend_score": 1008.95
+    "trend_score": 1041.95
   },
   {
     "full_name": "Significant-Gravitas/AutoGPT",
     "url": "https://github.com/Significant-Gravitas/AutoGPT",
     "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-    "stars": 188728,
+    "stars": 188731,
     "language": "Python",
     "topics": [
       "agentic-ai",
@@ -508,13 +508,13 @@
       "self-hosted",
       "workflow-automation"
     ],
-    "updated_at": "2026-12-26T00:03:35Z",
+    "updated_at": "2026-12-26T07:07:22Z",
     "created_at": "2023-03-16T09:21:07Z",
-    "day_growth": 10,
-    "week_growth": 118,
-    "month_growth": 524,
+    "day_growth": 13,
+    "week_growth": 121,
+    "month_growth": 527,
     "category": "AI / 大模型",
-    "trend_score": 155.95
+    "trend_score": 158.95
   },
   {
     "full_name": "flutter/flutter",
@@ -647,7 +647,7 @@
     "full_name": "langgenius/dify",
     "url": "https://github.com/langgenius/dify",
     "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-    "stars": 163692,
+    "stars": 163725,
     "language": "Python",
     "topics": [
       "agent",
@@ -669,13 +669,13 @@
       "skills",
       "workflow"
     ],
-    "updated_at": "2026-12-25T07:37:00Z",
+    "updated_at": "2026-12-26T06:36:29Z",
     "created_at": "2023-04-12T07:40:24Z",
-    "day_growth": 0,
-    "week_growth": 380,
-    "month_growth": 1758,
+    "day_growth": 33,
+    "week_growth": 413,
+    "month_growth": 1791,
     "category": "AI / 大模型",
-    "trend_score": 417.95
+    "trend_score": 450.95
   },
   {
     "full_name": "clash-verge-rev/clash-verge-rev",
@@ -771,7 +771,7 @@
     "full_name": "langchain-ai/langchain",
     "url": "https://github.com/langchain-ai/langchain",
     "description": "The agent engineering platform.",
-    "stars": 151070,
+    "stars": 151197,
     "language": "Python",
     "topics": [
       "agents",
@@ -795,13 +795,13 @@
       "rag",
       "typescript"
     ],
-    "updated_at": "2026-12-22T07:24:27Z",
+    "updated_at": "2026-12-26T07:12:19Z",
     "created_at": "2022-10-17T02:58:36Z",
-    "day_growth": 0,
-    "week_growth": 144,
-    "month_growth": 1050,
+    "day_growth": 127,
+    "week_growth": 271,
+    "month_growth": 1177,
     "category": "AI / 大模型",
-    "trend_score": 181.95
+    "trend_score": 308.95
   },
   {
     "full_name": "harry0703/MoneyPrinterTurbo",
@@ -879,7 +879,7 @@
     "full_name": "garrytan/gstack",
     "url": "https://github.com/garrytan/gstack",
     "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-    "stars": 145471,
+    "stars": 145835,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -888,13 +888,13 @@
       "code-review",
       "codex"
     ],
-    "updated_at": "2026-12-23T07:07:32Z",
+    "updated_at": "2026-12-26T07:04:26Z",
     "created_at": "2026-03-11T21:22:45Z",
-    "day_growth": 0,
-    "week_growth": 756,
-    "month_growth": 3988,
+    "day_growth": 364,
+    "week_growth": 1120,
+    "month_growth": 4352,
     "category": "AI Agent",
-    "trend_score": 793.95
+    "trend_score": 1157.95
   },
   {
     "full_name": "vercel/next.js",
@@ -1060,7 +1060,7 @@
     "full_name": "Leonxlnx/taste-skill",
     "url": "https://github.com/Leonxlnx/taste-skill",
     "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-    "stars": 133592,
+    "stars": 133671,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -1075,13 +1075,13 @@
       "ui-design",
       "web-design"
     ],
-    "updated_at": "2026-12-26T00:24:32Z",
+    "updated_at": "2026-12-26T07:11:26Z",
     "created_at": "2026-02-19T21:44:05Z",
-    "day_growth": 548,
-    "week_growth": 2503,
-    "month_growth": 12711,
+    "day_growth": 627,
+    "week_growth": 2582,
+    "month_growth": 12790,
     "category": "AI Agent",
-    "trend_score": 2540.95
+    "trend_score": 2619.95
   },
   {
     "full_name": "pbakaus/impeccable",
@@ -1180,7 +1180,7 @@
     "full_name": "paperclipai/paperclip",
     "url": "https://github.com/paperclipai/paperclip",
     "description": "The open-source app everyone uses to manage agents at work",
-    "stars": 124384,
+    "stars": 124437,
     "language": "TypeScript",
     "topics": [
       "acpx",
@@ -1204,19 +1204,19 @@
       "project-management",
       "workflow-automation"
     ],
-    "updated_at": "2026-12-26T00:18:07Z",
+    "updated_at": "2026-12-26T07:15:46Z",
     "created_at": "2026-03-02T15:01:51Z",
-    "day_growth": 146,
-    "week_growth": 1410,
-    "month_growth": 7188,
+    "day_growth": 199,
+    "week_growth": 1463,
+    "month_growth": 7241,
     "category": "AI / 大模型",
-    "trend_score": 1447.95
+    "trend_score": 1500.95
   },
   {
     "full_name": "thedotmack/claude-mem",
     "url": "https://github.com/thedotmack/claude-mem",
     "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-    "stars": 124152,
+    "stars": 124172,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -1240,13 +1240,13 @@
       "sqlite",
       "supermemory"
     ],
-    "updated_at": "2026-12-26T00:21:59Z",
+    "updated_at": "2026-12-26T07:00:43Z",
     "created_at": "2025-08-31T20:50:03Z",
-    "day_growth": 75,
-    "week_growth": 774,
-    "month_growth": 4299,
+    "day_growth": 95,
+    "week_growth": 794,
+    "month_growth": 4319,
     "category": "AI / 大模型",
-    "trend_score": 811.95
+    "trend_score": 831.95
   },
   {
     "full_name": "immich-app/immich",
@@ -1507,46 +1507,10 @@
     "trend_score": 37.95
   },
   {
-    "full_name": "heygen-com/hyperframes",
-    "url": "https://github.com/heygen-com/hyperframes",
-    "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-    "stars": 113858,
-    "language": "TypeScript",
-    "topics": [
-      "agent-skills",
-      "ai",
-      "ai-agents",
-      "ai-video",
-      "ai-video-editor",
-      "animation",
-      "claude-code",
-      "ffmpeg",
-      "gsap",
-      "html",
-      "html-to-video",
-      "mcp",
-      "motion-graphics",
-      "puppeteer",
-      "remotion-alternative",
-      "rendering",
-      "typescript",
-      "video-editing",
-      "video-editor",
-      "video-generation"
-    ],
-    "updated_at": "2026-12-26T00:22:34Z",
-    "created_at": "2026-03-10T01:51:06Z",
-    "day_growth": 316,
-    "week_growth": 3615,
-    "month_growth": 23442,
-    "category": "AI / 大模型",
-    "trend_score": 3652.95
-  },
-  {
     "full_name": "tt-a1i/archify",
     "url": "https://github.com/tt-a1i/archify",
     "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-    "stars": 113489,
+    "stars": 114170,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -1570,13 +1534,49 @@
       "system-design",
       "visualization"
     ],
-    "updated_at": "2026-12-23T07:11:15Z",
+    "updated_at": "2026-12-26T07:10:35Z",
     "created_at": "2026-04-15T05:27:37Z",
-    "day_growth": 0,
-    "week_growth": 1291,
-    "month_growth": 13771,
+    "day_growth": 681,
+    "week_growth": 1972,
+    "month_growth": 14452,
     "category": "AI / 大模型",
-    "trend_score": 1328.95
+    "trend_score": 2009.95
+  },
+  {
+    "full_name": "heygen-com/hyperframes",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+    "stars": 114001,
+    "language": "TypeScript",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "ai-agents",
+      "ai-video",
+      "ai-video-editor",
+      "animation",
+      "claude-code",
+      "ffmpeg",
+      "gsap",
+      "html",
+      "html-to-video",
+      "mcp",
+      "motion-graphics",
+      "puppeteer",
+      "remotion-alternative",
+      "rendering",
+      "typescript",
+      "video-editing",
+      "video-editor",
+      "video-generation"
+    ],
+    "updated_at": "2026-12-26T07:15:18Z",
+    "created_at": "2026-03-10T01:51:06Z",
+    "day_growth": 459,
+    "week_growth": 3758,
+    "month_growth": 23585,
+    "category": "AI / 大模型",
+    "trend_score": 3795.95
   },
   {
     "full_name": "nexu-io/open-design",
@@ -1618,7 +1618,7 @@
     "full_name": "pingdotgg/t3code",
     "url": "https://github.com/pingdotgg/t3code",
     "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-    "stars": 112247,
+    "stars": 112574,
     "language": "TypeScript",
     "topics": [
       "agent-orchestration",
@@ -1630,13 +1630,13 @@
       "code",
       "vibe-coding"
     ],
-    "updated_at": "2026-12-26T00:24:03Z",
+    "updated_at": "2026-12-26T07:15:47Z",
     "created_at": "2026-02-08T23:46:22Z",
-    "day_growth": 879,
-    "week_growth": 8037,
-    "month_growth": 32144,
+    "day_growth": 1206,
+    "week_growth": 8364,
+    "month_growth": 32471,
     "category": "AI / 大模型",
-    "trend_score": 8074.95
+    "trend_score": 8401.95
   },
   {
     "full_name": "D4Vinci/Scrapling",
@@ -1972,7 +1972,7 @@
     "full_name": "cheaper-inference/OmniRoute",
     "url": "https://github.com/cheaper-inference/OmniRoute",
     "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-    "stars": 96440,
+    "stars": 96508,
     "language": "TypeScript",
     "topics": [
       "a2a",
@@ -1996,19 +1996,19 @@
       "qwen",
       "token-saver"
     ],
-    "updated_at": "2026-12-26T00:16:29Z",
+    "updated_at": "2026-12-26T07:14:19Z",
     "created_at": "2026-02-13T12:38:31Z",
-    "day_growth": 677,
-    "week_growth": 1702,
-    "month_growth": 6031,
+    "day_growth": 745,
+    "week_growth": 1770,
+    "month_growth": 6099,
     "category": "AI Agent",
-    "trend_score": 1739.27
+    "trend_score": 1807.28
   },
   {
     "full_name": "OpenHands/OpenHands",
     "url": "https://github.com/OpenHands/OpenHands",
     "description": "🙌 OpenHands: AI-Driven Development",
-    "stars": 96383,
+    "stars": 96394,
     "language": "TypeScript",
     "topics": [
       "agent",
@@ -2021,13 +2021,13 @@
       "llm",
       "openai"
     ],
-    "updated_at": "2026-12-26T00:18:33Z",
+    "updated_at": "2026-12-26T06:59:26Z",
     "created_at": "2024-03-13T03:33:31Z",
-    "day_growth": 63,
-    "week_growth": 528,
-    "month_growth": 2005,
+    "day_growth": 74,
+    "week_growth": 539,
+    "month_growth": 2016,
     "category": "AI / 大模型",
-    "trend_score": 565.25
+    "trend_score": 576.26
   },
   {
     "full_name": "puppeteer/puppeteer",
@@ -2310,29 +2310,10 @@
     "trend_score": 818.17
   },
   {
-    "full_name": "sveltejs/svelte",
-    "url": "https://github.com/sveltejs/svelte",
-    "description": "web development for the rest of us",
-    "stars": 90162,
-    "language": "JavaScript",
-    "topics": [
-      "compiler",
-      "template",
-      "ui"
-    ],
-    "updated_at": "2026-12-02T22:37:35Z",
-    "created_at": "2016-11-20T18:13:05Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": null,
-    "category": "其他",
-    "trend_score": 36.03
-  },
-  {
     "full_name": "career-ops-hq/career-ops",
     "url": "https://github.com/career-ops-hq/career-ops",
     "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-    "stars": 90161,
+    "stars": 90689,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -2356,19 +2337,38 @@
       "open-source",
       "resume"
     ],
-    "updated_at": "2026-12-23T06:56:50Z",
+    "updated_at": "2026-12-26T07:14:53Z",
     "created_at": "2026-04-04T18:21:18Z",
-    "day_growth": 0,
-    "week_growth": 762,
-    "month_growth": 5649,
+    "day_growth": 528,
+    "week_growth": 1290,
+    "month_growth": 6177,
     "category": "AI Agent",
-    "trend_score": 798.03
+    "trend_score": 1326.14
+  },
+  {
+    "full_name": "sveltejs/svelte",
+    "url": "https://github.com/sveltejs/svelte",
+    "description": "web development for the rest of us",
+    "stars": 90162,
+    "language": "JavaScript",
+    "topics": [
+      "compiler",
+      "template",
+      "ui"
+    ],
+    "updated_at": "2026-12-02T22:37:35Z",
+    "created_at": "2016-11-20T18:13:05Z",
+    "day_growth": 0,
+    "week_growth": 0,
+    "month_growth": null,
+    "category": "其他",
+    "trend_score": 36.03
   },
   {
     "full_name": "mvanhorn/last30days-skill",
     "url": "https://github.com/mvanhorn/last30days-skill",
     "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-    "stars": 87602,
+    "stars": 87680,
     "language": "Python",
     "topics": [
       "agent-skills",
@@ -2392,13 +2392,13 @@
       "twitter",
       "youtube"
     ],
-    "updated_at": "2026-12-26T00:17:38Z",
+    "updated_at": "2026-12-26T07:13:38Z",
     "created_at": "2026-01-23T20:37:37Z",
-    "day_growth": 159,
-    "week_growth": 1873,
-    "month_growth": 12218,
+    "day_growth": 237,
+    "week_growth": 1951,
+    "month_growth": 12296,
     "category": "AI / 大模型",
-    "trend_score": 1908.52
+    "trend_score": 1986.53
   },
   {
     "full_name": "unclecode/crawl4ai",
@@ -2493,10 +2493,33 @@
     "trend_score": 35.26
   },
   {
+    "full_name": "storytold/photocraft",
+    "url": "https://github.com/storytold/photocraft",
+    "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+    "stars": 86022,
+    "language": "Rust",
+    "topics": [
+      "art",
+      "image-editing",
+      "image-editing-software",
+      "image-editor",
+      "images",
+      "photo-editing",
+      "rust"
+    ],
+    "updated_at": "2026-12-26T07:15:27Z",
+    "created_at": "2026-09-30T13:37:48Z",
+    "day_growth": 918,
+    "week_growth": 918,
+    "month_growth": 11449,
+    "category": "其他",
+    "trend_score": 953.2
+  },
+  {
     "full_name": "unslothai/unsloth",
     "url": "https://github.com/unslothai/unsloth",
     "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-    "stars": 85223,
+    "stars": 85256,
     "language": "Python",
     "topics": [
       "agent",
@@ -2520,36 +2543,13 @@
       "ui",
       "unsloth"
     ],
-    "updated_at": "2026-12-26T00:18:08Z",
+    "updated_at": "2026-12-26T07:03:37Z",
     "created_at": "2023-11-29T16:50:09Z",
-    "day_growth": 78,
-    "week_growth": 573,
-    "month_growth": 4944,
+    "day_growth": 111,
+    "week_growth": 606,
+    "month_growth": 4977,
     "category": "AI / 大模型",
-    "trend_score": 608.03
-  },
-  {
-    "full_name": "storytold/photocraft",
-    "url": "https://github.com/storytold/photocraft",
-    "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-    "stars": 85104,
-    "language": "Rust",
-    "topics": [
-      "art",
-      "image-editing",
-      "image-editing-software",
-      "image-editor",
-      "images",
-      "photo-editing",
-      "rust"
-    ],
-    "updated_at": "2026-12-19T06:07:27Z",
-    "created_at": "2026-09-30T13:37:48Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 10531,
-    "category": "其他",
-    "trend_score": 35.01
+    "trend_score": 641.04
   },
   {
     "full_name": "ruvnet/ruflo",
@@ -2951,6 +2951,37 @@
     "trend_score": 34.11
   },
   {
+    "full_name": "ZhuLinsen/daily_stock_analysis",
+    "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+    "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+    "stars": 78761,
+    "language": "Python",
+    "topics": [
+      "a-stock",
+      "ai-agent",
+      "aigc",
+      "desktop-app",
+      "electron",
+      "equity-research",
+      "hk-stock",
+      "llm",
+      "mcp",
+      "quant",
+      "quantitative-finance",
+      "quantitative-trading",
+      "stock-analysis",
+      "taiwan-stock",
+      "us-stock"
+    ],
+    "updated_at": "2026-12-26T07:10:39Z",
+    "created_at": "2026-01-10T06:43:20Z",
+    "day_growth": 1191,
+    "week_growth": 1191,
+    "month_growth": 4965,
+    "category": "AI / 大模型",
+    "trend_score": 1224.68
+  },
+  {
     "full_name": "elastic/elasticsearch",
     "url": "https://github.com/elastic/elasticsearch",
     "description": "Free and Open Source, Distributed, RESTful Search Engine",
@@ -3035,37 +3066,6 @@
     "month_growth": 715,
     "category": "数据 / 数据库",
     "trend_score": 74.52
-  },
-  {
-    "full_name": "ZhuLinsen/daily_stock_analysis",
-    "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-    "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-    "stars": 77570,
-    "language": "Python",
-    "topics": [
-      "a-stock",
-      "ai-agent",
-      "aigc",
-      "desktop-app",
-      "electron",
-      "equity-research",
-      "hk-stock",
-      "llm",
-      "mcp",
-      "quant",
-      "quantitative-finance",
-      "quantitative-trading",
-      "stock-analysis",
-      "taiwan-stock",
-      "us-stock"
-    ],
-    "updated_at": "2026-12-19T06:04:12Z",
-    "created_at": "2026-01-10T06:43:20Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 3774,
-    "category": "AI / 大模型",
-    "trend_score": 33.42
   },
   {
     "full_name": "jingyaogong/minimind",
@@ -3763,6 +3763,38 @@
     "trend_score": 30.87
   },
   {
+    "full_name": "BerriAI/litellm",
+    "url": "https://github.com/BerriAI/litellm",
+    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+    "stars": 66113,
+    "language": "Python",
+    "topics": [
+      "ai-gateway",
+      "anthropic",
+      "azure-openai",
+      "bedrock",
+      "gateway",
+      "langchain",
+      "litellm",
+      "llm",
+      "llm-gateway",
+      "llmops",
+      "mcp-gateway",
+      "openai",
+      "openai-proxy",
+      "rust",
+      "rust-ai",
+      "vertex-ai"
+    ],
+    "updated_at": "2026-12-26T07:14:59Z",
+    "created_at": "2023-07-27T00:09:52Z",
+    "day_growth": 250,
+    "week_growth": 812,
+    "month_growth": 2176,
+    "category": "AI / 大模型",
+    "trend_score": 842.85
+  },
+  {
     "full_name": "traefik/traefik",
     "url": "https://github.com/traefik/traefik",
     "description": "The Cloud Native Application Proxy",
@@ -3791,38 +3823,6 @@
     "month_growth": 363,
     "category": "Docker / 运维",
     "trend_score": 30.85
-  },
-  {
-    "full_name": "BerriAI/litellm",
-    "url": "https://github.com/BerriAI/litellm",
-    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-    "stars": 66048,
-    "language": "Python",
-    "topics": [
-      "ai-gateway",
-      "anthropic",
-      "azure-openai",
-      "bedrock",
-      "gateway",
-      "langchain",
-      "litellm",
-      "llm",
-      "llm-gateway",
-      "llmops",
-      "mcp-gateway",
-      "openai",
-      "openai-proxy",
-      "rust",
-      "rust-ai",
-      "vertex-ai"
-    ],
-    "updated_at": "2026-12-26T00:20:57Z",
-    "created_at": "2023-07-27T00:09:52Z",
-    "day_growth": 185,
-    "week_growth": 747,
-    "month_growth": 2111,
-    "category": "AI / 大模型",
-    "trend_score": 777.84
   },
   {
     "full_name": "webpack/webpack",
@@ -3875,7 +3875,7 @@
     "full_name": "usememos/memos",
     "url": "https://github.com/usememos/memos",
     "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
-    "stars": 65127,
+    "stars": 65299,
     "language": "Go",
     "topics": [
       "docker",
@@ -3893,13 +3893,13 @@
       "sqlite",
       "timeline"
     ],
-    "updated_at": "2026-12-16T11:36:07Z",
+    "updated_at": "2026-12-26T06:40:03Z",
     "created_at": "2021-12-08T15:30:18Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 501,
+    "day_growth": 172,
+    "week_growth": 172,
+    "month_growth": 673,
     "category": "NAS / 自托管",
-    "trend_score": 30.62
+    "trend_score": 202.66
   },
   {
     "full_name": "makeplane/plane",
@@ -4184,7 +4184,7 @@
     "full_name": "twentyhq/twenty",
     "url": "https://github.com/twentyhq/twenty",
     "description": "The open alternative to Salesforce, designed for AI.",
-    "stars": 62603,
+    "stars": 62730,
     "language": "TypeScript",
     "topics": [
       "crm",
@@ -4205,13 +4205,13 @@
       "typescript",
       "web"
     ],
-    "updated_at": "2026-12-23T07:07:56Z",
+    "updated_at": "2026-12-26T07:12:45Z",
     "created_at": "2022-12-01T13:04:40Z",
-    "day_growth": 0,
-    "week_growth": 178,
-    "month_growth": 1114,
+    "day_growth": 127,
+    "week_growth": 305,
+    "month_growth": 1241,
     "category": "数据 / 数据库",
-    "trend_score": 208.02
+    "trend_score": 335.06
   },
   {
     "full_name": "crewAIInc/crewAI",
@@ -4488,7 +4488,7 @@
     "full_name": "appwrite/appwrite",
     "url": "https://github.com/appwrite/appwrite",
     "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-    "stars": 59391,
+    "stars": 59406,
     "language": "TypeScript",
     "topics": [
       "android",
@@ -4512,13 +4512,13 @@
       "swift",
       "web"
     ],
-    "updated_at": "2026-12-26T00:20:01Z",
+    "updated_at": "2026-12-26T07:12:16Z",
     "created_at": "2019-04-08T16:36:25Z",
-    "day_growth": 19,
-    "week_growth": 365,
-    "month_growth": 745,
+    "day_growth": 34,
+    "week_growth": 380,
+    "month_growth": 760,
     "category": "NAS / 自托管",
-    "trend_score": 394.24
+    "trend_score": 409.25
   },
   {
     "full_name": "router-for-me/CLIProxyAPI",
@@ -4573,7 +4573,7 @@
     "full_name": "firstcontributions/first-contributions",
     "url": "https://github.com/firstcontributions/first-contributions",
     "description": "🚀✨ Help beginners to contribute to open source projects",
-    "stars": 57325,
+    "stars": 57331,
     "language": "Other",
     "topics": [
       "beginner",
@@ -4587,13 +4587,13 @@
       "open-source",
       "tutorial"
     ],
-    "updated_at": "2026-12-25T22:55:52Z",
+    "updated_at": "2026-12-26T07:11:59Z",
     "created_at": "2016-09-20T14:35:09Z",
-    "day_growth": 4,
-    "week_growth": 249,
-    "month_growth": 323,
+    "day_growth": 10,
+    "week_growth": 255,
+    "month_growth": 329,
     "category": "其他",
-    "trend_score": 277.73
+    "trend_score": 283.73
   },
   {
     "full_name": "bmad-code-org/BMAD-METHOD",
@@ -4926,7 +4926,7 @@
     "full_name": "serhii-londar/open-source-mac-os-apps",
     "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
     "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
-    "stars": 52524,
+    "stars": 52541,
     "language": "JavaScript",
     "topics": [
       "applications",
@@ -4948,19 +4948,19 @@
       "ruby",
       "swift"
     ],
-    "updated_at": "2026-12-25T07:24:13Z",
+    "updated_at": "2026-12-26T06:32:50Z",
     "created_at": "2017-11-03T02:35:33Z",
-    "day_growth": 0,
-    "week_growth": 123,
-    "month_growth": 1010,
+    "day_growth": 17,
+    "week_growth": 140,
+    "month_growth": 1027,
     "category": "其他",
-    "trend_score": 150.5
+    "trend_score": 167.51
   },
   {
     "full_name": "yetone/magpie",
     "url": "https://github.com/yetone/magpie",
     "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-    "stars": 52293,
+    "stars": 52383,
     "language": "Go",
     "topics": [
       "ai-agents",
@@ -4979,13 +4979,46 @@
       "macos",
       "windows"
     ],
-    "updated_at": "2026-12-26T00:22:29Z",
+    "updated_at": "2026-12-26T07:14:56Z",
     "created_at": "2026-09-23T16:22:35Z",
-    "day_growth": 195,
-    "week_growth": 2003,
-    "month_growth": 10506,
+    "day_growth": 285,
+    "week_growth": 2093,
+    "month_growth": 10596,
     "category": "AI / 大模型",
-    "trend_score": 2030.44
+    "trend_score": 2120.46
+  },
+  {
+    "full_name": "ClickHouse/ClickHouse",
+    "url": "https://github.com/ClickHouse/ClickHouse",
+    "description": "ClickHouse® is a real-time analytics database management system",
+    "stars": 51773,
+    "language": "C++",
+    "topics": [
+      "ai",
+      "analytics",
+      "big-data",
+      "clickhouse",
+      "cloud-native",
+      "cpp",
+      "database",
+      "dbms",
+      "distributed",
+      "embedded",
+      "hacktoberfest",
+      "lakehouse",
+      "mpp",
+      "olap",
+      "rust",
+      "self-hosted",
+      "sql"
+    ],
+    "updated_at": "2026-12-26T06:51:24Z",
+    "created_at": "2016-06-02T08:28:18Z",
+    "day_growth": 5,
+    "week_growth": 174,
+    "month_growth": 623,
+    "category": "AI / 大模型",
+    "trend_score": 201.3
   },
   {
     "full_name": "tldraw/tldraw",
@@ -5014,39 +5047,6 @@
     "month_growth": 211,
     "category": "其他",
     "trend_score": 27.3
-  },
-  {
-    "full_name": "ClickHouse/ClickHouse",
-    "url": "https://github.com/ClickHouse/ClickHouse",
-    "description": "ClickHouse® is a real-time analytics database management system",
-    "stars": 51770,
-    "language": "C++",
-    "topics": [
-      "ai",
-      "analytics",
-      "big-data",
-      "clickhouse",
-      "cloud-native",
-      "cpp",
-      "database",
-      "dbms",
-      "distributed",
-      "embedded",
-      "hacktoberfest",
-      "lakehouse",
-      "mpp",
-      "olap",
-      "rust",
-      "self-hosted",
-      "sql"
-    ],
-    "updated_at": "2026-12-25T22:07:20Z",
-    "created_at": "2016-06-02T08:28:18Z",
-    "day_growth": 2,
-    "week_growth": 171,
-    "month_growth": 620,
-    "category": "AI / 大模型",
-    "trend_score": 198.3
   },
   {
     "full_name": "mudler/LocalAI",
@@ -5085,7 +5085,7 @@
     "full_name": "cypress-io/cypress",
     "url": "https://github.com/cypress-io/cypress",
     "description": "Fast, easy and reliable testing for anything that runs in a browser.",
-    "stars": 51107,
+    "stars": 51110,
     "language": "TypeScript",
     "topics": [
       "ai-testing",
@@ -5109,13 +5109,13 @@
       "ui-testing",
       "web-testing"
     ],
-    "updated_at": "2026-12-25T07:12:33Z",
+    "updated_at": "2026-12-25T21:34:31Z",
     "created_at": "2015-03-04T00:46:28Z",
-    "day_growth": 0,
-    "week_growth": 35,
+    "day_growth": 3,
+    "week_growth": 38,
     "month_growth": null,
     "category": "自动化 / 效率",
-    "trend_score": 62.13
+    "trend_score": 65.13
   },
   {
     "full_name": "BaaRai/ARTEX",
@@ -5157,7 +5157,7 @@
     "full_name": "HKUDS/nanobot",
     "url": "https://github.com/HKUDS/nanobot",
     "description": "Your lightweight open-source personal agent.",
-    "stars": 50964,
+    "stars": 51007,
     "language": "Python",
     "topics": [
       "agent-framework",
@@ -5181,13 +5181,13 @@
       "webui",
       "workflow-automation"
     ],
-    "updated_at": "2026-12-24T07:22:31Z",
+    "updated_at": "2026-12-26T06:51:33Z",
     "created_at": "2026-02-01T07:16:15Z",
-    "day_growth": 0,
-    "week_growth": 103,
-    "month_growth": 650,
+    "day_growth": 43,
+    "week_growth": 146,
+    "month_growth": 693,
     "category": "AI Agent",
-    "trend_score": 130.09
+    "trend_score": 173.1
   },
   {
     "full_name": "metabase/metabase",
@@ -5300,7 +5300,7 @@
     "full_name": "DeusData/codebase-memory-mcp",
     "url": "https://github.com/DeusData/codebase-memory-mcp",
     "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
-    "stars": 50288,
+    "stars": 50383,
     "language": "C",
     "topics": [
       "aider",
@@ -5324,13 +5324,13 @@
       "tree-sitter",
       "windsurf"
     ],
-    "updated_at": "2026-12-23T06:08:30Z",
+    "updated_at": "2026-12-26T06:46:30Z",
     "created_at": "2026-02-24T22:01:00Z",
-    "day_growth": 0,
-    "week_growth": 125,
-    "month_growth": 1328,
+    "day_growth": 95,
+    "week_growth": 220,
+    "month_growth": 1423,
     "category": "AI Agent",
-    "trend_score": 151.91
+    "trend_score": 246.94
   },
   {
     "full_name": "Homebrew/brew",
@@ -5503,7 +5503,7 @@
     "full_name": "LibreChat-AI/LibreChat",
     "url": "https://github.com/LibreChat-AI/LibreChat",
     "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
-    "stars": 48605,
+    "stars": 48608,
     "language": "TypeScript",
     "topics": [
       "agentic-ai",
@@ -5527,13 +5527,13 @@
       "self-hosted",
       "skills"
     ],
-    "updated_at": "2026-12-26T00:06:39Z",
+    "updated_at": "2026-12-26T06:19:03Z",
     "created_at": "2023-02-12T01:06:52Z",
-    "day_growth": 18,
-    "week_growth": 236,
-    "month_growth": 1242,
+    "day_growth": 21,
+    "week_growth": 239,
+    "month_growth": 1245,
     "category": "AI / 大模型",
-    "trend_score": 262.46
+    "trend_score": 265.46
   },
   {
     "full_name": "jeecgboot/JeecgBoot",
@@ -5646,7 +5646,7 @@
     "full_name": "apache/airflow",
     "url": "https://github.com/apache/airflow",
     "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
-    "stars": 48073,
+    "stars": 48076,
     "language": "Python",
     "topics": [
       "airflow",
@@ -5670,13 +5670,13 @@
       "workflow-engine",
       "workflow-orchestration"
     ],
-    "updated_at": "2026-12-25T20:50:34Z",
+    "updated_at": "2026-12-26T06:26:40Z",
     "created_at": "2015-04-13T18:04:58Z",
-    "day_growth": 7,
-    "week_growth": 88,
-    "month_growth": 393,
+    "day_growth": 10,
+    "week_growth": 91,
+    "month_growth": 396,
     "category": "AI / 大模型",
-    "trend_score": 114.31
+    "trend_score": 117.31
   },
   {
     "full_name": "gogs/gogs",
@@ -5727,7 +5727,7 @@
     "full_name": "siyuan-note/siyuan",
     "url": "https://github.com/siyuan-note/siyuan",
     "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
-    "stars": 47838,
+    "stars": 47842,
     "language": "TypeScript",
     "topics": [
       "ai-agent",
@@ -5741,13 +5741,13 @@
       "siyuan",
       "workspace"
     ],
-    "updated_at": "2026-12-26T00:14:38Z",
+    "updated_at": "2026-12-26T06:49:48Z",
     "created_at": "2020-08-30T09:21:35Z",
-    "day_growth": 38,
-    "week_growth": 101,
-    "month_growth": 432,
+    "day_growth": 42,
+    "week_growth": 105,
+    "month_growth": 436,
     "category": "AI Agent",
-    "trend_score": 127.25
+    "trend_score": 131.25
   },
   {
     "full_name": "Wei-Shaw/sub2api",
@@ -6221,6 +6221,35 @@
     "day_growth": 0
   },
   {
+    "full_name": "lyogavin/airllm",
+    "url": "https://github.com/lyogavin/airllm",
+    "description": "AirLLM 2.8T LLM inference with single 4GB GPU",
+    "stars": 44631,
+    "language": "Jupyter Notebook",
+    "topics": [
+      "chinese-llm",
+      "chinese-nlp",
+      "finetune",
+      "generative-ai",
+      "instruct-gpt",
+      "instruction-set",
+      "llama",
+      "llm",
+      "lora",
+      "open-models",
+      "open-source",
+      "open-source-models",
+      "qlora"
+    ],
+    "updated_at": "2026-12-26T06:54:18Z",
+    "created_at": "2023-06-12T16:28:41Z",
+    "day_growth": 32,
+    "week_growth": 173,
+    "month_growth": 1837,
+    "category": "AI / 大模型",
+    "trend_score": 198.35
+  },
+  {
     "full_name": "ccxt/ccxt",
     "url": "https://github.com/ccxt/ccxt",
     "description": "A unified trading API with more than 100 crypto exchanges and prediction markets in JavaScript / TypeScript / Python / C# / PHP / Go / Java / Rust",
@@ -6254,35 +6283,6 @@
     "category": "其他",
     "trend_score": 25.34,
     "day_growth": 0
-  },
-  {
-    "full_name": "lyogavin/airllm",
-    "url": "https://github.com/lyogavin/airllm",
-    "description": "AirLLM 2.8T LLM inference with single 4GB GPU",
-    "stars": 44599,
-    "language": "Jupyter Notebook",
-    "topics": [
-      "chinese-llm",
-      "chinese-nlp",
-      "finetune",
-      "generative-ai",
-      "instruct-gpt",
-      "instruction-set",
-      "llama",
-      "llm",
-      "lora",
-      "open-models",
-      "open-source",
-      "open-source-models",
-      "qlora"
-    ],
-    "updated_at": "2026-12-24T06:55:16Z",
-    "created_at": "2023-06-12T16:28:41Z",
-    "day_growth": 0,
-    "week_growth": 141,
-    "month_growth": 1805,
-    "category": "AI / 大模型",
-    "trend_score": 166.34
   },
   {
     "full_name": "Kong/kong",
@@ -6511,7 +6511,7 @@
     "full_name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "stars": 43638,
+    "stars": 43861,
     "language": "Python",
     "topics": [
       "ai-agent",
@@ -6533,13 +6533,13 @@
       "voice-control",
       "windows"
     ],
-    "updated_at": "2026-12-26T00:24:19Z",
+    "updated_at": "2026-12-26T07:15:52Z",
     "created_at": "2026-12-15T00:03:35Z",
-    "day_growth": 610,
-    "week_growth": 12289,
+    "day_growth": 833,
+    "week_growth": 12512,
     "month_growth": null,
     "category": "AI / 大模型",
-    "trend_score": 12314.07
+    "trend_score": 12537.13
   },
   {
     "full_name": "agno-agi/agno",
@@ -6769,6 +6769,42 @@
     "month_growth": 181,
     "category": "自动化 / 效率",
     "trend_score": 96.8
+  },
+  {
+    "full_name": "ShareX/ShareX",
+    "url": "https://github.com/ShareX/ShareX",
+    "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
+    "stars": 42684,
+    "language": "C#",
+    "topics": [
+      "avalonia",
+      "capture",
+      "color-picker",
+      "csharp",
+      "dropbox",
+      "file-sharing",
+      "file-upload",
+      "ftp",
+      "gif",
+      "gif-recorder",
+      "image-annotation",
+      "ocr",
+      "productivity",
+      "region-capture",
+      "screen-capture",
+      "screen-recorder",
+      "screenshot",
+      "share",
+      "sharex",
+      "url-shortener"
+    ],
+    "updated_at": "2026-12-26T07:14:22Z",
+    "created_at": "2013-10-08T23:32:10Z",
+    "day_growth": null,
+    "week_growth": null,
+    "month_growth": null,
+    "category": "自动化 / 效率",
+    "trend_score": null
   },
   {
     "full_name": "volcengine/OpenViking",
@@ -7039,6 +7075,50 @@
     "trend_score": 99.49
   },
   {
+    "full_name": "ashishpatel26/500-AI-Agents-Projects",
+    "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+    "description": "The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.",
+    "stars": 41475,
+    "language": "Python",
+    "topics": [
+      "ai-agents",
+      "genai"
+    ],
+    "updated_at": "2026-12-26T06:17:08Z",
+    "created_at": "2024-12-20T13:37:15Z",
+    "day_growth": 797,
+    "week_growth": 797,
+    "month_growth": 797,
+    "category": "AI Agent",
+    "trend_score": 821.44
+  },
+  {
+    "full_name": "Yeachan-Heo/oh-my-claudecode",
+    "url": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "description": "Teams-first Multi-agent orchestration for Claude Code",
+    "stars": 41436,
+    "language": "TypeScript",
+    "topics": [
+      "agentic-coding",
+      "ai-agents",
+      "automation",
+      "claude",
+      "claude-code",
+      "multi-agent-systems",
+      "oh-my-opencode",
+      "opencode",
+      "parallel-execution",
+      "vibe-coding"
+    ],
+    "updated_at": "2026-12-26T03:44:52Z",
+    "created_at": "2026-01-09T03:36:29Z",
+    "day_growth": 11,
+    "week_growth": 37,
+    "month_growth": 357,
+    "category": "AI Agent",
+    "trend_score": 61.43
+  },
+  {
     "full_name": "PostHog/posthog",
     "url": "https://github.com/PostHog/posthog",
     "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
@@ -7068,32 +7148,6 @@
     "month_growth": 301,
     "category": "数据 / 数据库",
     "trend_score": 24.43
-  },
-  {
-    "full_name": "Yeachan-Heo/oh-my-claudecode",
-    "url": "https://github.com/Yeachan-Heo/oh-my-claudecode",
-    "description": "Teams-first Multi-agent orchestration for Claude Code",
-    "stars": 41425,
-    "language": "TypeScript",
-    "topics": [
-      "agentic-coding",
-      "ai-agents",
-      "automation",
-      "claude",
-      "claude-code",
-      "multi-agent-systems",
-      "oh-my-opencode",
-      "opencode",
-      "parallel-execution",
-      "vibe-coding"
-    ],
-    "updated_at": "2026-12-25T05:57:18Z",
-    "created_at": "2026-01-09T03:36:29Z",
-    "day_growth": 0,
-    "week_growth": 26,
-    "month_growth": 346,
-    "category": "AI Agent",
-    "trend_score": 50.42
   },
   {
     "full_name": "VectifyAI/PageIndex",
@@ -7352,24 +7406,6 @@
     "trend_score": 24.35
   },
   {
-    "full_name": "ashishpatel26/500-AI-Agents-Projects",
-    "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
-    "description": "The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.",
-    "stars": 40678,
-    "language": "Python",
-    "topics": [
-      "ai-agents",
-      "genai"
-    ],
-    "updated_at": "2026-11-24T10:54:51Z",
-    "created_at": "2024-12-20T13:37:15Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 0,
-    "category": "AI Agent",
-    "trend_score": 24.2
-  },
-  {
     "full_name": "pola-rs/polars",
     "url": "https://github.com/pola-rs/polars",
     "description": "Extremely fast Query Engine for DataFrames, written in Rust",
@@ -7562,7 +7598,7 @@
     "full_name": "spacedriveapp/spacedrive",
     "url": "https://github.com/spacedriveapp/spacedrive",
     "description": "Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesystem written in Rust.",
-    "stars": 39954,
+    "stars": 39958,
     "language": "Rust",
     "topics": [
       "cross-platform",
@@ -7574,13 +7610,13 @@
       "storage",
       "typescript"
     ],
-    "updated_at": "2026-12-26T00:24:26Z",
+    "updated_at": "2026-12-26T04:27:27Z",
     "created_at": "2021-09-27T05:09:04Z",
-    "day_growth": 5,
-    "week_growth": 256,
-    "month_growth": 359,
+    "day_growth": 9,
+    "week_growth": 260,
+    "month_growth": 363,
     "category": "其他",
-    "trend_score": 279.99
+    "trend_score": 283.99
   },
   {
     "full_name": "p-e-w/heretic",
@@ -7830,7 +7866,7 @@
     "full_name": "lapce/lapce",
     "url": "https://github.com/lapce/lapce",
     "description": "Lightning-fast and Powerful Code Editor written in Rust",
-    "stars": 39285,
+    "stars": 39286,
     "language": "Rust",
     "topics": [
       "code-editor",
@@ -7839,13 +7875,13 @@
       "text-editor",
       "vim"
     ],
-    "updated_at": "2026-12-26T00:06:34Z",
+    "updated_at": "2026-12-26T06:33:19Z",
     "created_at": "2018-02-06T08:41:06Z",
-    "day_growth": 26,
-    "week_growth": 50,
+    "day_growth": 27,
+    "week_growth": 51,
     "month_growth": null,
     "category": "开发工具",
-    "trend_score": 73.78
+    "trend_score": 74.78
   },
   {
     "full_name": "google/langextract",
@@ -8101,6 +8137,30 @@
     "trend_score": 23.63
   },
   {
+    "full_name": "wrong-nebula/sculta",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "stars": 38760,
+    "language": "Rust",
+    "topics": [
+      "3d",
+      "3mf",
+      "ai-agents",
+      "cad",
+      "gltf",
+      "mcp",
+      "rust",
+      "step"
+    ],
+    "updated_at": "2026-12-26T07:15:47Z",
+    "created_at": "2026-12-02T18:09:07Z",
+    "day_growth": 958,
+    "week_growth": 6272,
+    "month_growth": null,
+    "category": "AI Agent",
+    "trend_score": 6295.63
+  },
+  {
     "full_name": "agentscope-ai/QwenPaw",
     "url": "https://github.com/agentscope-ai/QwenPaw",
     "description": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
@@ -8219,30 +8279,6 @@
     "month_growth": null,
     "category": "AI / 大模型",
     "trend_score": null
-  },
-  {
-    "full_name": "wrong-nebula/sculta",
-    "url": "https://github.com/wrong-nebula/sculta",
-    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-    "stars": 38436,
-    "language": "Rust",
-    "topics": [
-      "3d",
-      "3mf",
-      "ai-agents",
-      "cad",
-      "gltf",
-      "mcp",
-      "rust",
-      "step"
-    ],
-    "updated_at": "2026-12-26T00:23:58Z",
-    "created_at": "2026-12-02T18:09:07Z",
-    "day_growth": 634,
-    "week_growth": 5948,
-    "month_growth": null,
-    "category": "AI Agent",
-    "trend_score": 5971.53
   },
   {
     "full_name": "firecracker-microvm/firecracker",
@@ -8861,6 +8897,25 @@
     "trend_score": 22.66
   },
   {
+    "full_name": "datawhalechina/happy-llm",
+    "url": "https://github.com/datawhalechina/happy-llm",
+    "description": "📚 从零开始构建大模型",
+    "stars": 35475,
+    "language": "Jupyter Notebook",
+    "topics": [
+      "agent",
+      "llm",
+      "rag"
+    ],
+    "updated_at": "2026-12-26T06:11:51Z",
+    "created_at": "2024-05-28T03:22:50Z",
+    "day_growth": null,
+    "week_growth": null,
+    "month_growth": null,
+    "category": "AI / 大模型",
+    "trend_score": null
+  },
+  {
     "full_name": "laravel/framework",
     "url": "https://github.com/laravel/framework",
     "description": "Laravel is a web application framework with expressive, elegant syntax.",
@@ -8948,25 +9003,10 @@
     "day_growth": 0
   },
   {
-    "full_name": "garrytan/gbrain",
-    "url": "https://github.com/garrytan/gbrain",
-    "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
-    "stars": 34621,
-    "language": "TypeScript",
-    "topics": [],
-    "updated_at": "2026-12-23T07:14:01Z",
-    "created_at": "2026-04-05T14:40:56Z",
-    "day_growth": 0,
-    "week_growth": 1238,
-    "month_growth": 1238,
-    "category": "其他",
-    "trend_score": 1260.33
-  },
-  {
     "full_name": "t8y2/dbx",
     "url": "https://github.com/t8y2/dbx",
     "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
-    "stars": 34568,
+    "stars": 34629,
     "language": "Rust",
     "topics": [
       "ai",
@@ -8988,13 +9028,28 @@
       "tauri",
       "vue"
     ],
-    "updated_at": "2026-12-25T07:39:20Z",
+    "updated_at": "2026-12-26T06:55:09Z",
     "created_at": "2026-04-29T03:00:36Z",
-    "day_growth": 0,
-    "week_growth": 725,
-    "month_growth": 3262,
+    "day_growth": 61,
+    "week_growth": 786,
+    "month_growth": 3323,
     "category": "AI / 大模型",
-    "trend_score": 747.31
+    "trend_score": 808.33
+  },
+  {
+    "full_name": "garrytan/gbrain",
+    "url": "https://github.com/garrytan/gbrain",
+    "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
+    "stars": 34621,
+    "language": "TypeScript",
+    "topics": [],
+    "updated_at": "2026-12-23T07:14:01Z",
+    "created_at": "2026-04-05T14:40:56Z",
+    "day_growth": 0,
+    "week_growth": 1238,
+    "month_growth": 1238,
+    "category": "其他",
+    "trend_score": 1260.33
   },
   {
     "full_name": "Infisical/infisical",
@@ -9066,6 +9121,62 @@
     "day_growth": 0
   },
   {
+    "full_name": "gethomepage/homepage",
+    "url": "https://github.com/gethomepage/homepage",
+    "description": "A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations.",
+    "stars": 34238,
+    "language": "JavaScript",
+    "topics": [
+      "docker",
+      "homepage",
+      "nextjs",
+      "node",
+      "react",
+      "self-hosted",
+      "startpage"
+    ],
+    "updated_at": "2026-12-26T07:15:43Z",
+    "created_at": "2022-08-24T07:29:42Z",
+    "day_growth": 102,
+    "week_growth": 138,
+    "month_growth": 706,
+    "category": "NAS / 自托管",
+    "trend_score": 160.2
+  },
+  {
+    "full_name": "explosion/spaCy",
+    "url": "https://github.com/explosion/spaCy",
+    "description": "💫 Industrial-strength Natural Language Processing (NLP) in Python",
+    "stars": 34168,
+    "language": "Python",
+    "topics": [
+      "ai",
+      "artificial-intelligence",
+      "cython",
+      "data-science",
+      "deep-learning",
+      "entity-linking",
+      "machine-learning",
+      "named-entity-recognition",
+      "natural-language-processing",
+      "neural-network",
+      "neural-networks",
+      "nlp",
+      "nlp-library",
+      "python",
+      "spacy",
+      "text-classification",
+      "tokenization"
+    ],
+    "updated_at": "2026-12-26T05:14:48Z",
+    "created_at": "2014-07-03T15:15:40Z",
+    "day_growth": 86,
+    "week_growth": 86,
+    "month_growth": 86,
+    "category": "AI / 大模型",
+    "trend_score": 108.18
+  },
+  {
     "full_name": "topoteretes/cognee",
     "url": "https://github.com/topoteretes/cognee",
     "description": "Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free",
@@ -9099,62 +9210,6 @@
     "month_growth": 512,
     "category": "AI / 大模型",
     "trend_score": 89.17
-  },
-  {
-    "full_name": "gethomepage/homepage",
-    "url": "https://github.com/gethomepage/homepage",
-    "description": "A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations.",
-    "stars": 34136,
-    "language": "JavaScript",
-    "topics": [
-      "docker",
-      "homepage",
-      "nextjs",
-      "node",
-      "react",
-      "self-hosted",
-      "startpage"
-    ],
-    "updated_at": "2026-12-20T05:47:22Z",
-    "created_at": "2022-08-24T07:29:42Z",
-    "day_growth": 0,
-    "week_growth": 36,
-    "month_growth": 604,
-    "category": "NAS / 自托管",
-    "trend_score": 58.17
-  },
-  {
-    "full_name": "explosion/spaCy",
-    "url": "https://github.com/explosion/spaCy",
-    "description": "💫 Industrial-strength Natural Language Processing (NLP) in Python",
-    "stars": 34082,
-    "language": "Python",
-    "topics": [
-      "ai",
-      "artificial-intelligence",
-      "cython",
-      "data-science",
-      "deep-learning",
-      "entity-linking",
-      "machine-learning",
-      "named-entity-recognition",
-      "natural-language-processing",
-      "neural-network",
-      "neural-networks",
-      "nlp",
-      "nlp-library",
-      "python",
-      "spacy",
-      "text-classification",
-      "tokenization"
-    ],
-    "updated_at": "2026-11-21T12:55:57Z",
-    "created_at": "2014-07-03T15:15:40Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 0,
-    "category": "AI / 大模型",
-    "trend_score": 22.15
   },
   {
     "full_name": "carbon-language/carbon-lang",
@@ -9213,7 +9268,7 @@
     "full_name": "zeroclaw-labs/zeroclaw",
     "url": "https://github.com/zeroclaw-labs/zeroclaw",
     "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
-    "stars": 33898,
+    "stars": 33917,
     "language": "Rust",
     "topics": [
       "agent",
@@ -9230,13 +9285,13 @@
       "self-hosted",
       "zeroclaw"
     ],
-    "updated_at": "2026-12-24T07:26:14Z",
+    "updated_at": "2026-12-26T07:10:29Z",
     "created_at": "2026-02-13T08:56:04Z",
-    "day_growth": 0,
-    "week_growth": 78,
+    "day_growth": 19,
+    "week_growth": 97,
     "month_growth": null,
     "category": "AI / 大模型",
-    "trend_score": 100.09
+    "trend_score": 119.1
   },
   {
     "full_name": "tinygrad/tinygrad",
@@ -9399,7 +9454,7 @@
     "full_name": "milind-soni/OpenMausBot",
     "url": "https://github.com/milind-soni/OpenMausBot",
     "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-    "stars": 33310,
+    "stars": 33335,
     "language": "TypeScript",
     "topics": [
       "ai-agents",
@@ -9414,28 +9469,28 @@
       "self-hosted",
       "typescript"
     ],
-    "updated_at": "2026-12-25T23:45:37Z",
+    "updated_at": "2026-12-26T06:54:41Z",
     "created_at": "2026-08-11T18:58:55Z",
-    "day_growth": 39,
-    "week_growth": 513,
-    "month_growth": 5345,
+    "day_growth": 64,
+    "week_growth": 538,
+    "month_growth": 5370,
     "category": "AI Agent",
-    "trend_score": 534.9
+    "trend_score": 559.91
   },
   {
     "full_name": "anthropics/rattle",
     "url": "https://github.com/anthropics/rattle",
     "description": "",
-    "stars": 33256,
+    "stars": 33326,
     "language": "Rust",
     "topics": [],
-    "updated_at": "2026-12-26T00:14:39Z",
+    "updated_at": "2026-12-26T07:08:42Z",
     "created_at": "2026-12-17T15:10:54Z",
-    "day_growth": 183,
-    "week_growth": 21272,
+    "day_growth": 253,
+    "week_growth": 21342,
     "month_growth": null,
     "category": "其他",
-    "trend_score": 21293.88
+    "trend_score": 21363.91
   },
   {
     "full_name": "projectdiscovery/nuclei",
@@ -9576,7 +9631,7 @@
     "full_name": "nautechsystems/nautilus_trader",
     "url": "https://github.com/nautechsystems/nautilus_trader",
     "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
-    "stars": 32830,
+    "stars": 32847,
     "language": "Rust",
     "topics": [
       "algorithmic-trading-engine",
@@ -9593,13 +9648,13 @@
       "trading",
       "trading-platform"
     ],
-    "updated_at": "2026-12-25T23:42:56Z",
+    "updated_at": "2026-12-26T06:55:57Z",
     "created_at": "2018-06-25T06:26:16Z",
-    "day_growth": 42,
-    "week_growth": 392,
-    "month_growth": 999,
+    "day_growth": 59,
+    "week_growth": 409,
+    "month_growth": 1016,
     "category": "AI / 大模型",
-    "trend_score": 413.74
+    "trend_score": 430.75
   },
   {
     "full_name": "floci-io/floci",
@@ -9799,7 +9854,7 @@
     "full_name": "dokku/dokku",
     "url": "https://github.com/dokku/dokku",
     "description": "A docker-powered PaaS that helps you build and manage the lifecycle of applications",
-    "stars": 32282,
+    "stars": 32285,
     "language": "Go",
     "topics": [
       "buildpack",
@@ -9814,13 +9869,13 @@
       "self-hosted",
       "selfhosted"
     ],
-    "updated_at": "2026-12-18T04:16:42Z",
+    "updated_at": "2026-12-26T07:14:37Z",
     "created_at": "2013-06-08T10:26:57Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 63,
+    "day_growth": 3,
+    "week_growth": 3,
+    "month_growth": 66,
     "category": "NAS / 自托管",
-    "trend_score": 21.56
+    "trend_score": 24.56
   },
   {
     "full_name": "hasura/graphql-engine",
@@ -9984,7 +10039,7 @@
     "full_name": "QwenLM/qwen-code",
     "url": "https://github.com/QwenLM/qwen-code",
     "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
-    "stars": 31587,
+    "stars": 31589,
     "language": "TypeScript",
     "topics": [
       "agentic",
@@ -10000,19 +10055,19 @@
       "terminal",
       "typescript"
     ],
-    "updated_at": "2026-12-25T21:42:24Z",
+    "updated_at": "2026-12-26T06:47:09Z",
     "created_at": "2025-06-26T01:37:46Z",
-    "day_growth": 18,
-    "week_growth": 117,
-    "month_growth": 637,
+    "day_growth": 20,
+    "week_growth": 119,
+    "month_growth": 639,
     "category": "AI / 大模型",
-    "trend_score": 138.33
+    "trend_score": 140.33
   },
   {
     "full_name": "Lightning-AI/pytorch-lightning",
     "url": "https://github.com/Lightning-AI/pytorch-lightning",
     "description": "Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes.",
-    "stars": 31564,
+    "stars": 31562,
     "language": "Python",
     "topics": [
       "ai",
@@ -10023,13 +10078,13 @@
       "python",
       "pytorch"
     ],
-    "updated_at": "2026-12-25T23:55:25Z",
+    "updated_at": "2026-12-26T03:55:00Z",
     "created_at": "2019-03-31T00:45:57Z",
-    "day_growth": 28,
-    "week_growth": 39,
-    "month_growth": 97,
+    "day_growth": 26,
+    "week_growth": 37,
+    "month_growth": 95,
     "category": "AI / 大模型",
-    "trend_score": 60.32
+    "trend_score": 58.32
   },
   {
     "full_name": "openai/openai-agents-python",
@@ -10322,7 +10377,7 @@
     "full_name": "harvard-edge/cs249r_book",
     "url": "https://github.com/harvard-edge/cs249r_book",
     "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
-    "stars": 30613,
+    "stars": 30615,
     "language": "Python",
     "topics": [
       "agentic-ai",
@@ -10344,13 +10399,13 @@
       "textbook",
       "tinyml"
     ],
-    "updated_at": "2026-12-25T19:37:23Z",
+    "updated_at": "2026-12-26T05:31:43Z",
     "created_at": "2023-09-06T19:31:06Z",
-    "day_growth": 1,
-    "week_growth": 53,
-    "month_growth": 300,
+    "day_growth": 3,
+    "week_growth": 55,
+    "month_growth": 302,
     "category": "AI / 大模型",
-    "trend_score": 74.0
+    "trend_score": 76.0
   },
   {
     "full_name": "kestra-io/kestra",
@@ -10476,7 +10531,7 @@
       "typescript",
       "workflow-automation"
     ],
-    "updated_at": "2026-12-25T18:09:44Z",
+    "updated_at": "2026-12-26T04:19:07Z",
     "created_at": "2025-01-05T22:47:49Z",
     "day_growth": 4,
     "week_growth": 44,
@@ -10679,7 +10734,7 @@
     "full_name": "yamadashy/repomix",
     "url": "https://github.com/yamadashy/repomix",
     "description": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.",
-    "stars": 30123,
+    "stars": 30141,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -10703,13 +10758,13 @@
       "openai",
       "typescript"
     ],
-    "updated_at": "2026-12-25T06:27:47Z",
+    "updated_at": "2026-12-26T06:09:29Z",
     "created_at": "2024-07-13T07:11:32Z",
-    "day_growth": 0,
-    "week_growth": 114,
-    "month_growth": 729,
+    "day_growth": 18,
+    "week_growth": 132,
+    "month_growth": 747,
     "category": "AI / 大模型",
-    "trend_score": 134.83
+    "trend_score": 152.83
   },
   {
     "full_name": "modular/modular",
@@ -10872,6 +10927,32 @@
     "day_growth": 0
   },
   {
+    "full_name": "citrolabs/ego-lite",
+    "url": "https://github.com/citrolabs/ego-lite",
+    "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+    "stars": 29846,
+    "language": "JavaScript",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "automation",
+      "browser",
+      "browser-automation",
+      "claude-code",
+      "codex",
+      "hermes-agent",
+      "skills",
+      "skills-sh"
+    ],
+    "updated_at": "2026-12-26T06:59:23Z",
+    "created_at": "2026-04-16T12:51:09Z",
+    "day_growth": 114,
+    "week_growth": 1243,
+    "month_growth": 5246,
+    "category": "AI Agent",
+    "trend_score": 1263.73
+  },
+  {
     "full_name": "xiaojieonly/Ehviewer_CN_SXJ",
     "url": "https://github.com/xiaojieonly/Ehviewer_CN_SXJ",
     "description": "ehviewer，用爱发电，快乐前行",
@@ -10901,32 +10982,6 @@
     "month_growth": null,
     "category": "其他",
     "trend_score": 20.71
-  },
-  {
-    "full_name": "citrolabs/ego-lite",
-    "url": "https://github.com/citrolabs/ego-lite",
-    "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
-    "stars": 29732,
-    "language": "JavaScript",
-    "topics": [
-      "agent-skills",
-      "ai-agent",
-      "automation",
-      "browser",
-      "browser-automation",
-      "claude-code",
-      "codex",
-      "hermes-agent",
-      "skills",
-      "skills-sh"
-    ],
-    "updated_at": "2026-12-25T07:39:12Z",
-    "created_at": "2026-04-16T12:51:09Z",
-    "day_growth": 0,
-    "week_growth": 1129,
-    "month_growth": 5132,
-    "category": "AI Agent",
-    "trend_score": 1149.69
   },
   {
     "full_name": "hagezi/dns-blocklists",
@@ -11001,7 +11056,7 @@
     "full_name": "invoke-ai/InvokeAI",
     "url": "https://github.com/invoke-ai/InvokeAI",
     "description": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.",
-    "stars": 29482,
+    "stars": 29485,
     "language": "Python",
     "topics": [
       "ai-art",
@@ -11018,13 +11073,13 @@
       "txt2img",
       "windows"
     ],
-    "updated_at": "2026-12-25T20:11:57Z",
+    "updated_at": "2026-12-26T07:11:04Z",
     "created_at": "2022-08-17T01:04:27Z",
-    "day_growth": 1,
-    "week_growth": 99,
-    "month_growth": 320,
+    "day_growth": 4,
+    "week_growth": 102,
+    "month_growth": 323,
     "category": "AI / 大模型",
-    "trend_score": 119.6
+    "trend_score": 122.61
   },
   {
     "full_name": "vercel-labs/agent-desktop",
@@ -11102,7 +11157,7 @@
     "full_name": "ArchiveBox/ArchiveBox",
     "url": "https://github.com/ArchiveBox/ArchiveBox",
     "description": "🗃 Open source self-hosted web archiving. Takes URLs/browser history/bookmarks/Pocket/Pinboard/etc., saves HTML, JS, PDFs, media, and more...",
-    "stars": 29261,
+    "stars": 29262,
     "language": "Python",
     "topics": [
       "archivebox",
@@ -11126,13 +11181,13 @@
       "wget",
       "youtube-dl"
     ],
-    "updated_at": "2026-12-25T22:57:20Z",
+    "updated_at": "2026-12-26T01:52:14Z",
     "created_at": "2017-05-05T08:50:14Z",
-    "day_growth": 5,
-    "week_growth": 29,
-    "month_growth": 161,
+    "day_growth": 6,
+    "week_growth": 30,
+    "month_growth": 162,
     "category": "NAS / 自托管",
-    "trend_score": 49.53
+    "trend_score": 50.53
   },
   {
     "full_name": "charmbracelet/crush",
@@ -11307,31 +11362,10 @@
     "trend_score": 20.43
   },
   {
-    "full_name": "microsoft/semantic-kernel",
-    "url": "https://github.com/microsoft/semantic-kernel",
-    "description": "Integrate cutting-edge LLM technology quickly and easily into your apps",
-    "stars": 28915,
-    "language": "C#",
-    "topics": [
-      "ai",
-      "artificial-intelligence",
-      "llm",
-      "openai",
-      "sdk"
-    ],
-    "updated_at": "2026-12-25T22:40:25Z",
-    "created_at": "2023-02-27T17:39:42Z",
-    "day_growth": 2,
-    "week_growth": 18,
-    "month_growth": 115,
-    "category": "AI / 大模型",
-    "trend_score": 38.41
-  },
-  {
     "full_name": "getpaseo/paseo",
     "url": "https://github.com/getpaseo/paseo",
     "description": "Orchestrate multiple coding agents from desktop and mobile",
-    "stars": 28913,
+    "stars": 28934,
     "language": "TypeScript",
     "topics": [
       "ade",
@@ -11350,13 +11384,34 @@
       "pi",
       "windows"
     ],
-    "updated_at": "2026-12-25T23:50:37Z",
+    "updated_at": "2026-12-26T07:13:21Z",
     "created_at": "2025-10-13T12:27:02Z",
-    "day_growth": 54,
-    "week_growth": 500,
-    "month_growth": 3333,
+    "day_growth": 75,
+    "week_growth": 521,
+    "month_growth": 3354,
     "category": "AI Agent",
-    "trend_score": 520.4
+    "trend_score": 541.41
+  },
+  {
+    "full_name": "microsoft/semantic-kernel",
+    "url": "https://github.com/microsoft/semantic-kernel",
+    "description": "Integrate cutting-edge LLM technology quickly and easily into your apps",
+    "stars": 28916,
+    "language": "C#",
+    "topics": [
+      "ai",
+      "artificial-intelligence",
+      "llm",
+      "openai",
+      "sdk"
+    ],
+    "updated_at": "2026-12-26T02:39:38Z",
+    "created_at": "2023-02-27T17:39:42Z",
+    "day_growth": 3,
+    "week_growth": 19,
+    "month_growth": 116,
+    "category": "AI / 大模型",
+    "trend_score": 39.41
   },
   {
     "full_name": "promptfoo/promptfoo",
@@ -11451,7 +11506,7 @@
     "full_name": "vercel/ai",
     "url": "https://github.com/vercel/ai",
     "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents ",
-    "stars": 28732,
+    "stars": 28733,
     "language": "TypeScript",
     "topics": [
       "anthropic",
@@ -11470,19 +11525,19 @@
       "vercel",
       "vue"
     ],
-    "updated_at": "2026-12-25T23:56:32Z",
+    "updated_at": "2026-12-26T06:03:56Z",
     "created_at": "2023-05-23T15:04:08Z",
-    "day_growth": 6,
-    "week_growth": 90,
-    "month_growth": 505,
+    "day_growth": 7,
+    "week_growth": 91,
+    "month_growth": 506,
     "category": "AI / 大模型",
-    "trend_score": 110.34
+    "trend_score": 111.34
   },
   {
     "full_name": "voideditor/void",
     "url": "https://github.com/voideditor/void",
     "description": "",
-    "stars": 28678,
+    "stars": 28677,
     "language": "JavaScript",
     "topics": [
       "chatgpt",
@@ -11498,7 +11553,7 @@
       "vscode",
       "vscode-extension"
     ],
-    "updated_at": "2026-12-25T06:53:53Z",
+    "updated_at": "2026-12-26T06:21:03Z",
     "created_at": "2024-09-11T02:37:00Z",
     "day_growth": 0,
     "week_growth": 0,
@@ -11761,6 +11816,42 @@
     "trend_score": 20.13
   },
   {
+    "full_name": "DuarteSantos8/openGym",
+    "url": "https://github.com/DuarteSantos8/openGym",
+    "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
+    "stars": 27725,
+    "language": "JavaScript",
+    "topics": [
+      "apple-watch",
+      "bodyweight",
+      "docker",
+      "fitness",
+      "fitness-tracker",
+      "gym",
+      "health",
+      "ios",
+      "mcp",
+      "nodejs",
+      "passkeys",
+      "progressive-web-applications",
+      "pwa",
+      "react",
+      "self-hosted",
+      "self-hosting",
+      "vite",
+      "webauthn",
+      "weightlifting",
+      "workout-tracker"
+    ],
+    "updated_at": "2026-12-26T07:14:37Z",
+    "created_at": "2026-07-18T20:41:24Z",
+    "day_growth": 2454,
+    "week_growth": 2454,
+    "month_growth": 3736,
+    "category": "AI Agent",
+    "trend_score": 2473.98
+  },
+  {
     "full_name": "Kilo-Org/kilocode",
     "url": "https://github.com/Kilo-Org/kilocode",
     "description": "Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.",
@@ -11987,6 +12078,42 @@
     "trend_score": 19.81
   },
   {
+    "full_name": "langbot-app/LangBot",
+    "url": "https://github.com/langbot-app/LangBot",
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "stars": 27181,
+    "language": "Python",
+    "topics": [
+      "agent",
+      "coze",
+      "deepseek",
+      "dify",
+      "dingtalk",
+      "discord",
+      "feishu",
+      "kook",
+      "langbot",
+      "lark",
+      "line",
+      "llm",
+      "n8n",
+      "ollama",
+      "openai",
+      "plugins",
+      "qq",
+      "rag",
+      "telegram",
+      "wechat"
+    ],
+    "updated_at": "2026-12-26T07:13:29Z",
+    "created_at": "2022-12-07T08:48:02Z",
+    "day_growth": 379,
+    "week_growth": 1291,
+    "month_growth": 8016,
+    "category": "AI / 大模型",
+    "trend_score": 1310.78
+  },
+  {
     "full_name": "CapSoftware/Cap",
     "url": "https://github.com/CapSoftware/Cap",
     "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
@@ -12207,42 +12334,6 @@
     "trend_score": 476.65
   },
   {
-    "full_name": "langbot-app/LangBot",
-    "url": "https://github.com/langbot-app/LangBot",
-    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-    "stars": 26802,
-    "language": "Python",
-    "topics": [
-      "agent",
-      "coze",
-      "deepseek",
-      "dify",
-      "dingtalk",
-      "discord",
-      "feishu",
-      "kook",
-      "langbot",
-      "lark",
-      "line",
-      "llm",
-      "n8n",
-      "ollama",
-      "openai",
-      "plugins",
-      "qq",
-      "rag",
-      "telegram",
-      "wechat"
-    ],
-    "updated_at": "2026-12-24T07:06:18Z",
-    "created_at": "2022-12-07T08:48:02Z",
-    "day_growth": 0,
-    "week_growth": 912,
-    "month_growth": 7637,
-    "category": "AI / 大模型",
-    "trend_score": 931.65
-  },
-  {
     "full_name": "apify/crawlee",
     "url": "https://github.com/apify/crawlee",
     "description": "Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In JavaScript and TypeScript. Extract data for AI, LLMs, RAG, or GPTs. Download HTML, PDF, JPG, PNG, and other files from websites. Works with Puppeteer, Playwright, Cheerio, JSDOM, and raw HTTP. Both headful and headless mode. With proxy rotation.",
@@ -12400,6 +12491,35 @@
     "category": "其他",
     "trend_score": 19.48,
     "day_growth": 0
+  },
+  {
+    "full_name": "activepieces/activepieces",
+    "url": "https://github.com/activepieces/activepieces",
+    "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
+    "stars": 26312,
+    "language": "TypeScript",
+    "topics": [
+      "ai-agent",
+      "ai-agent-tools",
+      "ai-agents",
+      "ai-agents-framework",
+      "mcp",
+      "mcp-server",
+      "mcp-tools",
+      "mcps",
+      "n8n-alternative",
+      "no-code-automation",
+      "workflow",
+      "workflow-automation",
+      "workflows"
+    ],
+    "updated_at": "2026-12-26T07:07:08Z",
+    "created_at": "2022-12-03T02:52:46Z",
+    "day_growth": 287,
+    "week_growth": 287,
+    "month_growth": 573,
+    "category": "AI Agent",
+    "trend_score": 306.47
   },
   {
     "full_name": "kovidgoyal/calibre",
@@ -12579,35 +12699,6 @@
     "trend_score": 19.37
   },
   {
-    "full_name": "activepieces/activepieces",
-    "url": "https://github.com/activepieces/activepieces",
-    "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
-    "stars": 26025,
-    "language": "TypeScript",
-    "topics": [
-      "ai-agent",
-      "ai-agent-tools",
-      "ai-agents",
-      "ai-agents-framework",
-      "mcp",
-      "mcp-server",
-      "mcp-tools",
-      "mcps",
-      "n8n-alternative",
-      "no-code-automation",
-      "workflow",
-      "workflow-automation",
-      "workflows"
-    ],
-    "updated_at": "2026-12-11T16:19:25Z",
-    "created_at": "2022-12-03T02:52:46Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 286,
-    "category": "AI Agent",
-    "trend_score": 19.36
-  },
-  {
     "full_name": "biomejs/biome",
     "url": "https://github.com/biomejs/biome",
     "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
@@ -12753,7 +12844,7 @@
     "full_name": "lexmount/moli",
     "url": "https://github.com/lexmount/moli",
     "description": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
-    "stars": 25577,
+    "stars": 25584,
     "language": "Rust",
     "topics": [
       "ai-agents",
@@ -12773,13 +12864,13 @@
       "web-scraper",
       "web-scraping"
     ],
-    "updated_at": "2026-12-25T21:43:10Z",
+    "updated_at": "2026-12-26T07:09:15Z",
     "created_at": "2026-08-10T13:20:30Z",
-    "day_growth": 31,
-    "week_growth": 322,
-    "month_growth": 1111,
+    "day_growth": 38,
+    "week_growth": 329,
+    "month_growth": 1118,
     "category": "AI Agent",
-    "trend_score": 341.19
+    "trend_score": 348.19
   },
   {
     "full_name": "tursodatabase/turso",
@@ -12956,42 +13047,6 @@
     "trend_score": 19.08
   },
   {
-    "full_name": "DuarteSantos8/openGym",
-    "url": "https://github.com/DuarteSantos8/openGym",
-    "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
-    "stars": 25271,
-    "language": "JavaScript",
-    "topics": [
-      "apple-watch",
-      "bodyweight",
-      "docker",
-      "fitness",
-      "fitness-tracker",
-      "gym",
-      "health",
-      "ios",
-      "mcp",
-      "nodejs",
-      "passkeys",
-      "progressive-web-applications",
-      "pwa",
-      "react",
-      "self-hosted",
-      "self-hosting",
-      "vite",
-      "webauthn",
-      "weightlifting",
-      "workout-tracker"
-    ],
-    "updated_at": "2026-12-02T22:27:24Z",
-    "created_at": "2026-07-18T20:41:24Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 1282,
-    "category": "AI Agent",
-    "trend_score": 19.08
-  },
-  {
     "full_name": "slopus/happy",
     "url": "https://github.com/slopus/happy",
     "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
@@ -13041,6 +13096,42 @@
     "month_growth": 9584,
     "category": "AI / 大模型",
     "trend_score": 756.01
+  },
+  {
+    "full_name": "zhouxiaoka/autoclip",
+    "url": "https://github.com/zhouxiaoka/autoclip",
+    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "stars": 25092,
+    "language": "Python",
+    "topics": [
+      "ai-agent",
+      "ai-video-editor",
+      "claude-code",
+      "content-repurposing",
+      "desktop-app",
+      "douyin",
+      "instagram-reels",
+      "local-first",
+      "mcp",
+      "mcp-server",
+      "open-source",
+      "opusclip-alternative",
+      "podcast",
+      "subtitles",
+      "tiktok",
+      "video-clipping",
+      "video-editing-software",
+      "whisper",
+      "xiaohongshu",
+      "youtube-shorts"
+    ],
+    "updated_at": "2026-12-26T07:02:08Z",
+    "created_at": "2025-07-08T04:51:15Z",
+    "day_growth": 79,
+    "week_growth": 568,
+    "month_growth": 8533,
+    "category": "AI Agent",
+    "trend_score": 587.01
   },
   {
     "full_name": "arendst/Tasmota",
@@ -13123,42 +13214,6 @@
     "trend_score": 18.99
   },
   {
-    "full_name": "zhouxiaoka/autoclip",
-    "url": "https://github.com/zhouxiaoka/autoclip",
-    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-    "stars": 25013,
-    "language": "Python",
-    "topics": [
-      "ai-agent",
-      "ai-video-editor",
-      "claude-code",
-      "content-repurposing",
-      "desktop-app",
-      "douyin",
-      "instagram-reels",
-      "local-first",
-      "mcp",
-      "mcp-server",
-      "open-source",
-      "opusclip-alternative",
-      "podcast",
-      "subtitles",
-      "tiktok",
-      "video-clipping",
-      "video-editing-software",
-      "whisper",
-      "xiaohongshu",
-      "youtube-shorts"
-    ],
-    "updated_at": "2026-12-25T07:39:02Z",
-    "created_at": "2025-07-08T04:51:15Z",
-    "day_growth": 0,
-    "week_growth": 489,
-    "month_growth": 8454,
-    "category": "AI Agent",
-    "trend_score": 507.98
-  },
-  {
     "full_name": "nocobase/nocobase",
     "url": "https://github.com/nocobase/nocobase",
     "description": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions.",
@@ -13198,7 +13253,7 @@
     "full_name": "super-productivity/super-productivity",
     "url": "https://github.com/super-productivity/super-productivity",
     "description": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
-    "stars": 24938,
+    "stars": 24944,
     "language": "TypeScript",
     "topics": [
       "android",
@@ -13222,13 +13277,13 @@
       "todo",
       "windows"
     ],
-    "updated_at": "2026-12-25T23:53:40Z",
+    "updated_at": "2026-12-26T07:10:45Z",
     "created_at": "2017-01-06T22:30:58Z",
-    "day_growth": 94,
-    "week_growth": 289,
-    "month_growth": 916,
+    "day_growth": 100,
+    "week_growth": 295,
+    "month_growth": 922,
     "category": "自动化 / 效率",
-    "trend_score": 307.95
+    "trend_score": 313.95
   },
   {
     "full_name": "docmirror/dev-sidecar",
@@ -13352,6 +13407,21 @@
     "trend_score": 56.92
   },
   {
+    "full_name": "the-shop/mitnc",
+    "url": "https://github.com/the-shop/mitnc",
+    "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+    "stars": 24854,
+    "language": "Other",
+    "topics": [],
+    "updated_at": "2026-12-26T07:14:37Z",
+    "created_at": "2026-12-19T13:24:49Z",
+    "day_growth": 506,
+    "week_growth": null,
+    "month_growth": null,
+    "category": "其他",
+    "trend_score": null
+  },
+  {
     "full_name": "timqian/chinese-independent-blogs",
     "url": "https://github.com/timqian/chinese-independent-blogs",
     "description": "中文独立博客列表",
@@ -13452,21 +13522,6 @@
     "month_growth": 0,
     "category": "其他",
     "trend_score": 18.86
-  },
-  {
-    "full_name": "the-shop/mitnc",
-    "url": "https://github.com/the-shop/mitnc",
-    "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-    "stars": 24702,
-    "language": "Other",
-    "topics": [],
-    "updated_at": "2026-12-26T00:23:24Z",
-    "created_at": "2026-12-19T13:24:49Z",
-    "day_growth": 354,
-    "week_growth": null,
-    "month_growth": null,
-    "category": "其他",
-    "trend_score": null
   },
   {
     "full_name": "louislam/dockge",
@@ -13609,7 +13664,7 @@
     "full_name": "semantic-release/semantic-release",
     "url": "https://github.com/semantic-release/semantic-release",
     "description": "📦🚀 Fully automated version management and package publishing",
-    "stars": 24237,
+    "stars": 24247,
     "language": "JavaScript",
     "topics": [
       "automation",
@@ -13625,13 +13680,13 @@
       "semver-release",
       "version"
     ],
-    "updated_at": "2026-12-18T20:06:37Z",
+    "updated_at": "2026-12-26T07:06:09Z",
     "created_at": "2014-09-15T16:18:28Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 35,
+    "day_growth": 10,
+    "week_growth": 10,
+    "month_growth": 45,
     "category": "自动化 / 效率",
-    "trend_score": 18.68
+    "trend_score": 28.69
   },
   {
     "full_name": "Tencent/ncnn",
@@ -13752,7 +13807,7 @@
     "full_name": "BitterSecurity/Decepticon",
     "url": "https://github.com/BitterSecurity/Decepticon",
     "description": "Autonomous Hacking Agent for Red Team",
-    "stars": 23963,
+    "stars": 24047,
     "language": "Python",
     "topics": [
       "agent",
@@ -13769,13 +13824,13 @@
       "pentest",
       "pentesting"
     ],
-    "updated_at": "2026-12-26T00:24:05Z",
+    "updated_at": "2026-12-26T07:00:38Z",
     "created_at": "2025-06-06T12:55:02Z",
-    "day_growth": 1168,
-    "week_growth": 5652,
-    "month_growth": 17429,
+    "day_growth": 1252,
+    "week_growth": 5736,
+    "month_growth": 17513,
     "category": "AI / 大模型",
-    "trend_score": 5670.58
+    "trend_score": 5754.61
   },
   {
     "full_name": "longbridge/gpui-kit",
@@ -13801,7 +13856,7 @@
     "full_name": "Skyvern-AI/skyvern",
     "url": "https://github.com/Skyvern-AI/skyvern",
     "description": "Automate browser based workflows with AI",
-    "stars": 23758,
+    "stars": 23759,
     "language": "Python",
     "topics": [
       "ai",
@@ -13821,13 +13876,13 @@
       "vision",
       "workflow"
     ],
-    "updated_at": "2026-12-25T22:54:31Z",
+    "updated_at": "2026-12-26T01:59:50Z",
     "created_at": "2024-02-28T15:45:19Z",
-    "day_growth": 6,
-    "week_growth": 48,
-    "month_growth": 209,
+    "day_growth": 7,
+    "week_growth": 49,
+    "month_growth": 210,
     "category": "AI / 大模型",
-    "trend_score": 66.5
+    "trend_score": 67.5
   },
   {
     "full_name": "1Panel-dev/MaxKB",
@@ -15161,7 +15216,7 @@
     "full_name": "onnx/onnx",
     "url": "https://github.com/onnx/onnx",
     "description": "Open standard for machine learning interoperability",
-    "stars": 21876,
+    "stars": 21877,
     "language": "Python",
     "topics": [
       "ai",
@@ -15178,19 +15233,19 @@
       "scikit-learn",
       "tensorflow"
     ],
-    "updated_at": "2026-12-25T15:04:21Z",
+    "updated_at": "2026-12-26T00:27:18Z",
     "created_at": "2017-09-07T04:53:45Z",
-    "day_growth": 2,
-    "week_growth": 18,
-    "month_growth": 121,
+    "day_growth": 3,
+    "week_growth": 19,
+    "month_growth": 122,
     "category": "AI / 大模型",
-    "trend_score": 35.75
+    "trend_score": 36.75
   },
   {
     "full_name": "bee-san/Ciphey",
     "url": "https://github.com/bee-san/Ciphey",
     "description": "⚡ Automatically decrypt encryptions without knowing the key or cipher, decode encodings, and crack hashes ⚡",
-    "stars": 21860,
+    "stars": 21861,
     "language": "Rust",
     "topics": [
       "artificial-intelligence",
@@ -15211,13 +15266,13 @@
       "pentesting",
       "python"
     ],
-    "updated_at": "2026-12-25T23:36:03Z",
+    "updated_at": "2026-12-26T02:05:39Z",
     "created_at": "2019-07-16T20:20:39Z",
-    "day_growth": 3,
-    "week_growth": 26,
-    "month_growth": 113,
+    "day_growth": 4,
+    "week_growth": 27,
+    "month_growth": 114,
     "category": "AI / 大模型",
-    "trend_score": 43.74
+    "trend_score": 44.74
   },
   {
     "full_name": "eclipse-theia/theia",
@@ -15381,6 +15436,30 @@
     "trend_score": 17.51
   },
   {
+    "full_name": "tiann/iDroid",
+    "url": "https://github.com/tiann/iDroid",
+    "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+    "stars": 21221,
+    "language": "C++",
+    "topics": [
+      "android",
+      "homeview",
+      "ios",
+      "ios-on-android",
+      "ipados",
+      "macos",
+      "tvos",
+      "watchos"
+    ],
+    "updated_at": "2026-12-26T07:10:00Z",
+    "created_at": "2026-12-09T12:52:57Z",
+    "day_growth": 429,
+    "week_growth": 4780,
+    "month_growth": null,
+    "category": "其他",
+    "trend_score": 4797.48
+  },
+  {
     "full_name": "NVIDIA/OpenShell",
     "url": "https://github.com/NVIDIA/OpenShell",
     "description": "OpenShell is the safe, private runtime for autonomous AI agents.",
@@ -15394,30 +15473,6 @@
     "month_growth": 0,
     "category": "其他",
     "trend_score": 17.44
-  },
-  {
-    "full_name": "tiann/iDroid",
-    "url": "https://github.com/tiann/iDroid",
-    "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-    "stars": 21085,
-    "language": "C++",
-    "topics": [
-      "android",
-      "homeview",
-      "ios",
-      "ios-on-android",
-      "ipados",
-      "macos",
-      "tvos",
-      "watchos"
-    ],
-    "updated_at": "2026-12-26T00:22:24Z",
-    "created_at": "2026-12-09T12:52:57Z",
-    "day_growth": 293,
-    "week_growth": 4644,
-    "month_growth": null,
-    "category": "其他",
-    "trend_score": 4661.42
   },
   {
     "full_name": "bee-san/RustScan",
@@ -16165,7 +16220,7 @@
     "full_name": "openbot-hub/openbot",
     "url": "https://github.com/openbot-hub/openbot",
     "description": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
-    "stars": 19430,
+    "stars": 19485,
     "language": "TypeScript",
     "topics": [
       "ai-agents",
@@ -16177,13 +16232,13 @@
       "solidjs",
       "typescript"
     ],
-    "updated_at": "2026-12-26T00:16:57Z",
+    "updated_at": "2026-12-26T07:15:49Z",
     "created_at": "2026-08-12T21:32:03Z",
-    "day_growth": 135,
-    "week_growth": 1436,
+    "day_growth": 190,
+    "week_growth": 1491,
     "month_growth": null,
     "category": "AI Agent",
-    "trend_score": 1452.73
+    "trend_score": 1507.75
   },
   {
     "full_name": "C4illin/ConvertX",
@@ -16456,6 +16511,29 @@
     "trend_score": 16.58
   },
   {
+    "full_name": "libracoder/kiri",
+    "url": "https://github.com/libracoder/kiri",
+    "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share your containers",
+    "stars": 19060,
+    "language": "Rust",
+    "topics": [
+      "containers",
+      "docker",
+      "kubernetes",
+      "linux",
+      "macos",
+      "oci",
+      "windows"
+    ],
+    "updated_at": "2026-12-26T07:00:40Z",
+    "created_at": "2026-11-02T16:11:30Z",
+    "day_growth": 78,
+    "week_growth": 934,
+    "month_growth": 5458,
+    "category": "Docker / 运维",
+    "trend_score": 950.57
+  },
+  {
     "full_name": "we-promise/sure",
     "url": "https://github.com/we-promise/sure",
     "description": "The personal finance app for everyone (by everyone)",
@@ -16469,29 +16547,6 @@
     "month_growth": 4122,
     "category": "其他",
     "trend_score": 16.55
-  },
-  {
-    "full_name": "libracoder/kiri",
-    "url": "https://github.com/libracoder/kiri",
-    "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share your containers",
-    "stars": 19020,
-    "language": "Rust",
-    "topics": [
-      "containers",
-      "docker",
-      "kubernetes",
-      "linux",
-      "macos",
-      "oci",
-      "windows"
-    ],
-    "updated_at": "2026-12-26T00:12:30Z",
-    "created_at": "2026-11-02T16:11:30Z",
-    "day_growth": 38,
-    "week_growth": 894,
-    "month_growth": 5418,
-    "category": "Docker / 运维",
-    "trend_score": 910.55
   },
   {
     "full_name": "storytold/wordcraft",
@@ -16924,6 +16979,31 @@
     "trend_score": 16.35
   },
   {
+    "full_name": "Thysrael/Horizon",
+    "url": "https://github.com/Thysrael/Horizon",
+    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "stars": 18515,
+    "language": "Python",
+    "topics": [
+      "aggregator",
+      "feishu-bot",
+      "llm",
+      "mcp",
+      "news",
+      "openclaw",
+      "personal-assistant",
+      "python",
+      "webhook"
+    ],
+    "updated_at": "2026-12-26T07:15:48Z",
+    "created_at": "2026-02-20T08:22:45Z",
+    "day_growth": 1239,
+    "week_growth": 2507,
+    "month_growth": null,
+    "category": "AI / 大模型",
+    "trend_score": 2523.33
+  },
+  {
     "full_name": "dotnet/runtime",
     "url": "https://github.com/dotnet/runtime",
     "description": ".NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.",
@@ -17217,6 +17297,34 @@
     "trend_score": 16.16
   },
   {
+    "full_name": "rmyndharis/OpenWA",
+    "url": "https://github.com/rmyndharis/OpenWA",
+    "description": "Free, Open Source, Self-Hosted WhatsApp API Gateway",
+    "stars": 18075,
+    "language": "TypeScript",
+    "topics": [
+      "api",
+      "bot",
+      "gateway",
+      "self-hosted",
+      "whatsapp",
+      "whatsapp-api",
+      "whatsapp-automation",
+      "whatsapp-bot",
+      "whatsapp-gateway",
+      "whatsapp-gateway-api",
+      "whatsapp-web",
+      "whatsapp-web-api"
+    ],
+    "updated_at": "2026-12-26T06:37:47Z",
+    "created_at": "2026-02-02T12:14:45Z",
+    "day_growth": 114,
+    "week_growth": 245,
+    "month_growth": 992,
+    "category": "NAS / 自托管",
+    "trend_score": 261.13
+  },
+  {
     "full_name": "verdaccio/verdaccio",
     "url": "https://github.com/verdaccio/verdaccio",
     "description": "A lightweight Node.js private proxy registry",
@@ -17276,59 +17384,6 @@
     "month_growth": 3937,
     "category": "AI / 大模型",
     "trend_score": 16.12
-  },
-  {
-    "full_name": "Thysrael/Horizon",
-    "url": "https://github.com/Thysrael/Horizon",
-    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-    "stars": 18038,
-    "language": "Python",
-    "topics": [
-      "aggregator",
-      "feishu-bot",
-      "llm",
-      "mcp",
-      "news",
-      "openclaw",
-      "personal-assistant",
-      "python",
-      "webhook"
-    ],
-    "updated_at": "2026-12-26T00:24:19Z",
-    "created_at": "2026-02-20T08:22:45Z",
-    "day_growth": 762,
-    "week_growth": 2030,
-    "month_growth": null,
-    "category": "AI / 大模型",
-    "trend_score": 2046.12
-  },
-  {
-    "full_name": "rmyndharis/OpenWA",
-    "url": "https://github.com/rmyndharis/OpenWA",
-    "description": "Free, Open Source, Self-Hosted WhatsApp API Gateway",
-    "stars": 17961,
-    "language": "TypeScript",
-    "topics": [
-      "api",
-      "bot",
-      "gateway",
-      "self-hosted",
-      "whatsapp",
-      "whatsapp-api",
-      "whatsapp-automation",
-      "whatsapp-bot",
-      "whatsapp-gateway",
-      "whatsapp-gateway-api",
-      "whatsapp-web",
-      "whatsapp-web-api"
-    ],
-    "updated_at": "2026-12-22T05:10:55Z",
-    "created_at": "2026-02-02T12:14:45Z",
-    "day_growth": 0,
-    "week_growth": 131,
-    "month_growth": 878,
-    "category": "NAS / 自托管",
-    "trend_score": 147.08
   },
   {
     "full_name": "yihui-dev/awesome-opus5-5-videos",
@@ -17427,6 +17482,32 @@
     "trend_score": 16.04
   },
   {
+    "full_name": "backnotprop/plannotator",
+    "url": "https://github.com/backnotprop/plannotator",
+    "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. ",
+    "stars": 17801,
+    "language": "TypeScript",
+    "topics": [
+      "agents",
+      "claude-code",
+      "code-review",
+      "codex",
+      "decision-inbox",
+      "obsidian",
+      "opencode",
+      "pi-mono",
+      "plan-mode",
+      "skills"
+    ],
+    "updated_at": "2026-12-26T07:14:17Z",
+    "created_at": "2025-12-28T02:09:40Z",
+    "day_growth": 1775,
+    "week_growth": 1775,
+    "month_growth": 4591,
+    "category": "AI Agent",
+    "trend_score": 1791.01
+  },
+  {
     "full_name": "leon-ai/leon",
     "url": "https://github.com/leon-ai/leon",
     "description": "🧠 Leon is your open-source personal assistant.",
@@ -17500,7 +17581,7 @@
     "full_name": "ParadevAI/Paradev",
     "url": "https://github.com/ParadevAI/Paradev",
     "description": "Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions.",
-    "stars": 17712,
+    "stars": 17713,
     "language": "TypeScript",
     "topics": [
       "ade",
@@ -17524,13 +17605,13 @@
       "terminal",
       "worktrees"
     ],
-    "updated_at": "2026-12-25T21:19:26Z",
+    "updated_at": "2026-12-26T07:14:45Z",
     "created_at": "2025-10-21T09:16:51Z",
-    "day_growth": 15,
-    "week_growth": 165,
-    "month_growth": 1090,
+    "day_growth": 16,
+    "week_growth": 166,
+    "month_growth": 1091,
     "category": "AI Agent",
-    "trend_score": 180.97
+    "trend_score": 181.97
   },
   {
     "full_name": "ItsNotRexed/Leonida",
@@ -17813,6 +17894,37 @@
     "trend_score": 15.77
   },
   {
+    "full_name": "l0ng-ai/openidea",
+    "url": "https://github.com/l0ng-ai/openidea",
+    "description": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
+    "stars": 17204,
+    "language": "TypeScript",
+    "topics": [
+      "code-editor",
+      "cross-platform",
+      "dap",
+      "database-client",
+      "debugger",
+      "desktop-app",
+      "developer-tools",
+      "git",
+      "http-client",
+      "ide",
+      "intellij",
+      "lsp",
+      "rust",
+      "tauri",
+      "terminal"
+    ],
+    "updated_at": "2026-12-26T07:14:35Z",
+    "created_at": "2026-10-21T12:23:14Z",
+    "day_growth": 109,
+    "week_growth": 1557,
+    "month_growth": 6930,
+    "category": "开发工具",
+    "trend_score": 1572.74
+  },
+  {
     "full_name": "ceph/ceph",
     "url": "https://github.com/ceph/ceph",
     "description": "Ceph is a distributed object, block, and file storage platform ",
@@ -17862,37 +17974,6 @@
     "month_growth": 4820,
     "category": "其他",
     "trend_score": 15.73
-  },
-  {
-    "full_name": "l0ng-ai/openidea",
-    "url": "https://github.com/l0ng-ai/openidea",
-    "description": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
-    "stars": 17164,
-    "language": "TypeScript",
-    "topics": [
-      "code-editor",
-      "cross-platform",
-      "dap",
-      "database-client",
-      "debugger",
-      "desktop-app",
-      "developer-tools",
-      "git",
-      "http-client",
-      "ide",
-      "intellij",
-      "lsp",
-      "rust",
-      "tauri",
-      "terminal"
-    ],
-    "updated_at": "2026-12-25T22:51:21Z",
-    "created_at": "2026-10-21T12:23:14Z",
-    "day_growth": 69,
-    "week_growth": 1517,
-    "month_growth": 6890,
-    "category": "开发工具",
-    "trend_score": 1532.72
   },
   {
     "full_name": "suitenumerique/docs",
@@ -18100,6 +18181,35 @@
     "trend_score": 15.6
   },
   {
+    "full_name": "LewisOrton/tailremote",
+    "url": "https://github.com/LewisOrton/tailremote",
+    "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+    "stars": 16884,
+    "language": "C",
+    "topics": [
+      "hevc",
+      "hyprland",
+      "linux",
+      "low-latency",
+      "macos",
+      "omarchy",
+      "remote-desktop",
+      "screen-sharing",
+      "self-hosted",
+      "tailscale",
+      "virtual-display",
+      "webrtc",
+      "windows"
+    ],
+    "updated_at": "2026-12-26T07:15:54Z",
+    "created_at": "2026-12-02T11:33:28Z",
+    "day_growth": 441,
+    "week_growth": 5620,
+    "month_growth": null,
+    "category": "NAS / 自托管",
+    "trend_score": 5635.59
+  },
+  {
     "full_name": "nightly-labs/openbot",
     "url": "https://github.com/nightly-labs/openbot",
     "description": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
@@ -18219,35 +18329,6 @@
     "day_growth": 0
   },
   {
-    "full_name": "LewisOrton/tailremote",
-    "url": "https://github.com/LewisOrton/tailremote",
-    "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-    "stars": 16766,
-    "language": "C",
-    "topics": [
-      "hevc",
-      "hyprland",
-      "linux",
-      "low-latency",
-      "macos",
-      "omarchy",
-      "remote-desktop",
-      "screen-sharing",
-      "self-hosted",
-      "tailscale",
-      "virtual-display",
-      "webrtc",
-      "windows"
-    ],
-    "updated_at": "2026-12-26T00:13:09Z",
-    "created_at": "2026-12-02T11:33:28Z",
-    "day_growth": 323,
-    "week_growth": 5502,
-    "month_growth": null,
-    "category": "NAS / 自托管",
-    "trend_score": 5517.54
-  },
-  {
     "full_name": "alam00000/bentopdf",
     "url": "https://github.com/alam00000/bentopdf",
     "description": "The Privacy First PDF Toolkit",
@@ -18322,7 +18403,7 @@
     "full_name": "passteque/gluetun",
     "url": "https://github.com/passteque/gluetun",
     "description": "VPN client in a thin Docker container for multiple VPN providers, written in Go, and using OpenVPN or Wireguard, DNS over TLS, with a few proxy servers built-in.",
-    "stars": 16522,
+    "stars": 16531,
     "language": "Go",
     "topics": [
       "alpine",
@@ -18345,13 +18426,13 @@
       "windscribe",
       "wireguard"
     ],
-    "updated_at": "2026-12-25T00:06:03Z",
+    "updated_at": "2026-12-26T06:27:32Z",
     "created_at": "2018-02-06T22:16:29Z",
-    "day_growth": 0,
-    "week_growth": 549,
-    "month_growth": 549,
+    "day_growth": 9,
+    "week_growth": 558,
+    "month_growth": 558,
     "category": "Docker / 运维",
-    "trend_score": 564.42
+    "trend_score": 573.43
   },
   {
     "full_name": "Blinue/Magpie",
@@ -18589,6 +18670,42 @@
     "trend_score": 15.28
   },
   {
+    "full_name": "OrchestratorInc/agent-orchestrator",
+    "url": "https://github.com/OrchestratorInc/agent-orchestrator",
+    "description": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.",
+    "stars": 16205,
+    "language": "TypeScript",
+    "topics": [
+      "agent-fleet",
+      "agent-ide",
+      "agent-orchestration",
+      "agent-swarm",
+      "agentic-coding",
+      "ai-agents",
+      "ai-coding",
+      "claude-code",
+      "codex",
+      "codex-cli",
+      "coding-agents",
+      "developer-tools",
+      "git-worktrees",
+      "mobile",
+      "multi-agent",
+      "orchestration",
+      "orchestrator",
+      "parallel-agents",
+      "parallel-coding",
+      "skills"
+    ],
+    "updated_at": "2026-12-26T07:12:57Z",
+    "created_at": "2026-02-13T09:52:36Z",
+    "day_growth": 21,
+    "week_growth": 204,
+    "month_growth": 1035,
+    "category": "AI Agent",
+    "trend_score": 219.28
+  },
+  {
     "full_name": "fortra/impacket",
     "url": "https://github.com/fortra/impacket",
     "description": "Impacket is a collection of Python classes for working with network protocols.",
@@ -18613,42 +18730,6 @@
     "category": "其他",
     "trend_score": 15.27,
     "day_growth": 0
-  },
-  {
-    "full_name": "OrchestratorInc/agent-orchestrator",
-    "url": "https://github.com/OrchestratorInc/agent-orchestrator",
-    "description": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.",
-    "stars": 16199,
-    "language": "TypeScript",
-    "topics": [
-      "agent-fleet",
-      "agent-ide",
-      "agent-orchestration",
-      "agent-swarm",
-      "agentic-coding",
-      "ai-agents",
-      "ai-coding",
-      "claude-code",
-      "codex",
-      "codex-cli",
-      "coding-agents",
-      "developer-tools",
-      "git-worktrees",
-      "mobile",
-      "multi-agent",
-      "orchestration",
-      "orchestrator",
-      "parallel-agents",
-      "parallel-coding",
-      "skills"
-    ],
-    "updated_at": "2026-12-25T23:04:12Z",
-    "created_at": "2026-02-13T09:52:36Z",
-    "day_growth": 15,
-    "week_growth": 198,
-    "month_growth": 1029,
-    "category": "AI Agent",
-    "trend_score": 213.27
   },
   {
     "full_name": "open-metadata/OpenMetadata",
@@ -18865,7 +18946,7 @@
     "full_name": "Unstructured-IO/unstructured",
     "url": "https://github.com/Unstructured-IO/unstructured",
     "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models.  Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
-    "stars": 16031,
+    "stars": 16033,
     "language": "HTML",
     "topics": [
       "data-pipelines",
@@ -18889,38 +18970,13 @@
       "pdf-to-text",
       "preprocessing"
     ],
-    "updated_at": "2026-12-25T23:34:41Z",
+    "updated_at": "2026-12-26T04:11:51Z",
     "created_at": "2022-09-26T21:53:41Z",
-    "day_growth": 1,
+    "day_growth": 3,
     "week_growth": null,
     "month_growth": null,
     "category": "AI / 大模型",
     "trend_score": null
-  },
-  {
-    "full_name": "backnotprop/plannotator",
-    "url": "https://github.com/backnotprop/plannotator",
-    "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
-    "stars": 16026,
-    "language": "TypeScript",
-    "topics": [
-      "agents",
-      "claude-code",
-      "code-review",
-      "codex",
-      "obsidian",
-      "opencode",
-      "pi-mono",
-      "plan-mode",
-      "skills"
-    ],
-    "updated_at": "2026-12-01T17:23:21Z",
-    "created_at": "2025-12-28T02:09:40Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 2816,
-    "category": "AI Agent",
-    "trend_score": 15.19
   },
   {
     "full_name": "electerm/electerm",
@@ -19306,7 +19362,7 @@
     "full_name": "corsairdev/corsair",
     "url": "https://github.com/corsairdev/corsair",
     "description": "Connect your users to their apps",
-    "stars": 15548,
+    "stars": 15541,
     "language": "TypeScript",
     "topics": [
       "agentic-ai",
@@ -19328,7 +19384,7 @@
       "typescript",
       "unified-api"
     ],
-    "updated_at": "2026-12-25T07:24:55Z",
+    "updated_at": "2026-12-26T05:14:40Z",
     "created_at": "2025-10-14T18:50:32Z",
     "day_growth": 0,
     "week_growth": 0,
@@ -19404,6 +19460,27 @@
     "month_growth": 185,
     "category": "AI Agent",
     "trend_score": 14.94
+  },
+  {
+    "full_name": "audiobookshelf/audiobookshelf",
+    "url": "https://github.com/audiobookshelf/audiobookshelf",
+    "description": "Self-hosted audiobook and podcast server",
+    "stars": 15459,
+    "language": "JavaScript",
+    "topics": [
+      "audiobook-manager",
+      "audiobooks",
+      "audiobookshelf",
+      "podcasts",
+      "self-hosted"
+    ],
+    "updated_at": "2026-12-26T06:32:55Z",
+    "created_at": "2021-08-17T22:00:40Z",
+    "day_growth": null,
+    "week_growth": null,
+    "month_growth": null,
+    "category": "NAS / 自托管",
+    "trend_score": null
   },
   {
     "full_name": "NanmiCoder/cc-haha",
@@ -19806,6 +19883,42 @@
     "trend_score": 14.78
   },
   {
+    "full_name": "tonhowtf/omniget",
+    "url": "https://github.com/tonhowtf/omniget",
+    "description": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.",
+    "stars": 15106,
+    "language": "Rust",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "course-downloader",
+      "download-manager",
+      "downloader",
+      "hotmart",
+      "instagram-downloader",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "rust",
+      "tauri",
+      "tiktok-downloader",
+      "torrent",
+      "udemy-downloader",
+      "video-downloader",
+      "youtube-downloader",
+      "yt-dlp",
+      "yt-dlp-gui"
+    ],
+    "updated_at": "2026-12-26T05:28:11Z",
+    "created_at": "2026-02-11T22:44:56Z",
+    "day_growth": null,
+    "week_growth": null,
+    "month_growth": null,
+    "category": "AI Agent",
+    "trend_score": null
+  },
+  {
     "full_name": "streetwriters/notesnook",
     "url": "https://github.com/streetwriters/notesnook",
     "description": "A fully open source & end-to-end encrypted note taking alternative to Evernote.",
@@ -20144,7 +20257,7 @@
     "full_name": "browseros-ai/BrowserOS",
     "url": "https://github.com/browseros-ai/BrowserOS",
     "description": "🌐 The browser built for your agents!",
-    "stars": 14810,
+    "stars": 14817,
     "language": "Rust",
     "topics": [
       "agent",
@@ -20163,13 +20276,13 @@
       "ollama",
       "windows"
     ],
-    "updated_at": "2026-12-25T04:54:15Z",
+    "updated_at": "2026-12-26T07:12:04Z",
     "created_at": "2025-05-18T16:23:54Z",
-    "day_growth": 0,
-    "week_growth": 73,
-    "month_growth": 316,
+    "day_growth": 7,
+    "week_growth": 80,
+    "month_growth": 323,
     "category": "AI / 大模型",
-    "trend_score": 87.6
+    "trend_score": 94.61
   },
   {
     "full_name": "rommapp/romm",
@@ -20379,29 +20492,10 @@
     "trend_score": 344.53
   },
   {
-    "full_name": "libretro/RetroArch",
-    "url": "https://github.com/libretro/RetroArch",
-    "description": "Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3.",
-    "stars": 14591,
-    "language": "C",
-    "topics": [
-      "c",
-      "libretro",
-      "retroarch"
-    ],
-    "updated_at": "2026-11-12T08:19:04Z",
-    "created_at": "2010-05-27T14:47:40Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 0,
-    "category": "其他",
-    "trend_score": 14.5
-  },
-  {
     "full_name": "lsdefine/GenericAgent",
     "url": "https://github.com/lsdefine/GenericAgent",
     "description": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption",
-    "stars": 14590,
+    "stars": 14609,
     "language": "Python",
     "topics": [
       "ai-agent",
@@ -20420,13 +20514,32 @@
       "skill-tree",
       "task-automation"
     ],
-    "updated_at": "2026-12-21T07:14:32Z",
+    "updated_at": "2026-12-26T05:43:00Z",
     "created_at": "2026-01-16T15:45:24Z",
-    "day_growth": 0,
-    "week_growth": 5,
-    "month_growth": 154,
+    "day_growth": 19,
+    "week_growth": 24,
+    "month_growth": 173,
     "category": "AI Agent",
-    "trend_score": 19.49
+    "trend_score": 38.5
+  },
+  {
+    "full_name": "libretro/RetroArch",
+    "url": "https://github.com/libretro/RetroArch",
+    "description": "Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3.",
+    "stars": 14591,
+    "language": "C",
+    "topics": [
+      "c",
+      "libretro",
+      "retroarch"
+    ],
+    "updated_at": "2026-11-12T08:19:04Z",
+    "created_at": "2010-05-27T14:47:40Z",
+    "day_growth": 0,
+    "week_growth": 0,
+    "month_growth": 0,
+    "category": "其他",
+    "trend_score": 14.5
   },
   {
     "full_name": "semaphoreui/semaphore",
@@ -20481,6 +20594,35 @@
     "month_growth": 0,
     "category": "其他",
     "trend_score": 14.47
+  },
+  {
+    "full_name": "fastrepl/anarlog",
+    "url": "https://github.com/fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "stars": 14530,
+    "language": "Rust",
+    "topics": [
+      "ai-notetaker",
+      "byok",
+      "gpui",
+      "local-first",
+      "mcp",
+      "meeting-notes",
+      "notetaking",
+      "open-source",
+      "privacy",
+      "rust",
+      "sqlite",
+      "typescript",
+      "whisper"
+    ],
+    "updated_at": "2026-12-26T06:58:19Z",
+    "created_at": "2024-12-09T02:51:21Z",
+    "day_growth": 213,
+    "week_growth": 3848,
+    "month_growth": 4585,
+    "category": "AI Agent",
+    "trend_score": 3862.46
   },
   {
     "full_name": "rstacruz/cheatsheets",
@@ -20592,35 +20734,6 @@
     "month_growth": 362,
     "category": "其他",
     "trend_score": 14.37
-  },
-  {
-    "full_name": "fastrepl/anarlog",
-    "url": "https://github.com/fastrepl/anarlog",
-    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-    "stars": 14317,
-    "language": "Rust",
-    "topics": [
-      "ai-notetaker",
-      "byok",
-      "gpui",
-      "local-first",
-      "mcp",
-      "meeting-notes",
-      "notetaking",
-      "open-source",
-      "privacy",
-      "rust",
-      "sqlite",
-      "typescript",
-      "whisper"
-    ],
-    "updated_at": "2026-12-25T07:39:47Z",
-    "created_at": "2024-12-09T02:51:21Z",
-    "day_growth": 0,
-    "week_growth": 3635,
-    "month_growth": 4372,
-    "category": "AI Agent",
-    "trend_score": 3649.36
   },
   {
     "full_name": "deeplearning4j/deeplearning4j",
@@ -20948,7 +21061,7 @@
     "full_name": "TencentCloud/Octop",
     "url": "https://github.com/TencentCloud/Octop",
     "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
-    "stars": 13995,
+    "stars": 14033,
     "language": "Python",
     "topics": [
       "agent",
@@ -20964,13 +21077,49 @@
       "python",
       "self-hosted"
     ],
-    "updated_at": "2026-12-25T07:25:14Z",
+    "updated_at": "2026-12-26T07:00:36Z",
     "created_at": "2026-07-08T12:54:20Z",
-    "day_growth": 0,
-    "week_growth": 384,
-    "month_growth": 1478,
+    "day_growth": 38,
+    "week_growth": 422,
+    "month_growth": 1516,
     "category": "AI Agent",
-    "trend_score": 398.2
+    "trend_score": 436.22
+  },
+  {
+    "full_name": "JustArchiNET/ArchiSteamFarm",
+    "url": "https://github.com/JustArchiNET/ArchiSteamFarm",
+    "description": "C# application with primary purpose of farming Steam cards from multiple accounts simultaneously.",
+    "stars": 13957,
+    "language": "C#",
+    "topics": [
+      "archisteamfarm",
+      "automation",
+      "c-sharp",
+      "cli",
+      "cli-app",
+      "crowdin",
+      "csharp",
+      "dotnet",
+      "hacktoberfest",
+      "linux",
+      "steam",
+      "steam-account",
+      "steam-api",
+      "steam-cards",
+      "steam-client",
+      "steam-games",
+      "steam-network",
+      "steambot",
+      "steamkit2",
+      "valve"
+    ],
+    "updated_at": "2026-12-26T04:59:55Z",
+    "created_at": "2015-10-25T05:12:33Z",
+    "day_growth": 34,
+    "week_growth": 34,
+    "month_growth": 131,
+    "category": "开发工具",
+    "trend_score": 48.18
   },
   {
     "full_name": "mealie-recipes/mealie",
@@ -21019,42 +21168,6 @@
     "month_growth": null,
     "category": "其他",
     "trend_score": null
-  },
-  {
-    "full_name": "JustArchiNET/ArchiSteamFarm",
-    "url": "https://github.com/JustArchiNET/ArchiSteamFarm",
-    "description": "C# application with primary purpose of farming Steam cards from multiple accounts simultaneously.",
-    "stars": 13923,
-    "language": "C#",
-    "topics": [
-      "archisteamfarm",
-      "automation",
-      "c-sharp",
-      "cli",
-      "cli-app",
-      "crowdin",
-      "csharp",
-      "dotnet",
-      "hacktoberfest",
-      "linux",
-      "steam",
-      "steam-account",
-      "steam-api",
-      "steam-cards",
-      "steam-client",
-      "steam-games",
-      "steam-network",
-      "steambot",
-      "steamkit2",
-      "valve"
-    ],
-    "updated_at": "2026-12-19T05:58:45Z",
-    "created_at": "2015-10-25T05:12:33Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 97,
-    "category": "开发工具",
-    "trend_score": 14.16
   },
   {
     "full_name": "FreeRDP/FreeRDP",
@@ -21175,6 +21288,25 @@
     "month_growth": 0,
     "category": "Docker / 运维",
     "trend_score": 14.12
+  },
+  {
+    "full_name": "pdone/lx-music-source",
+    "url": "https://github.com/pdone/lx-music-source",
+    "description": "洛雪音乐源",
+    "stars": 13842,
+    "language": "JavaScript",
+    "topics": [
+      "lx-music",
+      "lx-music-desktop",
+      "lx-music-mobile"
+    ],
+    "updated_at": "2026-12-26T07:13:50Z",
+    "created_at": "2024-11-15T06:42:06Z",
+    "day_growth": null,
+    "week_growth": null,
+    "month_growth": null,
+    "category": "其他",
+    "trend_score": null
   },
   {
     "full_name": "Kotlin/kotlinx.coroutines",
@@ -21435,7 +21567,7 @@
     "full_name": "doocs/md",
     "url": "https://github.com/doocs/md",
     "description": "✍ WeChat Markdown Editor | 一款高度简洁的微信 Markdown 编辑器：支持 Markdown 语法、自定义主题样式、内容管理、多图床、AI 助手等特性",
-    "stars": 13669,
+    "stars": 13673,
     "language": "TypeScript",
     "topics": [
       "ai-bot",
@@ -21451,9 +21583,9 @@
       "wechat",
       "weixin"
     ],
-    "updated_at": "2026-12-25T06:14:29Z",
+    "updated_at": "2026-12-26T02:26:52Z",
     "created_at": "2019-11-01T09:14:36Z",
-    "day_growth": 0,
+    "day_growth": 4,
     "week_growth": null,
     "month_growth": null,
     "category": "AI / 大模型",
@@ -21532,7 +21664,7 @@
     "full_name": "ccfos/nightingale",
     "url": "https://github.com/ccfos/nightingale",
     "description": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.",
-    "stars": 13594,
+    "stars": 13610,
     "language": "Go",
     "topics": [
       "aiops",
@@ -21556,13 +21688,13 @@
       "tsdb",
       "victoriametrics"
     ],
-    "updated_at": "2026-12-21T05:42:56Z",
+    "updated_at": "2026-12-26T06:55:52Z",
     "created_at": "2020-03-03T17:08:26Z",
-    "day_growth": 0,
-    "week_growth": 66,
-    "month_growth": 73,
+    "day_growth": 16,
+    "week_growth": 82,
+    "month_growth": 89,
     "category": "NAS / 自托管",
-    "trend_score": 79.99
+    "trend_score": 96.0
   },
   {
     "full_name": "seerr-team/seerr",
@@ -22166,7 +22298,7 @@
     "full_name": "max-sixty/worktrunk",
     "url": "https://github.com/max-sixty/worktrunk",
     "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
-    "stars": 13140,
+    "stars": 13144,
     "language": "Rust",
     "topics": [
       "agents",
@@ -22176,13 +22308,13 @@
       "git",
       "worktrees"
     ],
-    "updated_at": "2026-12-26T00:05:01Z",
+    "updated_at": "2026-12-26T07:14:44Z",
     "created_at": "2025-10-17T22:13:14Z",
-    "day_growth": 8,
-    "week_growth": 177,
-    "month_growth": 437,
+    "day_growth": 12,
+    "week_growth": 181,
+    "month_growth": 441,
     "category": "AI Agent",
-    "trend_score": 190.76
+    "trend_score": 194.76
   },
   {
     "full_name": "codexu/note-gen",
@@ -22620,6 +22752,33 @@
     "day_growth": 0
   },
   {
+    "full_name": "LMCache/LMCache",
+    "url": "https://github.com/LMCache/LMCache",
+    "description": "LMCache: Supercharge Your LLM with the Fastest KV Cache Layer",
+    "stars": 12701,
+    "language": "Python",
+    "topics": [
+      "amd",
+      "cuda",
+      "fast",
+      "inference",
+      "intel",
+      "kv-cache",
+      "llm",
+      "pytorch",
+      "rocm",
+      "speed",
+      "vllm"
+    ],
+    "updated_at": "2026-12-26T06:24:53Z",
+    "created_at": "2024-05-28T21:06:04Z",
+    "day_growth": 104,
+    "week_growth": 104,
+    "month_growth": 219,
+    "category": "AI / 大模型",
+    "trend_score": 117.52
+  },
+  {
     "full_name": "MemTensor/MemOS",
     "url": "https://github.com/MemTensor/MemOS",
     "description": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.",
@@ -22758,7 +22917,7 @@
     "full_name": "elie222/rakazo",
     "url": "https://github.com/elie222/rakazo",
     "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
-    "stars": 12611,
+    "stars": 12619,
     "language": "TypeScript",
     "topics": [
       "ai-agents",
@@ -22782,40 +22941,13 @@
       "self-hosted",
       "typescript"
     ],
-    "updated_at": "2026-12-25T23:09:21Z",
+    "updated_at": "2026-12-26T06:55:16Z",
     "created_at": "2026-08-13T06:28:56Z",
-    "day_growth": 33,
-    "week_growth": 504,
-    "month_growth": 2789,
+    "day_growth": 41,
+    "week_growth": 512,
+    "month_growth": 2797,
     "category": "AI / 大模型",
-    "trend_score": 517.48
-  },
-  {
-    "full_name": "LMCache/LMCache",
-    "url": "https://github.com/LMCache/LMCache",
-    "description": "LMCache: Supercharge Your LLM with the Fastest KV Cache Layer",
-    "stars": 12597,
-    "language": "Python",
-    "topics": [
-      "amd",
-      "cuda",
-      "fast",
-      "inference",
-      "intel",
-      "kv-cache",
-      "llm",
-      "pytorch",
-      "rocm",
-      "speed",
-      "vllm"
-    ],
-    "updated_at": "2026-12-08T11:37:59Z",
-    "created_at": "2024-05-28T21:06:04Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 115,
-    "category": "AI / 大模型",
-    "trend_score": 13.47
+    "trend_score": 525.48
   },
   {
     "full_name": "open-policy-agent/opa",
@@ -22865,7 +22997,7 @@
     "full_name": "kornia/kornia",
     "url": "https://github.com/kornia/kornia",
     "description": "🐍 Geometric Computer Vision Library for Spatial AI",
-    "stars": 12574,
+    "stars": 12575,
     "language": "Python",
     "topics": [
       "artificial-intelligence",
@@ -22880,13 +23012,13 @@
       "robotics",
       "spatial-ai"
     ],
-    "updated_at": "2026-12-25T08:46:32Z",
+    "updated_at": "2026-12-26T03:46:49Z",
     "created_at": "2018-08-22T10:31:37Z",
-    "day_growth": 3,
-    "week_growth": 12,
-    "month_growth": 163,
+    "day_growth": 4,
+    "week_growth": 13,
+    "month_growth": 164,
     "category": "AI / 大模型",
-    "trend_score": 25.46
+    "trend_score": 26.46
   },
   {
     "full_name": "255kb/stack-on-a-budget",
@@ -23109,6 +23241,28 @@
     "month_growth": 0,
     "category": "其他",
     "trend_score": 13.29
+  },
+  {
+    "full_name": "anomalyco/blood",
+    "url": "https://github.com/anomalyco/blood",
+    "description": "A stupidly fast language for building anything.",
+    "stars": 12211,
+    "language": "C",
+    "topics": [
+      "blood",
+      "cli",
+      "compiler",
+      "programming-language",
+      "refinement-types",
+      "systems-programming"
+    ],
+    "updated_at": "2026-12-26T07:15:40Z",
+    "created_at": "2026-12-12T01:26:58Z",
+    "day_growth": 2046,
+    "week_growth": null,
+    "month_growth": null,
+    "category": "开发工具",
+    "trend_score": null
   },
   {
     "full_name": "getagentseal/codeburn",
@@ -24030,6 +24184,45 @@
     "trend_score": 1055.01
   },
   {
+    "full_name": "jonathanmuller/NoModem",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "stars": 11744,
+    "language": "C",
+    "topics": [],
+    "updated_at": "2026-12-26T07:12:08Z",
+    "created_at": "2026-12-17T08:51:46Z",
+    "day_growth": 323,
+    "week_growth": null,
+    "month_growth": null,
+    "category": "其他",
+    "trend_score": null
+  },
+  {
+    "full_name": "mui/base-ui",
+    "url": "https://github.com/mui/base-ui",
+    "description": "Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI.",
+    "stars": 11743,
+    "language": "TypeScript",
+    "topics": [
+      "accessibility",
+      "base-ui",
+      "components",
+      "design-system",
+      "react",
+      "react-components",
+      "ui",
+      "wai-aria"
+    ],
+    "updated_at": "2026-12-26T07:14:30Z",
+    "created_at": "2024-02-23T13:23:54Z",
+    "day_growth": 492,
+    "week_growth": 492,
+    "month_growth": 492,
+    "category": "其他",
+    "trend_score": 505.0
+  },
+  {
     "full_name": "miqdadbadjuber/anti-slop",
     "url": "https://github.com/miqdadbadjuber/anti-slop",
     "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
@@ -24053,21 +24246,6 @@
     "week_growth": null,
     "month_growth": null,
     "category": "AI Agent",
-    "trend_score": null
-  },
-  {
-    "full_name": "jonathanmuller/NoModem",
-    "url": "https://github.com/jonathanmuller/NoModem",
-    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-    "stars": 11679,
-    "language": "C",
-    "topics": [],
-    "updated_at": "2026-12-26T00:21:25Z",
-    "created_at": "2026-12-17T08:51:46Z",
-    "day_growth": 258,
-    "week_growth": null,
-    "month_growth": null,
-    "category": "其他",
     "trend_score": null
   },
   {
@@ -24101,28 +24279,6 @@
     "month_growth": 0,
     "category": "NAS / 自托管",
     "trend_score": 12.96
-  },
-  {
-    "full_name": "anomalyco/blood",
-    "url": "https://github.com/anomalyco/blood",
-    "description": "A stupidly fast language for building anything.",
-    "stars": 11648,
-    "language": "C",
-    "topics": [
-      "blood",
-      "cli",
-      "compiler",
-      "programming-language",
-      "refinement-types",
-      "systems-programming"
-    ],
-    "updated_at": "2026-12-26T00:23:38Z",
-    "created_at": "2026-12-12T01:26:58Z",
-    "day_growth": 1483,
-    "week_growth": null,
-    "month_growth": null,
-    "category": "开发工具",
-    "trend_score": null
   },
   {
     "full_name": "blacklanternsecurity/bbot",
@@ -24199,7 +24355,7 @@
     "full_name": "makecindy/cindy",
     "url": "https://github.com/makecindy/cindy",
     "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
-    "stars": 11572,
+    "stars": 11586,
     "language": "TypeScript",
     "topics": [
       "agent",
@@ -24216,13 +24372,13 @@
       "typescript",
       "windows"
     ],
-    "updated_at": "2026-12-25T23:02:18Z",
+    "updated_at": "2026-12-26T07:00:45Z",
     "created_at": "2026-07-22T17:49:34Z",
-    "day_growth": 32,
-    "week_growth": 253,
-    "month_growth": 901,
+    "day_growth": 46,
+    "week_growth": 267,
+    "month_growth": 915,
     "category": "AI / 大模型",
-    "trend_score": 265.91
+    "trend_score": 279.92
   },
   {
     "full_name": "h2o/h2o",
@@ -24572,6 +24728,33 @@
     "day_growth": 0
   },
   {
+    "full_name": "superdesigndev/treg",
+    "url": "https://github.com/superdesigndev/treg",
+    "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
+    "stars": 11297,
+    "language": "Python",
+    "topics": [
+      "agents",
+      "api-keys",
+      "cli",
+      "credentials",
+      "developer-tools",
+      "dsh-plugin",
+      "mcp",
+      "proxy",
+      "python",
+      "registry",
+      "secrets"
+    ],
+    "updated_at": "2026-12-26T06:52:15Z",
+    "created_at": "2026-07-15T13:38:07Z",
+    "day_growth": 48,
+    "week_growth": 211,
+    "month_growth": 2040,
+    "category": "AI Agent",
+    "trend_score": 223.75
+  },
+  {
     "full_name": "alibaba/spring-ai-alibaba",
     "url": "https://github.com/alibaba/spring-ai-alibaba",
     "description": "Agentic AI Framework for Java Developers",
@@ -24651,57 +24834,6 @@
     "month_growth": 760,
     "category": "NAS / 自托管",
     "trend_score": 173.74
-  },
-  {
-    "full_name": "mui/base-ui",
-    "url": "https://github.com/mui/base-ui",
-    "description": "Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI.",
-    "stars": 11251,
-    "language": "TypeScript",
-    "topics": [
-      "accessibility",
-      "base-ui",
-      "components",
-      "design-system",
-      "react",
-      "react-components",
-      "ui",
-      "wai-aria"
-    ],
-    "updated_at": "2026-10-28T06:51:26Z",
-    "created_at": "2024-02-23T13:23:54Z",
-    "week_growth": 0,
-    "month_growth": 0,
-    "category": "其他",
-    "trend_score": 12.73,
-    "day_growth": 0
-  },
-  {
-    "full_name": "superdesigndev/treg",
-    "url": "https://github.com/superdesigndev/treg",
-    "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
-    "stars": 11249,
-    "language": "Python",
-    "topics": [
-      "agents",
-      "api-keys",
-      "cli",
-      "credentials",
-      "developer-tools",
-      "dsh-plugin",
-      "mcp",
-      "proxy",
-      "python",
-      "registry",
-      "secrets"
-    ],
-    "updated_at": "2026-12-23T05:11:53Z",
-    "created_at": "2026-07-15T13:38:07Z",
-    "day_growth": 0,
-    "week_growth": 163,
-    "month_growth": 1992,
-    "category": "AI Agent",
-    "trend_score": 175.73
   },
   {
     "full_name": "modelcontextprotocol/inspector",
@@ -25213,7 +25345,7 @@
     "full_name": "WasmEdge/WasmEdge",
     "url": "https://github.com/WasmEdge/WasmEdge",
     "description": "WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime for cloud native, edge, and decentralized applications. It powers serverless apps, embedded functions, microservices, smart contracts, and IoT devices.",
-    "stars": 10897,
+    "stars": 10898,
     "language": "C++",
     "topics": [
       "artificial-intelligence",
@@ -25232,13 +25364,13 @@
       "wasm",
       "webassembly"
     ],
-    "updated_at": "2026-12-25T09:51:18Z",
+    "updated_at": "2026-12-26T06:35:19Z",
     "created_at": "2019-11-29T19:00:17Z",
-    "day_growth": 1,
-    "week_growth": 7,
-    "month_growth": 26,
+    "day_growth": 2,
+    "week_growth": 8,
+    "month_growth": 27,
     "category": "AI / 大模型",
-    "trend_score": 19.53
+    "trend_score": 20.53
   },
   {
     "full_name": "TykTechnologies/tyk",
@@ -26022,6 +26154,30 @@
     "trend_score": 12.26
   },
   {
+    "full_name": "nvdriver/nvdriver",
+    "url": "https://github.com/nvdriver/nvdriver",
+    "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+    "stars": 10415,
+    "language": "Rust",
+    "topics": [
+      "cuda",
+      "drm",
+      "gpu-driver",
+      "linux-kernel",
+      "nvidia",
+      "open-source-driver",
+      "rust",
+      "vulkan"
+    ],
+    "updated_at": "2026-12-26T07:05:14Z",
+    "created_at": "2026-11-27T20:42:34Z",
+    "day_growth": 107,
+    "week_growth": 922,
+    "month_growth": null,
+    "category": "其他",
+    "trend_score": 934.25
+  },
+  {
     "full_name": "anbeime/skill",
     "url": "https://github.com/anbeime/skill",
     "description": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.",
@@ -26069,6 +26225,42 @@
     "trend_score": 12.24
   },
   {
+    "full_name": "PurpleDoubleD/locally-uncensored",
+    "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "stars": 10410,
+    "language": "TypeScript",
+    "topics": [
+      "agent",
+      "ai-chat",
+      "ai-studio",
+      "all-in-one",
+      "coding-agent",
+      "desktop-app",
+      "flux",
+      "image-generation",
+      "linux",
+      "llm",
+      "local-ai",
+      "local-llm",
+      "open-source",
+      "privacy",
+      "self-hosted",
+      "stable-diffusion",
+      "uncensored",
+      "uncensored-ai",
+      "video-generation",
+      "windows"
+    ],
+    "updated_at": "2026-12-26T06:45:23Z",
+    "created_at": "2026-03-24T21:52:47Z",
+    "day_growth": 340,
+    "week_growth": 1465,
+    "month_growth": null,
+    "category": "AI / 大模型",
+    "trend_score": 1477.24
+  },
+  {
     "full_name": "alvinunreal/oh-my-opencode-slim",
     "url": "https://github.com/alvinunreal/oh-my-opencode-slim",
     "description": "Lean, fine tuned Opencode multi agent suite · Mix any models · Auto delegate tasks",
@@ -26113,30 +26305,6 @@
     "day_growth": 0
   },
   {
-    "full_name": "nvdriver/nvdriver",
-    "url": "https://github.com/nvdriver/nvdriver",
-    "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
-    "stars": 10391,
-    "language": "Rust",
-    "topics": [
-      "cuda",
-      "drm",
-      "gpu-driver",
-      "linux-kernel",
-      "nvidia",
-      "open-source-driver",
-      "rust",
-      "vulkan"
-    ],
-    "updated_at": "2026-12-25T23:48:35Z",
-    "created_at": "2026-11-27T20:42:34Z",
-    "day_growth": 83,
-    "week_growth": 898,
-    "month_growth": null,
-    "category": "其他",
-    "trend_score": 910.23
-  },
-  {
     "full_name": "velero-io/velero",
     "url": "https://github.com/velero-io/velero",
     "description": "Backup and migrate Kubernetes applications and their persistent volumes",
@@ -26176,6 +26344,42 @@
     "month_growth": 183,
     "category": "其他",
     "trend_score": 12.22
+  },
+  {
+    "full_name": "RunanywhereAI/runanywhere-sdks",
+    "url": "https://github.com/RunanywhereAI/runanywhere-sdks",
+    "description": "Production ready toolkit to run AI locally",
+    "stars": 10360,
+    "language": "C++",
+    "topics": [
+      "android",
+      "apple-intelligence",
+      "cpp",
+      "diffusion-models",
+      "edge",
+      "flutter",
+      "inference",
+      "ios",
+      "kotlin",
+      "llamacpp",
+      "llm",
+      "multimodal",
+      "ollama",
+      "on-device-ai",
+      "react-native",
+      "swift",
+      "vlm",
+      "voice-ai",
+      "web",
+      "websdk"
+    ],
+    "updated_at": "2026-12-26T02:51:50Z",
+    "created_at": "2025-07-22T01:23:34Z",
+    "day_growth": 25,
+    "week_growth": 25,
+    "month_growth": 25,
+    "category": "AI / 大模型",
+    "trend_score": 37.21
   },
   {
     "full_name": "evolution-foundation/evolution-api",
@@ -26236,42 +26440,6 @@
     ],
     "updated_at": "2026-11-09T07:56:07Z",
     "created_at": "2019-09-17T17:48:25Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 0,
-    "category": "AI / 大模型",
-    "trend_score": 12.2
-  },
-  {
-    "full_name": "RunanywhereAI/runanywhere-sdks",
-    "url": "https://github.com/RunanywhereAI/runanywhere-sdks",
-    "description": "Production ready toolkit to run AI locally",
-    "stars": 10335,
-    "language": "C++",
-    "topics": [
-      "android",
-      "apple-intelligence",
-      "cpp",
-      "diffusion-models",
-      "edge",
-      "flutter",
-      "inference",
-      "ios",
-      "kotlin",
-      "llamacpp",
-      "llm",
-      "multimodal",
-      "ollama",
-      "on-device-ai",
-      "react-native",
-      "swift",
-      "vlm",
-      "voice-ai",
-      "web",
-      "websdk"
-    ],
-    "updated_at": "2026-11-03T07:32:12Z",
-    "created_at": "2025-07-22T01:23:34Z",
     "day_growth": 0,
     "week_growth": 0,
     "month_growth": 0,
@@ -26520,6 +26688,33 @@
     "trend_score": 12.11
   },
   {
+    "full_name": "usekaneo/kaneo",
+    "url": "https://github.com/usekaneo/kaneo",
+    "description": "⚡ Project management that doesn't become the project. Boards, Gantt charts, and GitHub integration. Self-host it or use Kaneo Cloud.",
+    "stars": 10184,
+    "language": "TypeScript",
+    "topics": [
+      "hono",
+      "issue-management",
+      "issue-tracker",
+      "jira-alternative",
+      "kanban",
+      "linear-alternative",
+      "mcp",
+      "project-management",
+      "react",
+      "self-hosted",
+      "typescript"
+    ],
+    "updated_at": "2026-12-26T07:15:54Z",
+    "created_at": "2024-12-31T08:25:09Z",
+    "day_growth": 610,
+    "week_growth": 610,
+    "month_growth": 610,
+    "category": "AI Agent",
+    "trend_score": 622.11
+  },
+  {
     "full_name": "XiaoYouChR/Ghost-Downloader-3",
     "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
     "description": "The only downloader you need. 下载器的集大成者。",
@@ -26612,6 +26807,28 @@
     "trend_score": 12.06
   },
   {
+    "full_name": "jesdga95/basalt",
+    "url": "https://github.com/jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "stars": 10078,
+    "language": "C++",
+    "topics": [
+      "blackwell",
+      "cuda",
+      "llm-inference",
+      "local-llm",
+      "moe",
+      "nvidia"
+    ],
+    "updated_at": "2026-12-26T07:12:41Z",
+    "created_at": "2026-10-06T22:17:02Z",
+    "day_growth": null,
+    "week_growth": null,
+    "month_growth": null,
+    "category": "其他",
+    "trend_score": null
+  },
+  {
     "full_name": "wealthfolio/wealthfolio",
     "url": "https://github.com/wealthfolio/wealthfolio",
     "description": "A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.",
@@ -26657,42 +26874,6 @@
     "month_growth": 337,
     "category": "Docker / 运维",
     "trend_score": 12.04
-  },
-  {
-    "full_name": "PurpleDoubleD/locally-uncensored",
-    "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-    "stars": 10070,
-    "language": "TypeScript",
-    "topics": [
-      "agent",
-      "ai-chat",
-      "ai-studio",
-      "all-in-one",
-      "coding-agent",
-      "desktop-app",
-      "flux",
-      "image-generation",
-      "linux",
-      "llm",
-      "local-ai",
-      "local-llm",
-      "open-source",
-      "privacy",
-      "self-hosted",
-      "stable-diffusion",
-      "uncensored",
-      "uncensored-ai",
-      "video-generation",
-      "windows"
-    ],
-    "updated_at": "2026-12-22T07:32:39Z",
-    "created_at": "2026-03-24T21:52:47Z",
-    "day_growth": 0,
-    "week_growth": 1125,
-    "month_growth": null,
-    "category": "AI / 大模型",
-    "trend_score": 1137.04
   },
   {
     "full_name": "Fei-Craft/DS-Bot",
@@ -26809,7 +26990,7 @@
     "full_name": "getopenscreen/openscreen",
     "url": "https://github.com/getopenscreen/openscreen",
     "description": "Record your screen, ship a demo. Free and open-source, GPU-accelerated, no watermarks, no subscriptions. Windows, macOS, Linux. Actively maintained.",
-    "stars": 10002,
+    "stars": 10011,
     "language": "TypeScript",
     "topics": [
       "cross-platform",
@@ -26831,13 +27012,13 @@
       "wgpu",
       "whisper"
     ],
-    "updated_at": "2026-12-26T00:13:09Z",
+    "updated_at": "2026-12-26T07:15:14Z",
     "created_at": "2026-03-14T10:16:22Z",
-    "day_growth": 362,
-    "week_growth": 362,
-    "month_growth": 1880,
+    "day_growth": 371,
+    "week_growth": 371,
+    "month_growth": 1889,
     "category": "其他",
-    "trend_score": 374.0
+    "trend_score": 383.01
   },
   {
     "full_name": "hyperdxio/hyperdx",
@@ -27405,6 +27586,31 @@
     "trend_score": 31.85
   },
   {
+    "full_name": "ccch1mneyyy/dsh-TUI",
+    "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+    "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+    "stars": 9743,
+    "language": "TypeScript",
+    "topics": [
+      "claude-code",
+      "coding-agent",
+      "deepseek",
+      "deepseek-harness",
+      "dsh-plugin",
+      "ink",
+      "react",
+      "terminal",
+      "tui"
+    ],
+    "updated_at": "2026-12-26T06:58:54Z",
+    "created_at": "2026-08-13T12:49:31Z",
+    "day_growth": 1289,
+    "week_growth": 1289,
+    "month_growth": 3081,
+    "category": "其他",
+    "trend_score": 1300.84
+  },
+  {
     "full_name": "apify/crawlee-python",
     "url": "https://github.com/apify/crawlee-python",
     "description": "Crawlee—A web scraping and browser automation library for Python to build reliable crawlers. Extract structured data with LLMs via Pydantic AI, or control the browser in natural language with Stagehand. Works with BeautifulSoup, Parsel, Playwright, and raw HTTP. Download HTML, PDF, images, and other files. Proxy rotation included.",
@@ -27611,6 +27817,42 @@
     "trend_score": 11.77
   },
   {
+    "full_name": "beenuar/AiSOC",
+    "url": "https://github.com/beenuar/AiSOC",
+    "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
+    "stars": 9606,
+    "language": "Python",
+    "topics": [
+      "agentic-ai",
+      "ai-security",
+      "alert-triage",
+      "blue-team",
+      "cybersecurity",
+      "detection-engineering",
+      "incident-response",
+      "langgraph",
+      "llm-agents",
+      "mcp",
+      "mitre-attack",
+      "model-context-protocol",
+      "purple-team",
+      "security-operations",
+      "self-hosted",
+      "siem",
+      "soar",
+      "soc",
+      "threat-detection",
+      "threat-intelligence"
+    ],
+    "updated_at": "2026-12-26T07:09:06Z",
+    "created_at": "2026-05-02T03:30:19Z",
+    "day_growth": 62,
+    "week_growth": 514,
+    "month_growth": 1643,
+    "category": "AI Agent",
+    "trend_score": 525.76
+  },
+  {
     "full_name": "LibreHardwareMonitor/LibreHardwareMonitor",
     "url": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
     "description": "Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load and clock speeds of your computer.",
@@ -27664,33 +27906,6 @@
     "month_growth": null,
     "category": "自动化 / 效率",
     "trend_score": 11.75
-  },
-  {
-    "full_name": "usekaneo/kaneo",
-    "url": "https://github.com/usekaneo/kaneo",
-    "description": "🎯 All you need. Nothing you don't. Open source project management that works for you, not against you.",
-    "stars": 9574,
-    "language": "TypeScript",
-    "topics": [
-      "hono",
-      "issue-management",
-      "issue-tracker",
-      "jira-alternative",
-      "kanban",
-      "linear-alternative",
-      "mcp",
-      "project-management",
-      "react",
-      "self-hosted",
-      "typescript"
-    ],
-    "updated_at": "2026-10-24T05:06:08Z",
-    "created_at": "2024-12-31T08:25:09Z",
-    "week_growth": 0,
-    "month_growth": 0,
-    "category": "AI Agent",
-    "trend_score": 11.74,
-    "day_growth": 0
   },
   {
     "full_name": "flannel-io/flannel",
@@ -27787,7 +28002,7 @@
     "full_name": "0xPlaygrounds/rig",
     "url": "https://github.com/0xPlaygrounds/rig",
     "description": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
-    "stars": 9549,
+    "stars": 9553,
     "language": "Rust",
     "topics": [
       "agent",
@@ -27801,13 +28016,13 @@
       "rust",
       "scalable-ai"
     ],
-    "updated_at": "2026-12-25T22:31:16Z",
+    "updated_at": "2026-12-26T06:50:25Z",
     "created_at": "2024-06-05T13:42:28Z",
-    "day_growth": 8,
-    "week_growth": 60,
-    "month_growth": 277,
+    "day_growth": 12,
+    "week_growth": 64,
+    "month_growth": 281,
     "category": "AI / 大模型",
-    "trend_score": 71.73
+    "trend_score": 75.73
   },
   {
     "full_name": "alesha-pro/llm.asm",
@@ -27838,42 +28053,6 @@
     "month_growth": null,
     "category": "AI / 大模型",
     "trend_score": 628.73
-  },
-  {
-    "full_name": "beenuar/AiSOC",
-    "url": "https://github.com/beenuar/AiSOC",
-    "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
-    "stars": 9544,
-    "language": "Python",
-    "topics": [
-      "agentic-ai",
-      "ai-security",
-      "alert-triage",
-      "blue-team",
-      "cybersecurity",
-      "detection-engineering",
-      "incident-response",
-      "langgraph",
-      "llm-agents",
-      "mcp",
-      "mitre-attack",
-      "model-context-protocol",
-      "purple-team",
-      "security-operations",
-      "self-hosted",
-      "siem",
-      "soar",
-      "soc",
-      "threat-detection",
-      "threat-intelligence"
-    ],
-    "updated_at": "2026-12-25T07:26:38Z",
-    "created_at": "2026-05-02T03:30:19Z",
-    "day_growth": 0,
-    "week_growth": 452,
-    "month_growth": 1581,
-    "category": "AI Agent",
-    "trend_score": 463.72
   },
   {
     "full_name": "certimate-go/certimate",
@@ -28088,6 +28267,65 @@
     "day_growth": 0
   },
   {
+    "full_name": "yzhao062/anomaly-detection-resources",
+    "url": "https://github.com/yzhao062/anomaly-detection-resources",
+    "description": "Anomaly detection related books, papers, videos, and toolboxes. Last update late 2025 for LLM and VLM works!",
+    "stars": 9475,
+    "language": "Python",
+    "topics": [
+      "anomaly-detection",
+      "awesome",
+      "awesome-list",
+      "data-mining",
+      "fraud",
+      "fraud-detection",
+      "graph-neural-networks",
+      "large-language-models",
+      "llm",
+      "machine-learning",
+      "outlier",
+      "outlier-detection",
+      "outlier-ensembles",
+      "time-series-analysis",
+      "unsupervised-learning",
+      "vlm",
+      "vlms"
+    ],
+    "updated_at": "2026-12-25T04:27:18Z",
+    "created_at": "2018-05-16T20:02:54Z",
+    "day_growth": null,
+    "week_growth": null,
+    "month_growth": null,
+    "category": "AI / 大模型",
+    "trend_score": null
+  },
+  {
+    "full_name": "HKUDS/Game-Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "stars": 9474,
+    "language": "JavaScript",
+    "topics": [
+      "agentic-ai",
+      "ai-agents",
+      "browser-games",
+      "edtech",
+      "game-based-learning",
+      "game-development",
+      "game-generation",
+      "llm",
+      "reinforcement-learning",
+      "rl-environment"
+    ],
+    "updated_at": "2026-12-26T07:09:40Z",
+    "created_at": "2026-12-06T05:12:35Z",
+    "day_growth": 139,
+    "week_growth": 1057,
+    "month_growth": null,
+    "category": "AI / 大模型",
+    "trend_score": 1068.68
+  },
+  {
     "full_name": "microsoft/TokenEconomizer",
     "url": "https://github.com/microsoft/TokenEconomizer",
     "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
@@ -28245,32 +28483,6 @@
     "trend_score": 11.66
   },
   {
-    "full_name": "HKUDS/Game-Anything",
-    "url": "https://github.com/HKUDS/Game-Anything",
-    "description": "Game-Anything: Play Games. Learn Anything",
-    "stars": 9429,
-    "language": "JavaScript",
-    "topics": [
-      "agentic-ai",
-      "ai-agents",
-      "browser-games",
-      "edtech",
-      "game-based-learning",
-      "game-development",
-      "game-generation",
-      "llm",
-      "reinforcement-learning",
-      "rl-environment"
-    ],
-    "updated_at": "2026-12-26T00:20:34Z",
-    "created_at": "2026-12-06T05:12:35Z",
-    "day_growth": 94,
-    "week_growth": 1012,
-    "month_growth": null,
-    "category": "AI / 大模型",
-    "trend_score": 1023.65
-  },
-  {
     "full_name": "freebsd/freebsd-src",
     "url": "https://github.com/freebsd/freebsd-src",
     "description": "The FreeBSD src tree publish-only repository. Experimenting with 'simple' pull requests....",
@@ -28284,6 +28496,42 @@
     "month_growth": 0,
     "category": "其他",
     "trend_score": 11.65
+  },
+  {
+    "full_name": "lollipopkit/ServerBox",
+    "url": "https://github.com/lollipopkit/ServerBox",
+    "description": "💚 ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
+    "stars": 9416,
+    "language": "Dart",
+    "topics": [
+      "ai-agents",
+      "android",
+      "docker",
+      "flutter",
+      "homelab",
+      "ios",
+      "linux",
+      "macos",
+      "mosh",
+      "podman",
+      "proxmox",
+      "rust",
+      "self-hosted",
+      "server",
+      "server-monitoring",
+      "sftp",
+      "ssh",
+      "ssh-client",
+      "vps",
+      "windows"
+    ],
+    "updated_at": "2026-12-26T05:57:25Z",
+    "created_at": "2021-09-13T06:23:19Z",
+    "day_growth": 19,
+    "week_growth": 200,
+    "month_growth": null,
+    "category": "AI Agent",
+    "trend_score": 211.64
   },
   {
     "full_name": "teslamate-org/teslamate",
@@ -28371,42 +28619,6 @@
     "month_growth": 185,
     "category": "Docker / 运维",
     "trend_score": 80.63
-  },
-  {
-    "full_name": "lollipopkit/ServerBox",
-    "url": "https://github.com/lollipopkit/ServerBox",
-    "description": "💚 ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
-    "stars": 9397,
-    "language": "Dart",
-    "topics": [
-      "ai-agents",
-      "android",
-      "docker",
-      "flutter",
-      "homelab",
-      "ios",
-      "linux",
-      "macos",
-      "mosh",
-      "podman",
-      "proxmox",
-      "rust",
-      "self-hosted",
-      "server",
-      "server-monitoring",
-      "sftp",
-      "ssh",
-      "ssh-client",
-      "vps",
-      "windows"
-    ],
-    "updated_at": "2026-12-25T06:36:10Z",
-    "created_at": "2021-09-13T06:23:19Z",
-    "day_growth": 0,
-    "week_growth": 181,
-    "month_growth": null,
-    "category": "AI Agent",
-    "trend_score": 192.63
   },
   {
     "full_name": "AAswordman/Operit",
@@ -29951,6 +30163,35 @@
     "trend_score": 11.23
   },
   {
+    "full_name": "51bodila/all-uncensored-ai",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "stars": 8720,
+    "language": "Python",
+    "topics": [
+      "abliterated",
+      "cli",
+      "gguf",
+      "llm",
+      "local-ai",
+      "local-llm",
+      "offline-ai",
+      "ollama",
+      "privacy",
+      "python",
+      "self-hosted",
+      "uncensored",
+      "uncensored-ai"
+    ],
+    "updated_at": "2026-12-26T07:15:41Z",
+    "created_at": "2026-12-10T16:25:28Z",
+    "day_growth": 101,
+    "week_growth": 728,
+    "month_growth": null,
+    "category": "AI / 大模型",
+    "trend_score": 739.21
+  },
+  {
     "full_name": "rddmwmddr/android-ad-cleaner",
     "url": "https://github.com/rddmwmddr/android-ad-cleaner",
     "description": "关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。",
@@ -30110,35 +30351,6 @@
     "month_growth": 382,
     "category": "AI Agent",
     "trend_score": 127.18
-  },
-  {
-    "full_name": "51bodila/all-uncensored-ai",
-    "url": "https://github.com/51bodila/all-uncensored-ai",
-    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "stars": 8681,
-    "language": "Python",
-    "topics": [
-      "abliterated",
-      "cli",
-      "gguf",
-      "llm",
-      "local-ai",
-      "local-llm",
-      "offline-ai",
-      "ollama",
-      "privacy",
-      "python",
-      "self-hosted",
-      "uncensored",
-      "uncensored-ai"
-    ],
-    "updated_at": "2026-12-26T00:21:00Z",
-    "created_at": "2026-12-10T16:25:28Z",
-    "day_growth": 62,
-    "week_growth": 689,
-    "month_growth": null,
-    "category": "AI / 大模型",
-    "trend_score": 700.18
   },
   {
     "full_name": "growthbook/growthbook",
@@ -30338,6 +30550,42 @@
     "trend_score": 11.13
   },
   {
+    "full_name": "saadkamal/opensky",
+    "url": "https://github.com/saadkamal/opensky",
+    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "stars": 8602,
+    "language": "JavaScript",
+    "topics": [
+      "ai-agent",
+      "chatgpt",
+      "codex",
+      "computer-use",
+      "desktop-agent",
+      "desktop-automation",
+      "electron",
+      "gemini-live",
+      "hyprland",
+      "linux",
+      "macos",
+      "ollama",
+      "omarchy",
+      "openai-skydive",
+      "openrouter",
+      "skydive",
+      "skydive-alternative",
+      "voice-assistant",
+      "voice-control",
+      "windows"
+    ],
+    "updated_at": "2026-12-26T07:14:19Z",
+    "created_at": "2026-12-14T22:23:08Z",
+    "day_growth": 342,
+    "week_growth": null,
+    "month_growth": null,
+    "category": "AI Agent",
+    "trend_score": null
+  },
+  {
     "full_name": "nodejs/docker-node",
     "url": "https://github.com/nodejs/docker-node",
     "description": "Official Docker Images for Node.js :whale: :turtle: :rocket: ",
@@ -30489,6 +30737,21 @@
     "day_growth": 0
   },
   {
+    "full_name": "mxhm11cr/WSM",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+    "stars": 8550,
+    "language": "C++",
+    "topics": [],
+    "updated_at": "2026-12-26T07:01:00Z",
+    "created_at": "2026-12-02T08:36:55Z",
+    "day_growth": 76,
+    "week_growth": 640,
+    "month_growth": null,
+    "category": "其他",
+    "trend_score": 651.1
+  },
+  {
     "full_name": "litestar-org/litestar",
     "url": "https://github.com/litestar-org/litestar",
     "description": "Light, flexible and extensible ASGI framework | Built to scale",
@@ -30520,21 +30783,6 @@
     "trend_score": 11.09
   },
   {
-    "full_name": "mxhm11cr/WSM",
-    "url": "https://github.com/mxhm11cr/WSM",
-    "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
-    "stars": 8530,
-    "language": "C++",
-    "topics": [],
-    "updated_at": "2026-12-26T00:02:01Z",
-    "created_at": "2026-12-02T08:36:55Z",
-    "day_growth": 56,
-    "week_growth": 620,
-    "month_growth": null,
-    "category": "其他",
-    "trend_score": 631.08
-  },
-  {
     "full_name": "zed-industries/gpui",
     "url": "https://github.com/zed-industries/gpui",
     "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
@@ -30559,42 +30807,6 @@
     "month_growth": null,
     "category": "其他",
     "trend_score": 1172.08
-  },
-  {
-    "full_name": "saadkamal/opensky",
-    "url": "https://github.com/saadkamal/opensky",
-    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-    "stars": 8511,
-    "language": "JavaScript",
-    "topics": [
-      "ai-agent",
-      "chatgpt",
-      "codex",
-      "computer-use",
-      "desktop-agent",
-      "desktop-automation",
-      "electron",
-      "gemini-live",
-      "hyprland",
-      "linux",
-      "macos",
-      "ollama",
-      "omarchy",
-      "openai-skydive",
-      "openrouter",
-      "skydive",
-      "skydive-alternative",
-      "voice-assistant",
-      "voice-control",
-      "windows"
-    ],
-    "updated_at": "2026-12-26T00:22:35Z",
-    "created_at": "2026-12-14T22:23:08Z",
-    "day_growth": 251,
-    "week_growth": null,
-    "month_growth": null,
-    "category": "AI Agent",
-    "trend_score": null
   },
   {
     "full_name": "qualcomm/GenieX",
@@ -30715,29 +30927,27 @@
     "trend_score": null
   },
   {
-    "full_name": "ccch1mneyyy/dsh-TUI",
-    "url": "https://github.com/ccch1mneyyy/dsh-TUI",
-    "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-    "stars": 8454,
-    "language": "TypeScript",
+    "full_name": "woodpecker-ci/woodpecker",
+    "url": "https://github.com/woodpecker-ci/woodpecker",
+    "description": "Woodpecker is a simple, yet powerful CI/CD engine with great extensibility.",
+    "stars": 8459,
+    "language": "Go",
     "topics": [
-      "claude-code",
-      "coding-agent",
-      "deepseek",
-      "deepseek-harness",
-      "dsh-plugin",
-      "ink",
-      "react",
-      "terminal",
-      "tui"
+      "automation",
+      "ci",
+      "cicd",
+      "devops",
+      "docker",
+      "kubernetes",
+      "woodpeckerci"
     ],
-    "updated_at": "2026-11-30T09:49:09Z",
-    "created_at": "2026-08-13T12:49:31Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 1792,
-    "category": "其他",
-    "trend_score": 11.03
+    "updated_at": "2026-12-26T05:55:49Z",
+    "created_at": "2019-04-03T18:06:38Z",
+    "day_growth": 40,
+    "week_growth": 40,
+    "month_growth": 170,
+    "category": "Docker / 运维",
+    "trend_score": 51.04
   },
   {
     "full_name": "JetBrains/thinkrail",
@@ -30767,29 +30977,6 @@
     "month_growth": 0,
     "category": "AI Agent",
     "trend_score": 11.02
-  },
-  {
-    "full_name": "woodpecker-ci/woodpecker",
-    "url": "https://github.com/woodpecker-ci/woodpecker",
-    "description": "Woodpecker is a simple, yet powerful CI/CD engine with great extensibility.",
-    "stars": 8419,
-    "language": "Go",
-    "topics": [
-      "automation",
-      "ci",
-      "cicd",
-      "devops",
-      "docker",
-      "kubernetes",
-      "woodpeckerci"
-    ],
-    "updated_at": "2026-12-19T01:28:19Z",
-    "created_at": "2019-04-03T18:06:38Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 130,
-    "category": "Docker / 运维",
-    "trend_score": 11.01
   },
   {
     "full_name": "ntop/ntopng",
@@ -31401,7 +31588,7 @@
     "full_name": "ACE-Music/ACE-Music-V1-Flash",
     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "stars": 8101,
+    "stars": 8129,
     "language": "Python",
     "topics": [
       "llama-cpp",
@@ -31414,9 +31601,9 @@
       "text-to-music",
       "vllm"
     ],
-    "updated_at": "2026-12-26T00:17:25Z",
+    "updated_at": "2026-12-26T07:13:13Z",
     "created_at": "2026-12-11T04:21:45Z",
-    "day_growth": 59,
+    "day_growth": 87,
     "week_growth": null,
     "month_growth": null,
     "category": "其他",
@@ -31668,7 +31855,7 @@
     "full_name": "stanfordnlp/stanza",
     "url": "https://github.com/stanfordnlp/stanza",
     "description": "Stanford NLP Python library for tokenization, sentence segmentation, NER, and parsing of many human languages",
-    "stars": 7960,
+    "stars": 7959,
     "language": "Python",
     "topics": [
       "artificial-intelligence",
@@ -31682,13 +31869,13 @@
       "pytorch",
       "universal-dependencies"
     ],
-    "updated_at": "2026-12-25T12:31:51Z",
+    "updated_at": "2026-12-26T07:02:12Z",
     "created_at": "2017-09-26T08:00:56Z",
-    "day_growth": 3,
-    "week_growth": 14,
-    "month_growth": 40,
+    "day_growth": 2,
+    "week_growth": 13,
+    "month_growth": 39,
     "category": "AI / 大模型",
-    "trend_score": 24.71
+    "trend_score": 23.71
   },
   {
     "full_name": "elsa-workflows/elsa-core",
@@ -31754,7 +31941,7 @@
     "full_name": "BuilderIO/agent-native",
     "url": "https://github.com/BuilderIO/agent-native",
     "description": "Apps that adapt to every person",
-    "stars": 7892,
+    "stars": 7893,
     "language": "TypeScript",
     "topics": [
       "agent-framework",
@@ -31770,13 +31957,13 @@
       "react",
       "typescript"
     ],
-    "updated_at": "2026-12-25T23:45:31Z",
+    "updated_at": "2026-12-26T01:01:36Z",
     "created_at": "2026-03-12T14:57:10Z",
-    "day_growth": 1,
-    "week_growth": 6,
-    "month_growth": 136,
+    "day_growth": 2,
+    "week_growth": 7,
+    "month_growth": 137,
     "category": "AI / 大模型",
-    "trend_score": 16.66
+    "trend_score": 17.66
   },
   {
     "full_name": "cachix/devenv",
@@ -31820,6 +32007,21 @@
     "month_growth": 71,
     "category": "其他",
     "trend_score": 10.65
+  },
+  {
+    "full_name": "azakhary/humanoit",
+    "url": "https://github.com/azakhary/humanoit",
+    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "stars": 7878,
+    "language": "JavaScript",
+    "topics": [],
+    "updated_at": "2026-12-26T06:54:18Z",
+    "created_at": "2026-12-15T16:09:30Z",
+    "day_growth": 217,
+    "week_growth": null,
+    "month_growth": null,
+    "category": "其他",
+    "trend_score": null
   },
   {
     "full_name": "raycast/extensions",
@@ -32186,21 +32388,6 @@
     "month_growth": 167,
     "category": "其他",
     "trend_score": 65.61
-  },
-  {
-    "full_name": "azakhary/humanoit",
-    "url": "https://github.com/azakhary/humanoit",
-    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-    "stars": 7816,
-    "language": "JavaScript",
-    "topics": [],
-    "updated_at": "2026-12-26T00:18:47Z",
-    "created_at": "2026-12-15T16:09:30Z",
-    "day_growth": 155,
-    "week_growth": null,
-    "month_growth": null,
-    "category": "其他",
-    "trend_score": null
   },
   {
     "full_name": "LNPANDY/NX2Apple",
@@ -32883,6 +33070,33 @@
     "day_growth": 0
   },
   {
+    "full_name": "KKKKhazix/agent-autoloop",
+    "url": "https://github.com/KKKKhazix/agent-autoloop",
+    "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+    "stars": 7632,
+    "language": "TypeScript",
+    "topics": [
+      "ai-agents",
+      "automation",
+      "claude-code",
+      "cli",
+      "codex",
+      "event-driven",
+      "mcp",
+      "nodejs",
+      "self-hosted",
+      "typescript",
+      "workflow"
+    ],
+    "updated_at": "2026-12-26T03:52:26Z",
+    "created_at": "2026-11-03T08:02:11Z",
+    "day_growth": 101,
+    "week_growth": 129,
+    "month_growth": 1028,
+    "category": "AI Agent",
+    "trend_score": 139.48
+  },
+  {
     "full_name": "Human-Agent-Society/reef",
     "url": "https://github.com/Human-Agent-Society/reef",
     "description": "Infrastructure for continually self‑improving agents",
@@ -32907,34 +33121,10 @@
     "trend_score": 14.48
   },
   {
-    "full_name": "ValueCell-ai/ClawX",
-    "url": "https://github.com/ValueCell-ai/ClawX",
-    "description": "ClawX is a desktop app that provides a graphical interface for OpenClaw AI agents. It turns CLI-based AI orchestration into a desktop experience without using the terminal. China website is https://clawx.com.cn.",
-    "stars": 7603,
-    "language": "TypeScript",
-    "topics": [
-      "agent",
-      "agentic-ai",
-      "agents",
-      "ai",
-      "clawdbot",
-      "moltbot",
-      "openclaw",
-      "skill"
-    ],
-    "updated_at": "2026-10-23T07:18:17Z",
-    "created_at": "2026-02-05T13:58:36Z",
-    "week_growth": 0,
-    "month_growth": 0,
-    "category": "AI / 大模型",
-    "trend_score": 10.46,
-    "day_growth": 0
-  },
-  {
     "full_name": "CodeWithCJ/SparkyFitness",
     "url": "https://github.com/CodeWithCJ/SparkyFitness",
     "description": "SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together.",
-    "stars": 7600,
+    "stars": 7604,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -32948,158 +33138,12 @@
       "self-hosted",
       "selfhosted"
     ],
-    "updated_at": "2026-12-25T23:26:02Z",
+    "updated_at": "2026-12-26T06:23:22Z",
     "created_at": "2025-06-21T14:00:39Z",
-    "day_growth": 14,
-    "week_growth": 134,
-    "month_growth": 726,
+    "day_growth": 18,
+    "week_growth": 138,
+    "month_growth": 730,
     "category": "AI / 大模型",
-    "trend_score": 144.46
-  },
-  {
-    "full_name": "EcoPasteHub/EcoPaste",
-    "url": "https://github.com/EcoPasteHub/EcoPaste",
-    "description": "🎉跨平台的剪贴板管理工具 | Cross-platform clipboard management tool",
-    "stars": 7590,
-    "language": "Rust",
-    "topics": [
-      "application",
-      "clipboard",
-      "clipboard-manager",
-      "cross-platform",
-      "desktop-app",
-      "desktop-application",
-      "linux",
-      "macos",
-      "rust",
-      "tauri",
-      "tauri-app",
-      "windows"
-    ],
-    "updated_at": "2026-11-16T07:56:15Z",
-    "created_at": "2024-05-31T07:52:50Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 0,
-    "category": "其他",
-    "trend_score": 10.45
-  },
-  {
-    "full_name": "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-    "url": "https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday",
-    "description": "Awesome apps, software, and SaaS deals on Black Friday.",
-    "stars": 7587,
-    "language": "Other",
-    "topics": [],
-    "updated_at": "2026-11-16T04:39:49Z",
-    "created_at": "2022-11-22T06:16:23Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 0,
-    "category": "其他",
-    "trend_score": 10.45
-  },
-  {
-    "full_name": "anomalyco/models.dev",
-    "url": "https://github.com/anomalyco/models.dev",
-    "description": "An open-source database of AI models.",
-    "stars": 7585,
-    "language": "TypeScript",
-    "topics": [],
-    "updated_at": "2026-11-10T08:24:57Z",
-    "created_at": "2025-06-04T20:51:31Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 0,
-    "category": "其他",
-    "trend_score": 10.45
-  },
-  {
-    "full_name": "open-compass/opencompass",
-    "url": "https://github.com/open-compass/opencompass",
-    "description": "OpenCompass is an LLM evaluation platform, supporting a wide range of models from OpenAI, Anthropic, Gemini, Qwen, GLM, DeepSeek, etc, across 100+ datasets covering knowledge, reasoning, coding, science, language, long-context, and safety.",
-    "stars": 7583,
-    "language": "Python",
-    "topics": [
-      "benchmark",
-      "evaluation",
-      "large-language-model",
-      "llm",
-      "llm-eval"
-    ],
-    "updated_at": "2026-11-11T07:24:03Z",
-    "created_at": "2023-06-15T12:42:58Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 0,
-    "category": "AI / 大模型",
-    "trend_score": 10.45
-  },
-  {
-    "full_name": "thtbee/nectarlink",
-    "url": "https://github.com/thtbee/nectarlink",
-    "description": "Your Android phone and your PC, working as one. Windows and Linux. Local-first, end-to-end encrypted, no account.",
-    "stars": 7583,
-    "language": "Rust",
-    "topics": [
-      "android",
-      "jetpack-compose",
-      "kde-connect-features",
-      "kotlin",
-      "linux",
-      "localsend",
-      "phone-link",
-      "qt",
-      "rust",
-      "windows"
-    ],
-    "updated_at": "2026-11-29T08:45:19Z",
-    "created_at": "2026-10-04T21:12:31Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": null,
-    "category": "其他",
-    "trend_score": 10.45
-  },
-  {
-    "full_name": "di-sukharev/opencommit",
-    "url": "https://github.com/di-sukharev/opencommit",
-    "description": "top #1 and most feature rich GPT wrapper for git — generate commit messages with an LLM in 1 sec — works with Claude, GPT and every other provider, supports local Ollama models too",
-    "stars": 7555,
-    "language": "JavaScript",
-    "topics": [
-      "ai",
-      "ai-commit",
-      "ai-commits",
-      "artificial-intelligence",
-      "chatgpt",
-      "git",
-      "gpt",
-      "productivity"
-    ],
-    "updated_at": "2026-12-23T21:18:01Z",
-    "created_at": "2023-03-06T10:30:51Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 2,
-    "category": "AI / 大模型",
-    "trend_score": 10.43
-  },
-  {
-    "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
-    "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
-    "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
-    "stars": 7538,
-    "language": "C++",
-    "topics": [
-      "krispy-tools"
-    ],
-    "updated_at": "2026-12-15T19:51:04Z",
-    "created_at": "2026-11-16T19:28:29Z",
-    "day_growth": 0,
-    "week_growth": 0,
-    "month_growth": 1627,
-    "category": "其他",
-    "trend_score": 10.42
+    "trend_score": 148.46
   }
 ]

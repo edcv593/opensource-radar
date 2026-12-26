@@ -1266,5 +1266,9 @@
   "superplanehq/superplane@eb23cb9bb3a42009": "Superplane是Go编写的开源工作流引擎，用于构建软件工厂，支持AI代理编排与自动化。适合开发者和自托管用户。",
   "l0ng-ai/openidea@15df8538cd6f905d": "开源IDE，提供并行运行编码代理的工作区，集成代码智能、调试器、Git、数据库和HTTP客户端，支持60多种语言，用Rust构建，跨macOS、Windows和Linux。适合需要多代理协作开发的程序员。",
   "neuml/txtai@f1b339e271c49369": "txtai是Python一体化AI框架，支持语义搜索、LLM编排和语言模型工作流，涵盖嵌入、向量检索与RAG。适合开发AI搜索、问答及检索增强应用的Python开发者。",
-  "bee-san/RustScan@ff364959cddc9c8d": "RustScan是用Rust开发的现代端口扫描器，面向网络安全与渗透测试人员，支持Docker，可与nmap配合使用。"
+  "bee-san/RustScan@ff364959cddc9c8d": "RustScan是用Rust开发的现代端口扫描器，面向网络安全与渗透测试人员，支持Docker，可与nmap配合使用。",
+  "backnotprop/plannotator@64ff7f66351980a2": "面向智能体工作流的协作工具，支持规划、决策、标注与代码审查，可汇集团队反馈一键回传给智能体。适合用 Claude Code、Codex 等的开发团队。",
+  "usekaneo/kaneo@9d4efdda4ead86d7": "Kaneo 是轻量项目管理工具，支持看板、甘特图和 GitHub 集成，可自托管或使用云服务。适合寻求 Jira、Linear 替代方案的团队和个人开发者。",
+  "mui/base-ui@c769cf9778a6d1e6": "来自Radix、Floating UI和Material UI作者的无样式React UI组件，用于构建无障碍Web应用与设计系统，适合React开发者和设计系统构建者。",
+  "RunanywhereAI/runanywhere-sdks@269f443e2c6678ab": "面向生产环境的本地AI运行工具包，支持Android、iOS、Web及Flutter、React Native等跨平台，涵盖LLM、扩散模型、多模态与语音AI。适合需在设备端部署AI的开发者。"
 }
